@@ -14,8 +14,8 @@
 1. Run the corresponding `.sql` file in HeidiSQL (`F9`).
 2. Reload the tables in the `worldserver` console: `reload quest_template` and `reload quest_offer_reward`.
 3. Delete the client's `Cache` folder to remove cached text.
-
-
+------------------------------------------------------------------------------------------------------------------
+------------------------------------------------------------------------------------------------------------------
 🛠️ **Avance Traducción COA (`quest_template` / `quest_offer_reward`)**
 
 📊 **Resumen de misiones**
