@@ -11,6 +11,7 @@ La traducción y validación se ejecutan localmente. **Los scripts no se conecta
 - Conservación y validación de variables de WoW, etiquetas HTML y comandos de formato.
 - Comprobación de cobertura, campos faltantes o duplicados y consistencia terminológica mediante un glosario.
 - Herramientas para auditar traducciones y recuperar traducciones revisadas desde SQL.
+- Script para listar, agrupar y filtrar los errores/avisos (y que además te deja extraer directamente las misiones afectadas o ver qué códigos de error quedan) para automatizar la escritura de bloques al revisar o atacar fallos.
 
 ## Requisitos
 
@@ -67,18 +68,41 @@ La entrada debe contener una lista `rows`; cada fila puede incluir un bloque SQL
 
 ### Validar las traducciones
 
-El validador compara los JSON de `data/` con los archivos SQL de `output/`. Copia allí el SQL recién generado si quieres incluirlo en esa comprobación:
+El validador compara los JSON de data/ con los archivos SQL de output/. Copia allí el SQL recién generado si quieres incluirlo en esa comprobación:
 
 ```bash
 cp locale_misiones701-800_esES.sql output/
 python validar_traduccion.py --report output/reporte_cobertura-local.json
 ```
-
-El comando muestra la cobertura y las incidencias. Devuelve un código distinto de cero cuando encuentra errores; los avisos terminológicos deben revisarse, aunque no fallen por sí solos. El informe JSON es opcional. Para indicar otras ubicaciones, usa `--sources`, `--outputs` o `--glossary`; por ejemplo:
+El comando muestra la cobertura y las incidencias. Devuelve un código distinto de cero cuando encuentra errores; los avisos terminológicos deben revisarse, aunque no fallen por sí solos. El informe JSON es opcional. Para indicar otras ubicaciones, usa --sources, --outputs o --glossary; por ejemplo:
 
 ```bash
 python validar_traduccion.py --sources data --outputs output --glossary data/glosario_esES.json
 ```
+Para resumir o filtrar los resultados guardados en el reporte sin abrir el JSON a mano, usa revisar_hallazgos.py:
+
+```bash
+python -X utf8 revisar_hallazgos.py --report output/reporte_cobertura-local.json --resumen
+python -X utf8 revisar_hallazgos.py --report output/reporte_cobertura-local.json --severidad error --codigo untranslated --limite 0
+```
+
+Listar todos los hallazgos de un código concreto (por ejemplo, untranslated o placeholder) o de un archivo SQL:
+```bash
+python -X utf8 revisar_hallazgos.py --severidad error --codigo untranslated --limite 0
+python -X utf8 revisar_hallazgos.py --severidad error --codigo placeholder --limite 0
+python -X utf8 revisar_hallazgos.py --severidad error --archivo output/ --limite 0
+```
+
+Opciones principales de revisar_hallazgos.py:
+| Opción | Uso |
+| ---- | --- |
+| --reporte  | Ruta al archivo JSON del reporte (por defecto output/reporte_cobertura.json). |
+| --severidad | Filtra por error o warning. |
+| --codigo | filtra por código de hallazgo (missing, untranslated, placeholder o terminology). |
+| --archivo | filtra por subcadena en la ruta del archivo afectado. |
+| --limite | número máximo de resultados a mostrar (0 muestra todos; por defecto 50). |
+| --ids | muestra únicamente los IDs de misión únicos si el reporte los incluye. |
+| --resumen | muestra solo el resumen general sin el desglose de hallazgos. |
 
 ### Auditar y mantener la caché
 
@@ -115,6 +139,7 @@ python -m unittest discover -s tests -v
 | [`validar_traduccion.py`](validar_traduccion.py) | Valida cobertura e integridad de las traducciones. |
 | [`auditar_traduccion.py`](auditar_traduccion.py) | Busca problemas sospechosos en la caché y en un SQL. |
 | [`poblar_cache_desde_sql.py`](poblar_cache_desde_sql.py) | Importa traducciones revisadas desde SQL a la caché. |
+| [`revisar_hallazgos.py`](revisar_hallazgos.py) | Extraer directamente las misiones afectadas o ver qué códigos de error quedan. |
 
 ## Ayuda y contribuciones
 
