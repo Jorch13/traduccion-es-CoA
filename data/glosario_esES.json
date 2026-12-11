@@ -1,10 +1,78 @@
 [
   {
     "canonical": "Páramos de Poniente",
-    "avoid": ["Páramos de poniente", "Oeste Field"]
+    "avoid": ["Páramos de poniente", "Oeste Field", "Westfall"]
   },
   {
     "canonical": "Ventormenta",
-    "avoid": ["Stormwind"]
+    "avoid": ["Stormwind", "ventormenta"]
+  },
+  {
+    "canonical": "El Bosque de Elwynn",
+    "avoid": ["Bosque de Elwynn", "Elwynn Forest"]
+  },
+  {
+    "canonical": "Villa Dorada",
+    "avoid": ["Goldshire", "Villa dorada"]
+  },
+  {
+    "canonical": "Bosque de Argénteos",
+    "avoid": ["Silverpine Forest", "Bosque de argénteos", "Bosque Argénteos"]
+  },
+  {
+    "canonical": "Claros de Tirisfal",
+    "avoid": ["Tirisfal Glades", "Claros de tirisfal"]
+  },
+  {
+    "canonical": "Entrañas",
+    "avoid": ["Undercity", "Infraciudad"]
+  },
+  {
+    "canonical": "Forjaz",
+    "avoid": ["Ironforge"]
+  },
+  {
+    "canonical": "Loch Modan",
+    "avoid": ["Loch modan"]
+  },
+  {
+    "canonical": "Los Humedales",
+    "avoid": ["The Wetlands", "Humedales"]
+  },
+  {
+    "canonical": "Laderas de Trabalomas",
+    "avoid": ["Hillsbrad Foothills", "Laderas de trabalomas"]
+  },
+  {
+    "canonical": "Molino Tarren",
+    "avoid": ["Tarren Mill", "Molino tarren"]
+  },
+  {
+    "canonical": "Costasur",
+    "avoid": ["Southshore"]
+  },
+  {
+    "canonical": "La Plaga",
+    "avoid": ["The Scourge", "la plaga"]
+  },
+  {
+    "canonical": "Los Renegados",
+    "avoid": ["The Forsaken", "los renegados"]
+  },
+  {
+    "canonical": "La Cruzada Escarlata",
+    "avoid": ["The Scarlet Crusade", "Cruzada escarlata"]
+  },
+  {
+    "canonical": "El Sindicato",
+    "avoid": ["The Syndicate"]
+  },
+  {
+    "canonical": "Dama Oscura",
+    "avoid": ["Dark Lady", "dama oscura"]
+  },
+  {
+    "canonical": "Rey Exánime",
+    "avoid": ["Lich King", "rey exánime"]
   }
 ]
