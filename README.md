@@ -7,6 +7,7 @@ Herramientas para traducir al español de España (`esES`) textos de misiones de
 - **`traducir_json.py`**: lee bloques SQL incluidos en un JSON, traduce los textos de `quest_template_locale` y `quest_offer_reward_locale`, valida el resultado y guarda las traducciones en caché.
 - **`auditar_traduccion.py`**: detecta posibles problemas en la caché y en el SQL, como variables alteradas, marcadores sin traducir o texto sospechoso.
 - **`validar_traduccion.py`**: compara cada campo traducido con los SQL originales, revisa placeholders, comandos/etiquetas, codificación, claves duplicadas o faltantes y calcula cobertura.
+
 - **`tests/`**: pruebas automatizadas del validador.
 - **`data/glosario_esES.json`**: términos canónicos y variantes que conviene corregir.
 - **`validar_traduccion.py`**: compara cada campo traducido con los SQL originales, revisa placeholders, comandos/etiquetas, codificación, claves duplicadas o faltantes y calcula cobertura.
