@@ -6,9 +6,9 @@ from pathlib import Path
 import requests
 from collections import Counter
 
-INPUT_JSON = Path("./data/501-600.json")
-OUTPUT_SQL = Path("locale_misiones501-600_esES.sql")
-PARTIAL_SQL = Path("locale_misiones501-600_esES_parcial.sql")
+INPUT_JSON = Path("./data/701-800.json")
+OUTPUT_SQL = Path("locale_misiones701-800_esES.sql")
+PARTIAL_SQL = Path("locale_misiones701-800_esES_parcial.sql")
 CACHE_FILE = Path("./data/cache_traduccion_es.json")
 
 OLLAMA_URL = "http://localhost:11434/api/generate"
