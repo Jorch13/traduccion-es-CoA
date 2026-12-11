@@ -4,7 +4,7 @@ import re
 from pathlib import Path
 
 CACHE_FILE = Path("./data/cache_traduccion_es.json")
-SQL_FILE = Path("locale_misiones401-500_esES.sql")
+SQL_FILE = Path("locale_misiones701-800_esES.sql")
 
 CHINO_RE = re.compile(r"[\u4e00-\u9fff\u3400-\u4dbf]")
 TOK_ROTO_RE = re.compile(r"(\[\[|\bTOK_\d+\b|\(TOK_\d+\))", re.IGNORECASE)
@@ -27,7 +27,7 @@ def auditar_cache(data: dict[str, str]) -> list[tuple[str, str, list[str]]]:
             motivos.append("texto inflado/repetido")
         if trad.rstrip().endswith(("para que", "y luego", "con el", "de la", "en el")):
             motivos.append("posible corte al final")
-        if motivos:
+        if motivos:         
             hallazgos.append((orig, trad, motivos))
     return hallazgos
 
