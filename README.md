@@ -10,6 +10,9 @@ Herramientas para traducir al español de España (`esES`) textos de misiones de
 
 - **`tests/`**: pruebas automatizadas del validador.
 - **`data/glosario_esES.json`**: términos canónicos y variantes que conviene corregir.
+- **`validar_traduccion.py`**: compara cada campo traducido con los SQL originales, revisa placeholders, comandos/etiquetas, codificación, claves duplicadas o faltantes y calcula cobertura.
+- **`tests/`**: pruebas automatizadas del validador.
+- **`data/glosario_esES.json`**: términos canónicos y variantes que conviene corregir.
 - **`data/`**: entradas JSON y archivos de caché de referencia.
 - **`output/`**: ejemplos de SQL generado.
 - **`sql/`**: consultas y plantillas de apoyo para buscar y preparar información de misiones.
