@@ -13,6 +13,8 @@ SQL_FILES = [
     BASE_DIR / "output" / "locale_misiones_esES.sql",
     BASE_DIR / "output" / "locale_misiones101-200_esES.sql",
     BASE_DIR / "output" / "locale_misiones201-300_esES.sql",
+    BASE_DIR / "output" / "locale_misiones301-400_esES.sql",
+    BASE_DIR / "output" / "locale_misiones401-500_esES.sql",
 ]
 
 # Patrones de traducciones dudosas o con restos raros que NO queremos meter en la caché

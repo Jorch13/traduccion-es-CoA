@@ -808,7 +808,7 @@ VALUES
         'esES',
         'Huargen en el bosque',
         'Llévale la nota de Calor a Jonathan Carevin.',
-        'Toma, $n. Llévale este mensaje al maestro Carevin.$b$b<Saca deprisa un trozo de pergamino ajado y te lo tiende.>$b$bUnos cuantos más como tú y superaremos en número a la Guardia Nocturna. Quizá entonces podamos culminar la labor que hoy llevamos adelante tan pocos.',
+        'Toma, $n. Llévale este mensaje al maestro Carevin.$b$b<He quickly removes a piece of faded parchment and offers it to you.>$b$bUnos cuantos más como tú y superaremos en número a la Guardia Nocturna. Quizá entonces podamos culminar la labor que hoy llevamos adelante tan pocos.',
         0
     ) AS new_vals ON DUPLICATE KEY
 UPDATE `Title` = new_vals.`Title`,
@@ -880,7 +880,7 @@ VALUES
         'esES',
         'La tumba desgastada',
         'Habla con Sirra Von''Indi en Villa Oscura.',
-        'La lápida desgastada reza simplemente:$b$bMORGAN LADIMORE$b$b<Al examinarla con más detalle, adviertes que la tierra sobre la tumba ha sido removida hace poco y que buena parte de ella parece desplazada...>',
+        'La lápida desgastada reza simplemente:$b$bMORGAN LADIMORE$b$b<Upon further examination, you notice that dirt over the grave has been recently disturbed, and that a good amount of the dirt seems to have been displaced...>',
         0
     ) AS new_vals ON DUPLICATE KEY
 UPDATE `Title` = new_vals.`Title`,
@@ -952,7 +952,7 @@ VALUES
         'esES',
         'Morgan Ladimore',
         'Habla con la comandante Althea Cepelludo en Villa Oscura.',
-        'Rebuscas entre las estanterías y encuentras un libro encuadernado en cuero. Si quieres saber más, podrías preguntarle a Althea; ella se ha ocupado del... problema... con él últimamente.$b$b',
+        '<He searches through the shelves and comes up with a leatherbound book.>$b$bRebuscas entre las estanterías y encuentras un libro encuadernado en cuero. Si quieres saber más, podrías preguntarle a Althea; ella se ha ocupado del... problema... con él últimamente.',
         0
     ) AS new_vals ON DUPLICATE KEY
 UPDATE `Title` = new_vals.`Title`,
@@ -966,7 +966,7 @@ VALUES
     (
         227,
         'esES',
-        '¿Morgan Ladimore? Jamás había oído hablar de...$b$b¡Oh, te refieres a Mor''Ladim! Supongo que no conoces la historia.$b$bBueno, te lo resumiré. Un cadáver inmortal llamado Mor''Ladim lleva rondando por el Bosque del Ocaso. Por lo que hemos averiguado, parece ser el cuerpo inmortal de Morgan Ladimore, a quien por lo visto conoces. Nos ha traído todo tipo de problemas, atacando a los vigías de patrulla y matando gente.$b$b<Te observa de arriba abajo.>$b$bPareces bastante capaz; quizá tú puedas poner fin a esto.',
+        '¿Morgan Ladimore? Jamás había oído hablar de...$b$b¡Oh, te refieres a Mor''Ladim! Supongo que no conoces la historia.$b$bBueno, te lo resumiré. Un cadáver inmortal llamado Mor''Ladim lleva rondando por el Bosque del Ocaso. Por lo que hemos averiguado, parece ser el cuerpo inmortal de Morgan Ladimore, a quien por lo visto conoces. Nos ha traído todo tipo de problemas, atacando a los vigías de patrulla y matando gente.$b$b<She sizes you up.>$b$bPareces bastante capaz; quizá tú puedas poner fin a esto.',
         0
     ) AS new_vals ON DUPLICATE KEY
 UPDATE `RewardText` = new_vals.`RewardText`,
@@ -1038,7 +1038,7 @@ VALUES
     (
         229,
         'esES',
-        '¿Sí? Mi padre...$B$B<Baja la mirada.>$B$BOjalá... hubiera podido hacer algo por él... Si tan solo hubiera hablado con él antes de que...',
+        '¿Sí? Mi padre...$B$B<Her eyes become downcast.>$B$BOjalá... hubiera podido hacer algo por él... Si tan solo hubiera hablado con él antes de que...',
         0
     ) AS new_vals ON DUPLICATE KEY
 UPDATE `RewardText` = new_vals.`RewardText`,
@@ -1074,7 +1074,7 @@ VALUES
     (
         230,
         'esES',
-        '<Sven lee las páginas del libro y luego lo cierra de golpe.>$B$B¡Esa figura sombría que vi fue testigo de la muerte de mi familia! Quiero hacerle unas preguntas a ese hombre... ¡si tan solo supiera quién era!',
+        '<Sven reads the book''s pages, then slams it shut.>$B$B¡Esa figura sombría que vi fue testigo de la muerte de mi familia! Quiero hacerle unas preguntas a ese hombre... ¡si tan solo supiera quién era!',
         0
     ) AS new_vals ON DUPLICATE KEY
 UPDATE `RewardText` = new_vals.`RewardText`,
@@ -1168,7 +1168,7 @@ VALUES
         'esES',
         'Entrega de correo en el Valle de Coldridge',
         'Llévale el montón de cartas a Talin Vistafina en el Valle de Coldridge.',
-        'Hm, no supongo que querrás hacerme un favor, $gchico:chica;? Hoy llegó por el paso un montón de cartas, pero no tengo tiempo para hacerlas llegar.$b$bTodas van dirigidas a Talin Vistafina. Puedes encontrarlo hacia el oeste siguiendo el camino; ha montado su campamento junto al lago helado.$b$b¿Qué me dices?',
+        'Hm, no supongo que querrás hacerme un favor,$g lad : lass;? Hoy llegó por el paso un montón de cartas, pero no tengo tiempo para hacerlas llegar.$b$bTodas van dirigidas a Talin Vistafina. Puedes encontrarlo hacia el oeste siguiendo el camino; ha montado su campamento junto al lago helado.$b$b¿Qué me dices?',
         0
     ) AS new_vals ON DUPLICATE KEY
 UPDATE `Title` = new_vals.`Title`,
@@ -1480,7 +1480,7 @@ VALUES
         'esES',
         '<UNUSED> El clan Faucedraco',
         'Sin uso.',
-        'Sin uso.',
+        '¡Throm-ka!,$c. No hay tiempo que perder. Los orcos del clan Faucedraco se han atrincherado en el valle al sur de aquí.$b$bHan rechazado el mandato del Jefe de Guerra, dejándonos solo una opción. Acabaremos con ellos para que no manchen más el nombre de la Horda.',
         0
     ) AS new_vals ON DUPLICATE KEY
 UPDATE `Title` = new_vals.`Title`,
@@ -2066,7 +2066,7 @@ VALUES
         'esES',
         '<UNUSED> Buscando a Kelt Thomasin',
         'Sin uso.',
-        'Sin uso.',
+        'Saludos,$n. He oído hablar mucho de tus hazañas y debo decir que es un honor conocerte. No supongo que hayas oído la historia del Viejo Kelt. Bueno, el Viejo Kelt... Kelt Thomasin, quiero decir... fue considerado en su día uno de los mejores cazadores de todo el reino. No había mucho que no hubiera hecho, pero entonces, un día, se obsesionó con una historia antigua... un mito, en realidad. Según cuentan, un enorme treshadón habita en las aguas del lago. Tonterías, si me preguntas a mí. Si te interesa, podrías hablar con Kelt.',
         0
     ) AS new_vals ON DUPLICATE KEY
 UPDATE `Title` = new_vals.`Title`,
@@ -2186,7 +2186,7 @@ VALUES
         'esES',
         'En defensa de las tierras del Rey',
         'El montañés Golpemuro, en la torre de guardia del sur, quiere que mates a 10 brujos Rajapiedra y a 10 brujos Machacacráneos.',
-        'Los montañeses me dicen que eres bastante valiente y capaz, $N. Nos hace falta un $r como tú por aquí. El problema con los troggs no mejora. Los reservistas han sido llamados al frente y aquí fuera estamos solos. Pero ahora que tenemos a un $c experimentado entre nosotros, veamos de qué eres capaz.$b$bSal ahí fuera y mata a 10 brujos Rajapiedra y a 10 brujos Machacacráneos. A ver si haces honor a tu fama, $N.',
+        'Los montañeses me dicen que eres bastante valiente y capaz, $N. Nos hace falta un $r como tú por aquí. El problema con los troggs no mejora. Los reservistas han sido llamados al frente y aquí fuera estamos solos. Pero ahora que tenemos a un $c experimentado entre nosotros, veamos de qué eres capaz.$b$bSal ahí fuera y mata a 10 brujos Rajapiedra y a 10 brujos Machacacráneos. A ver si haces honor a tu fama, matatroggs.',
         0
     ) AS new_vals ON DUPLICATE KEY
 UPDATE `Title` = new_vals.`Title`,
@@ -2452,7 +2452,7 @@ VALUES
     (
         270,
         'esES',
-        'El hierro de forja ligera es un metal precioso, pero parece que tu misión es de suma gravedad. Has venido de lejos, $ghermano:hermana;. ¡Con suerte, quizá encuentres lo que buscas!$B$BY si consigues el hierro, sé quién puede fundirlo en un arma contra ese nigromante del Bosque del Ocaso del que hablas.',
+        'El hierro de forja ligera es un metal precioso, pero parece que tu misión es de suma gravedad. Has venido de lejos, $gBrother:Sister;. ¡Con suerte, quizá encuentres lo que buscas!$B$BY si consigues el hierro, sé quién puede fundirlo en un arma contra ese nigromante del Bosque del Ocaso del que hablas.',
         0
     ) AS new_vals ON DUPLICATE KEY
 UPDATE `RewardText` = new_vals.`RewardText`,
@@ -2771,7 +2771,7 @@ VALUES
     (
         279,
         'esES',
-        '¡Buen trabajo, $N! Acepta esto como pago por cumplir tu contrato con la Compañía Mercantil Marítima.',
+        '¡Buen trabajo, $N!$b$bAcepta esto como pago por cumplir tu contrato con la Compañía Mercantil Marítima.',
         0
     ) AS new_vals ON DUPLICATE KEY
 UPDATE `RewardText` = new_vals.`RewardText`,

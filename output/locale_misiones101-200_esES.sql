@@ -2911,7 +2911,7 @@ VALUES
     (
         182,
         'esES',
-        '¡Argh! ¡Esos trolls malditos de la Luz!$B$B<Respira hondo y parece calmarse un poco... algo.>$B$BUn grupo de ellos vino de noche y me robó el diario. Debería haber sabido que no podía fiarme de ese inútil aprendiz...',
+        '¡Argh! ¡Esos trolls malditos de la Luz!$B$B<He takes a few breaths and seems to settle down... a bit.>$B$BUn grupo de ellos vino de noche y me robó el diario. Debería haber sabido que no podía fiarme de ese inútil aprendiz...',
         0
     ) AS new_vals ON DUPLICATE KEY
 UPDATE `RewardText` = new_vals.`RewardText`,
@@ -3163,7 +3163,7 @@ VALUES
     (
         189,
         'esES',
-        'Oh, excelente, excelente. Eso ayudará un poco, por el momento...$b$b<Se queda callado, refunfuñando sobre márgenes de beneficio y costes...>$b$b¿Qué? ¿Sigues aquí? ¿Recompensa? Oh, claro... por supuesto, toma, agarra esto... debería ser más que suficiente.',
+        'Oh, excelente, excelente. Eso ayudará un poco, por el momento...$b$b<He trails off, grumbling about profit margins and costs...>$b$b¿Qué? ¿Sigues aquí? ¿Recompensa? Oh, claro... por supuesto, toma, agarra esto... debería ser más que suficiente.',
         0
     ) AS new_vals ON DUPLICATE KEY
 UPDATE `RewardText` = new_vals.`RewardText`,
