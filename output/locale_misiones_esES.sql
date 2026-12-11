@@ -1871,8 +1871,7 @@ VALUES
         'esES',
         'Velas grandes de cera',
         'Consigue velas grandes de cera de los kóbolds en el Bosque de Elwynn.',
-        '¡Hola, $gbuen señor:mi señora;! ¿Tienes un momento?$B$BMi hermano y yo regentamos una botica en Ventormenta, y estoy aquí para recoger velas grandes por su cera. ¿Puedes ayudarme?$B$BPuedes conseguir velas grandes de los kóbolds, y he oído rumores de que están infestando las minas de Elwynn... la mina de Villadorada al sur y la mina de Jaspe al este. Te sugiero que busques velas en uno de esos lugares.'
-        0
+        '¡Hola, $gbuen señor:mi señora;! ¿Tienes un momento?$B$BMi hermano y yo regentamos una botica en Ventormenta, y estoy aquí para recoger velas grandes por su cera. ¿Puedes ayudarme?$B$BPuedes conseguir velas grandes de los kóbolds, y he oído rumores de que están infestando las minas de Elwynn... la mina de Villadorada al sur y la mina de Jaspe al este. Te sugiero que busques velas en uno de esos lugares.' 0
     ) AS new_vals ON DUPLICATE KEY
 UPDATE `Title` = new_vals.`Title`,
 `Objectives` = new_vals.`Objectives`,
@@ -2810,7 +2809,7 @@ VALUES
         88,
         'esES',
         '¡La Princesa Debe Morir!',
-        'Mate a la princesa, agarra su collar y luego devuélvelo a Ma Stonefield en la Granja Stonefield.',
+        'Los Brackwell tienen un cerdo ganador de premios, Princesa. La cerda es ENORME, y se puso así colándose aquí y comiéndose mis verduras.$B$BAsí que antes de que llegue a nuestros campos... ¡Princesa tiene que morir! Tráeme su collar como prueba del hecho y te daré algo por tu tiempo.$B$BPrincesa suele andar por el Bancal de Calabazas de los Brackwell, al este y más allá de la granja de los MacLure. ¡Atrápala antes de que le entre hambre y vuelva aquí!',
         'Los Brackwells tienen un cerdo ganador del premio, Princesa. La sementera es GRANDE, y se hizo así robando mis verduras aquí mismo!Así que antes de que venga a nuestros campos...Princesa debe morir! Traeme su collar como prueba del hecho y te daré algo por tu tiempo!Normalmente Princesa está en el Jardín de Calabazas Brackwell, al este y más allá de la granja MacLure. Únete a ella antes de que se haga tarde y vuelva aquí!',
         0
     ) AS new_vals ON DUPLICATE KEY
@@ -2825,7 +2824,7 @@ VALUES
     (
         88,
         'esES',
-        'Los Brackwell tienen un cerdo ganador de premios, Princesa. ¡La cerda es ENORME, y se puso así colándose aquí y comiéndose mis verduras!$B$BAsí que antes de que llegue a nuestros campos... ¡Princesa tiene que morir! ¡Tráeme su collar como prueba de la hazaña y te daré algo por tus molestias!$B$BPrincesa suele andar por el Bancal de Calabazas de los Brackwell, al este y más allá de la granja de los MacLure. ¡Atrápala antes de que le entre hambre y vuelva aquí!',
+        '¡Menos mal! ¡Ese cerdo se estaba poniendo tan grande que se habría comido toda nuestra cosecha! Gracias, $N.$b$bAhora, ¿te conviene alguna de estas opciones?',
         0
     ) AS new_vals ON DUPLICATE KEY
 UPDATE `RewardText` = new_vals.`RewardText`,

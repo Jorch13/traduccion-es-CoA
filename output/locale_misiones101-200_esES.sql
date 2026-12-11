@@ -578,7 +578,7 @@ VALUES
         'esES',
         'Cerveza Trueno',
         'Lleva a Grimbooze Trueno 5 unidades de lúpulo para completar su brebaje especial.',
-        '¡Date prisa, amigo mío, muévete con ligereza!$b$bPara que nuestra buena cerveza sepa$b$bmás a cerveza y menos a estofado,$b$bhace falta lúpulo para hacer la bebida.',
+        'Date prisa, amigo mío, muévete con ligereza $bPara que nuestra cerveza oscura sepa $bMás a cerveza y menos a estofado, $bHace falta lúpulo para hacer la bebida.',
         0
     ) AS new_vals ON DUPLICATE KEY
 UPDATE `Title` = new_vals.`Title`,
@@ -592,7 +592,7 @@ VALUES
     (
         117,
         'esES',
-        'Lúpulo y cebada, levadura y malta,$b$bel paladar siente un asalto sin falta;$b$bno hace falta rogar ni suplicar,$b$b¡que la cerveza Trueno en barril va a llegar!',
+'Lúpulo y cebada, levadura y malta $bLas papilas gustativas sienten un asalto sin falta, $bNo hace falta rogar ni suplicar $b¡Porque la cerveza Trueno llega en un barril!',
         0
     ) AS new_vals ON DUPLICATE KEY
 UPDATE `RewardText` = new_vals.`RewardText`,
@@ -2465,7 +2465,8 @@ VALUES
         'esES',
         'Una nueva amenaza',
         'Balir Martillo Frío quiere que mates a 6 troggs Piel Tosca y a 6 troggs Brutotes Piel Tosca.',
-'Espero que estés aquí para echarnos una mano, $c. Tras el último ataque de los troggs, nos vendría de perlas toda la ayuda posible.$b$bHe oído que esos bichos han salido por todas partes, y parece que el Valle de Frío no es excepción. Los han visto por todas las colinas del sureste y cerca del lago helado.$b$bY por si fuera poco, hace apenas unas noches atacaron y tomaron nuestro campamento del oeste.$b$bAndamos algo escasos de gente por aquí, $gmuchacho:muchacha;, y necesitamos brazos fuertes para echar a los troggs.',        0
+        'Espero que estés aquí para echarnos una mano, $c. Tras el último ataque de los troggs, nos vendría de perlas toda la ayuda posible.$b$bHe oído que esos bichos han salido por todas partes, y parece que el Valle de Frío no es excepción. Los han visto por todas las colinas del sureste y cerca del lago helado.$b$bY por si fuera poco, hace apenas unas noches atacaron y tomaron nuestro campamento del oeste.$b$bAndamos algo escasos de gente por aquí, $gmuchacho:muchacha;, y necesitamos brazos fuertes para echar a los troggs.',
+        0
     ) AS new_vals ON DUPLICATE KEY
 UPDATE `Title` = new_vals.`Title`,
 `Objectives` = new_vals.`Objectives`,

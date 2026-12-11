@@ -179,22 +179,6 @@
       "code": "placeholder",
       "message": "los placeholders o variables no coinciden con el original",
       "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones101-200_esES.sql",
-      "quest_id": 171,
-      "field": "Details"
-    },
-    {
-      "severity": "error",
-      "code": "placeholder",
-      "message": "los placeholders o variables no coinciden con el original",
-      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones101-200_esES.sql",
-      "quest_id": 171,
-      "field": "RewardText"
-    },
-    {
-      "severity": "error",
-      "code": "placeholder",
-      "message": "los placeholders o variables no coinciden con el original",
-      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones101-200_esES.sql",
       "quest_id": 172,
       "field": "Details"
     },
