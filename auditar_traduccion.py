@@ -4,7 +4,7 @@ import re
 from pathlib import Path
 
 CACHE_FILE = Path("./data/cache_traduccion_es.json")
-SQL_FILE = Path("locale_misiones301-400_esES.sql")
+SQL_FILE = Path("locale_misiones401-500_esES.sql")
 
 CHINO_RE = re.compile(r"[\u4e00-\u9fff\u3400-\u4dbf]")
 TOK_ROTO_RE = re.compile(r"(\[\[|\bTOK_\d+\b|\(TOK_\d+\))", re.IGNORECASE)

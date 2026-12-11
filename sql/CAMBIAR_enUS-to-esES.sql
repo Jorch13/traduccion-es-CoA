@@ -16,4 +16,4 @@ INNER JOIN `quest_offer_reward_locale` qorl
 SET
     qor.`RewardText` = qorl.`RewardText`
 WHERE qorl.`locale` = 'esES'
-  AND qor.`ID` BETWEEN 1 AND 200;
+  AND qor.`ID` BETWEEN 200 AND 210;
