@@ -11,6 +11,7 @@ La traducción y validación se ejecutan localmente. **Los scripts no se conecta
 - Conservación y validación de variables de WoW, etiquetas HTML y comandos de formato.
 - Comprobación de cobertura, campos faltantes o duplicados y consistencia terminológica mediante un glosario.
 - Herramientas para auditar traducciones y recuperar traducciones revisadas desde SQL.
+- Script para listar, agrupar y filtrar los errores/avisos (y que además te deja extraer directamente las misiones afectadas o ver qué códigos de error quedan) para automatizar la escritura de bloques al revisar o atacar fallos.
 
 ## Requisitos
 
