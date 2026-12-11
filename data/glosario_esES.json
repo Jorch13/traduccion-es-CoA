@@ -1,0 +1,10 @@
+[
+  {
+    "canonical": "Páramos de Poniente",
+    "avoid": ["Páramos de poniente", "Oeste Field"]
+  },
+  {
+    "canonical": "Ventormenta",
+    "avoid": ["Stormwind"]
+  }
+]
