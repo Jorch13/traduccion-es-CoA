@@ -93,7 +93,7 @@ python -X utf8 revisar_hallazgos.py --severidad error --codigo placeholder --lim
 python -X utf8 revisar_hallazgos.py --severidad error --archivo output/ --limite 0
 ```
 
-- Opciones principales de revisar_hallazgos.py:
+Opciones principales de revisar_hallazgos.py:
 | Opción | Uso |
 | --- | --- |
 | --reporte | Ruta al archivo JSON del reporte (por defecto output/reporte_cobertura.json). |
