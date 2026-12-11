@@ -1,0 +1,890 @@
+{
+  "coverage": {
+    "source_fields": 1154,
+    "translated_fields": 1154,
+    "coverage_percent": 100.0,
+    "missing_fields": 0
+  },
+  "findings": [
+    {
+      "severity": "error",
+      "code": "placeholder",
+      "message": "los placeholders o variables no coinciden con el original",
+      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones_esES.sql",
+      "quest_id": 1,
+      "field": "Details"
+    },
+    {
+      "severity": "error",
+      "code": "placeholder",
+      "message": "los placeholders o variables no coinciden con el original",
+      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones_esES.sql",
+      "quest_id": 26,
+      "field": "Details"
+    },
+    {
+      "severity": "error",
+      "code": "placeholder",
+      "message": "los placeholders o variables no coinciden con el original",
+      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones_esES.sql",
+      "quest_id": 27,
+      "field": "Details"
+    },
+    {
+      "severity": "error",
+      "code": "placeholder",
+      "message": "los placeholders o variables no coinciden con el original",
+      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones_esES.sql",
+      "quest_id": 36,
+      "field": "Details"
+    },
+    {
+      "severity": "error",
+      "code": "placeholder",
+      "message": "los placeholders o variables no coinciden con el original",
+      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones_esES.sql",
+      "quest_id": 60,
+      "field": "Details"
+    },
+    {
+      "severity": "error",
+      "code": "placeholder",
+      "message": "los placeholders o variables no coinciden con el original",
+      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones_esES.sql",
+      "quest_id": 64,
+      "field": "RewardText"
+    },
+    {
+      "severity": "error",
+      "code": "html-tag",
+      "message": "las etiquetas HTML no coinciden con el original",
+      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones_esES.sql",
+      "quest_id": 73,
+      "field": "Title"
+    },
+    {
+      "severity": "error",
+      "code": "placeholder",
+      "message": "los placeholders o variables no coinciden con el original",
+      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones_esES.sql",
+      "quest_id": 81,
+      "field": "RewardText"
+    },
+    {
+      "severity": "error",
+      "code": "placeholder",
+      "message": "los placeholders o variables no coinciden con el original",
+      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones_esES.sql",
+      "quest_id": 84,
+      "field": "RewardText"
+    },
+    {
+      "severity": "error",
+      "code": "placeholder",
+      "message": "los placeholders o variables no coinciden con el original",
+      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones_esES.sql",
+      "quest_id": 85,
+      "field": "RewardText"
+    },
+    {
+      "severity": "error",
+      "code": "html-tag",
+      "message": "las etiquetas HTML no coinciden con el original",
+      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones_esES.sql",
+      "quest_id": 85,
+      "field": "RewardText"
+    },
+    {
+      "severity": "error",
+      "code": "placeholder",
+      "message": "los placeholders o variables no coinciden con el original",
+      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones_esES.sql",
+      "quest_id": 88,
+      "field": "Details"
+    },
+    {
+      "severity": "error",
+      "code": "html-tag",
+      "message": "las etiquetas HTML no coinciden con el original",
+      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones101-200_esES.sql",
+      "quest_id": 108,
+      "field": "Title"
+    },
+    {
+      "severity": "error",
+      "code": "placeholder",
+      "message": "los placeholders o variables no coinciden con el original",
+      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones101-200_esES.sql",
+      "quest_id": 110,
+      "field": "Details"
+    },
+    {
+      "severity": "error",
+      "code": "placeholder",
+      "message": "los placeholders o variables no coinciden con el original",
+      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones101-200_esES.sql",
+      "quest_id": 117,
+      "field": "Details"
+    },
+    {
+      "severity": "error",
+      "code": "placeholder",
+      "message": "los placeholders o variables no coinciden con el original",
+      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones101-200_esES.sql",
+      "quest_id": 117,
+      "field": "RewardText"
+    },
+    {
+      "severity": "error",
+      "code": "placeholder",
+      "message": "los placeholders o variables no coinciden con el original",
+      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones101-200_esES.sql",
+      "quest_id": 134,
+      "field": "RewardText"
+    },
+    {
+      "severity": "error",
+      "code": "html-tag",
+      "message": "las etiquetas HTML no coinciden con el original",
+      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones101-200_esES.sql",
+      "quest_id": 137,
+      "field": "Title"
+    },
+    {
+      "severity": "error",
+      "code": "placeholder",
+      "message": "los placeholders o variables no coinciden con el original",
+      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones101-200_esES.sql",
+      "quest_id": 154,
+      "field": "Details"
+    },
+    {
+      "severity": "error",
+      "code": "placeholder",
+      "message": "los placeholders o variables no coinciden con el original",
+      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones101-200_esES.sql",
+      "quest_id": 155,
+      "field": "Details"
+    },
+    {
+      "severity": "error",
+      "code": "html-tag",
+      "message": "las etiquetas HTML no coinciden con el original",
+      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones101-200_esES.sql",
+      "quest_id": 160,
+      "field": "RewardText"
+    },
+    {
+      "severity": "error",
+      "code": "placeholder",
+      "message": "los placeholders o variables no coinciden con el original",
+      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones101-200_esES.sql",
+      "quest_id": 170,
+      "field": "Details"
+    },
+    {
+      "severity": "error",
+      "code": "placeholder",
+      "message": "los placeholders o variables no coinciden con el original",
+      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones101-200_esES.sql",
+      "quest_id": 171,
+      "field": "Details"
+    },
+    {
+      "severity": "error",
+      "code": "placeholder",
+      "message": "los placeholders o variables no coinciden con el original",
+      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones101-200_esES.sql",
+      "quest_id": 171,
+      "field": "RewardText"
+    },
+    {
+      "severity": "error",
+      "code": "placeholder",
+      "message": "los placeholders o variables no coinciden con el original",
+      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones101-200_esES.sql",
+      "quest_id": 172,
+      "field": "Details"
+    },
+    {
+      "severity": "error",
+      "code": "placeholder",
+      "message": "los placeholders o variables no coinciden con el original",
+      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones101-200_esES.sql",
+      "quest_id": 172,
+      "field": "RewardText"
+    },
+    {
+      "severity": "error",
+      "code": "placeholder",
+      "message": "los placeholders o variables no coinciden con el original",
+      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones101-200_esES.sql",
+      "quest_id": 173,
+      "field": "Details"
+    },
+    {
+      "severity": "error",
+      "code": "placeholder",
+      "message": "los placeholders o variables no coinciden con el original",
+      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones101-200_esES.sql",
+      "quest_id": 173,
+      "field": "RewardText"
+    },
+    {
+      "severity": "error",
+      "code": "placeholder",
+      "message": "los placeholders o variables no coinciden con el original",
+      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones101-200_esES.sql",
+      "quest_id": 174,
+      "field": "Details"
+    },
+    {
+      "severity": "error",
+      "code": "placeholder",
+      "message": "los placeholders o variables no coinciden con el original",
+      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones101-200_esES.sql",
+      "quest_id": 174,
+      "field": "RewardText"
+    },
+    {
+      "severity": "error",
+      "code": "placeholder",
+      "message": "los placeholders o variables no coinciden con el original",
+      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones101-200_esES.sql",
+      "quest_id": 176,
+      "field": "Details"
+    },
+    {
+      "severity": "error",
+      "code": "placeholder",
+      "message": "los placeholders o variables no coinciden con el original",
+      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones101-200_esES.sql",
+      "quest_id": 176,
+      "field": "RewardText"
+    },
+    {
+      "severity": "error",
+      "code": "placeholder",
+      "message": "los placeholders o variables no coinciden con el original",
+      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones101-200_esES.sql",
+      "quest_id": 177,
+      "field": "RewardText"
+    },
+    {
+      "severity": "error",
+      "code": "placeholder",
+      "message": "los placeholders o variables no coinciden con el original",
+      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones101-200_esES.sql",
+      "quest_id": 178,
+      "field": "Details"
+    },
+    {
+      "severity": "error",
+      "code": "html-tag",
+      "message": "las etiquetas HTML no coinciden con el original",
+      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones101-200_esES.sql",
+      "quest_id": 178,
+      "field": "Details"
+    },
+    {
+      "severity": "error",
+      "code": "placeholder",
+      "message": "los placeholders o variables no coinciden con el original",
+      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones101-200_esES.sql",
+      "quest_id": 178,
+      "field": "RewardText"
+    },
+    {
+      "severity": "error",
+      "code": "placeholder",
+      "message": "los placeholders o variables no coinciden con el original",
+      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones101-200_esES.sql",
+      "quest_id": 179,
+      "field": "Details"
+    },
+    {
+      "severity": "error",
+      "code": "placeholder",
+      "message": "los placeholders o variables no coinciden con el original",
+      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones101-200_esES.sql",
+      "quest_id": 179,
+      "field": "RewardText"
+    },
+    {
+      "severity": "error",
+      "code": "placeholder",
+      "message": "los placeholders o variables no coinciden con el original",
+      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones101-200_esES.sql",
+      "quest_id": 180,
+      "field": "RewardText"
+    },
+    {
+      "severity": "error",
+      "code": "html-tag",
+      "message": "las etiquetas HTML no coinciden con el original",
+      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones101-200_esES.sql",
+      "quest_id": 182,
+      "field": "RewardText"
+    },
+    {
+      "severity": "error",
+      "code": "html-tag",
+      "message": "las etiquetas HTML no coinciden con el original",
+      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones101-200_esES.sql",
+      "quest_id": 189,
+      "field": "RewardText"
+    },
+    {
+      "severity": "error",
+      "code": "placeholder",
+      "message": "los placeholders o variables no coinciden con el original",
+      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones101-200_esES.sql",
+      "quest_id": 194,
+      "field": "RewardText"
+    },
+    {
+      "severity": "error",
+      "code": "placeholder",
+      "message": "los placeholders o variables no coinciden con el original",
+      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones101-200_esES.sql",
+      "quest_id": 196,
+      "field": "RewardText"
+    },
+    {
+      "severity": "error",
+      "code": "placeholder",
+      "message": "los placeholders o variables no coinciden con el original",
+      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones101-200_esES.sql",
+      "quest_id": 197,
+      "field": "RewardText"
+    },
+    {
+      "severity": "error",
+      "code": "html-tag",
+      "message": "las etiquetas HTML no coinciden con el original",
+      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones201-300_esES.sql",
+      "quest_id": 223,
+      "field": "Details"
+    },
+    {
+      "severity": "error",
+      "code": "html-tag",
+      "message": "las etiquetas HTML no coinciden con el original",
+      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones201-300_esES.sql",
+      "quest_id": 225,
+      "field": "Details"
+    },
+    {
+      "severity": "error",
+      "code": "html-tag",
+      "message": "las etiquetas HTML no coinciden con el original",
+      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones201-300_esES.sql",
+      "quest_id": 227,
+      "field": "Details"
+    },
+    {
+      "severity": "error",
+      "code": "html-tag",
+      "message": "las etiquetas HTML no coinciden con el original",
+      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones201-300_esES.sql",
+      "quest_id": 227,
+      "field": "RewardText"
+    },
+    {
+      "severity": "error",
+      "code": "html-tag",
+      "message": "las etiquetas HTML no coinciden con el original",
+      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones201-300_esES.sql",
+      "quest_id": 229,
+      "field": "RewardText"
+    },
+    {
+      "severity": "error",
+      "code": "html-tag",
+      "message": "las etiquetas HTML no coinciden con el original",
+      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones201-300_esES.sql",
+      "quest_id": 230,
+      "field": "RewardText"
+    },
+    {
+      "severity": "error",
+      "code": "html-tag",
+      "message": "las etiquetas HTML no coinciden con el original",
+      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones201-300_esES.sql",
+      "quest_id": 231,
+      "field": "Details"
+    },
+    {
+      "severity": "error",
+      "code": "html-tag",
+      "message": "las etiquetas HTML no coinciden con el original",
+      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones201-300_esES.sql",
+      "quest_id": 231,
+      "field": "RewardText"
+    },
+    {
+      "severity": "error",
+      "code": "placeholder",
+      "message": "los placeholders o variables no coinciden con el original",
+      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones201-300_esES.sql",
+      "quest_id": 233,
+      "field": "Details"
+    },
+    {
+      "severity": "error",
+      "code": "html-tag",
+      "message": "las etiquetas HTML no coinciden con el original",
+      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones201-300_esES.sql",
+      "quest_id": 241,
+      "field": "Title"
+    },
+    {
+      "severity": "error",
+      "code": "html-tag",
+      "message": "las etiquetas HTML no coinciden con el original",
+      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones201-300_esES.sql",
+      "quest_id": 242,
+      "field": "Title"
+    },
+    {
+      "severity": "error",
+      "code": "html-tag",
+      "message": "las etiquetas HTML no coinciden con el original",
+      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones201-300_esES.sql",
+      "quest_id": 246,
+      "field": "RewardText"
+    },
+    {
+      "severity": "error",
+      "code": "html-tag",
+      "message": "las etiquetas HTML no coinciden con el original",
+      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones201-300_esES.sql",
+      "quest_id": 251,
+      "field": "RewardText"
+    },
+    {
+      "severity": "error",
+      "code": "html-tag",
+      "message": "las etiquetas HTML no coinciden con el original",
+      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones201-300_esES.sql",
+      "quest_id": 252,
+      "field": "RewardText"
+    },
+    {
+      "severity": "error",
+      "code": "html-tag",
+      "message": "las etiquetas HTML no coinciden con el original",
+      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones201-300_esES.sql",
+      "quest_id": 257,
+      "field": "Details"
+    },
+    {
+      "severity": "error",
+      "code": "html-tag",
+      "message": "las etiquetas HTML no coinciden con el original",
+      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones201-300_esES.sql",
+      "quest_id": 259,
+      "field": "Title"
+    },
+    {
+      "severity": "error",
+      "code": "html-tag",
+      "message": "las etiquetas HTML no coinciden con el original",
+      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones201-300_esES.sql",
+      "quest_id": 260,
+      "field": "Title"
+    },
+    {
+      "severity": "error",
+      "code": "html-tag",
+      "message": "las etiquetas HTML no coinciden con el original",
+      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones201-300_esES.sql",
+      "quest_id": 260,
+      "field": "Details"
+    },
+    {
+      "severity": "error",
+      "code": "placeholder",
+      "message": "los placeholders o variables no coinciden con el original",
+      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones201-300_esES.sql",
+      "quest_id": 263,
+      "field": "Details"
+    },
+    {
+      "severity": "error",
+      "code": "html-tag",
+      "message": "las etiquetas HTML no coinciden con el original",
+      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones201-300_esES.sql",
+      "quest_id": 269,
+      "field": "RewardText"
+    },
+    {
+      "severity": "error",
+      "code": "placeholder",
+      "message": "los placeholders o variables no coinciden con el original",
+      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones201-300_esES.sql",
+      "quest_id": 270,
+      "field": "RewardText"
+    },
+    {
+      "severity": "error",
+      "code": "html-tag",
+      "message": "las etiquetas HTML no coinciden con el original",
+      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones201-300_esES.sql",
+      "quest_id": 271,
+      "field": "RewardText"
+    },
+    {
+      "severity": "error",
+      "code": "placeholder",
+      "message": "los placeholders o variables no coinciden con el original",
+      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones201-300_esES.sql",
+      "quest_id": 279,
+      "field": "RewardText"
+    },
+    {
+      "severity": "error",
+      "code": "html-tag",
+      "message": "las etiquetas HTML no coinciden con el original",
+      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones201-300_esES.sql",
+      "quest_id": 287,
+      "field": "RewardText"
+    },
+    {
+      "severity": "error",
+      "code": "html-tag",
+      "message": "las etiquetas HTML no coinciden con el original",
+      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones201-300_esES.sql",
+      "quest_id": 289,
+      "field": "Details"
+    },
+    {
+      "severity": "error",
+      "code": "html-tag",
+      "message": "las etiquetas HTML no coinciden con el original",
+      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones201-300_esES.sql",
+      "quest_id": 291,
+      "field": "RewardText"
+    },
+    {
+      "severity": "warning",
+      "code": "terminology",
+      "message": "usar «Páramos de Poniente» en lugar de «Páramos de poniente»",
+      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones101-200_esES.sql",
+      "quest_id": 102,
+      "field": "Details"
+    },
+    {
+      "severity": "warning",
+      "code": "terminology",
+      "message": "usar «Páramos de Poniente» en lugar de «Oeste Field»",
+      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones101-200_esES.sql",
+      "quest_id": 102,
+      "field": "RewardText"
+    },
+    {
+      "severity": "warning",
+      "code": "terminology",
+      "message": "usar «Páramos de Poniente» en lugar de «Páramos de poniente»",
+      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones101-200_esES.sql",
+      "quest_id": 109,
+      "field": "Objectives"
+    },
+    {
+      "severity": "warning",
+      "code": "terminology",
+      "message": "usar «Páramos de Poniente» en lugar de «Páramos de poniente»",
+      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones101-200_esES.sql",
+      "quest_id": 109,
+      "field": "Details"
+    },
+    {
+      "severity": "warning",
+      "code": "terminology",
+      "message": "usar «Páramos de Poniente» en lugar de «Páramos de poniente»",
+      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones101-200_esES.sql",
+      "quest_id": 116,
+      "field": "Details"
+    },
+    {
+      "severity": "warning",
+      "code": "terminology",
+      "message": "usar «Páramos de Poniente» en lugar de «Páramos de poniente»",
+      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones101-200_esES.sql",
+      "quest_id": 132,
+      "field": "Objectives"
+    },
+    {
+      "severity": "warning",
+      "code": "terminology",
+      "message": "usar «Páramos de Poniente» en lugar de «Páramos de poniente»",
+      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones101-200_esES.sql",
+      "quest_id": 136,
+      "field": "Details"
+    },
+    {
+      "severity": "warning",
+      "code": "terminology",
+      "message": "usar «Páramos de Poniente» en lugar de «Páramos de poniente»",
+      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones101-200_esES.sql",
+      "quest_id": 141,
+      "field": "Objectives"
+    },
+    {
+      "severity": "warning",
+      "code": "terminology",
+      "message": "usar «Páramos de Poniente» en lugar de «Páramos de poniente»",
+      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones101-200_esES.sql",
+      "quest_id": 141,
+      "field": "Details"
+    },
+    {
+      "severity": "warning",
+      "code": "terminology",
+      "message": "usar «Páramos de Poniente» en lugar de «Páramos de poniente»",
+      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones101-200_esES.sql",
+      "quest_id": 142,
+      "field": "Objectives"
+    },
+    {
+      "severity": "warning",
+      "code": "terminology",
+      "message": "usar «Páramos de Poniente» en lugar de «Páramos de poniente»",
+      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones101-200_esES.sql",
+      "quest_id": 143,
+      "field": "Title"
+    },
+    {
+      "severity": "warning",
+      "code": "terminology",
+      "message": "usar «Páramos de Poniente» en lugar de «Páramos de poniente»",
+      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones101-200_esES.sql",
+      "quest_id": 143,
+      "field": "Objectives"
+    },
+    {
+      "severity": "warning",
+      "code": "terminology",
+      "message": "usar «Páramos de Poniente» en lugar de «Páramos de poniente»",
+      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones101-200_esES.sql",
+      "quest_id": 143,
+      "field": "Details"
+    },
+    {
+      "severity": "warning",
+      "code": "terminology",
+      "message": "usar «Páramos de Poniente» en lugar de «Páramos de poniente»",
+      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones101-200_esES.sql",
+      "quest_id": 144,
+      "field": "Title"
+    },
+    {
+      "severity": "warning",
+      "code": "terminology",
+      "message": "usar «Páramos de Poniente» en lugar de «Páramos de poniente»",
+      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones101-200_esES.sql",
+      "quest_id": 144,
+      "field": "Details"
+    },
+    {
+      "severity": "warning",
+      "code": "terminology",
+      "message": "usar «Páramos de Poniente» en lugar de «Páramos de poniente»",
+      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones101-200_esES.sql",
+      "quest_id": 146,
+      "field": "RewardText"
+    },
+    {
+      "severity": "warning",
+      "code": "terminology",
+      "message": "usar «Páramos de Poniente» en lugar de «Páramos de poniente»",
+      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones101-200_esES.sql",
+      "quest_id": 151,
+      "field": "Objectives"
+    },
+    {
+      "severity": "warning",
+      "code": "terminology",
+      "message": "usar «Páramos de Poniente» en lugar de «Páramos de poniente»",
+      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones101-200_esES.sql",
+      "quest_id": 151,
+      "field": "Details"
+    },
+    {
+      "severity": "warning",
+      "code": "terminology",
+      "message": "usar «Páramos de Poniente» en lugar de «Páramos de poniente»",
+      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones101-200_esES.sql",
+      "quest_id": 152,
+      "field": "Objectives"
+    },
+    {
+      "severity": "warning",
+      "code": "terminology",
+      "message": "usar «Páramos de Poniente» en lugar de «Páramos de poniente»",
+      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones101-200_esES.sql",
+      "quest_id": 152,
+      "field": "Details"
+    },
+    {
+      "severity": "warning",
+      "code": "terminology",
+      "message": "usar «Páramos de Poniente» en lugar de «Páramos de poniente»",
+      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones101-200_esES.sql",
+      "quest_id": 152,
+      "field": "RewardText"
+    },
+    {
+      "severity": "warning",
+      "code": "terminology",
+      "message": "usar «Páramos de Poniente» en lugar de «Páramos de poniente»",
+      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones101-200_esES.sql",
+      "quest_id": 166,
+      "field": "Details"
+    },
+    {
+      "severity": "warning",
+      "code": "terminology",
+      "message": "usar «Páramos de Poniente» en lugar de «Páramos de poniente»",
+      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones101-200_esES.sql",
+      "quest_id": 166,
+      "field": "RewardText"
+    },
+    {
+      "severity": "warning",
+      "code": "terminology",
+      "message": "usar «Páramos de Poniente» en lugar de «Páramos de poniente»",
+      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones101-200_esES.sql",
+      "quest_id": 167,
+      "field": "Details"
+    },
+    {
+      "severity": "warning",
+      "code": "terminology",
+      "message": "usar «Páramos de Poniente» en lugar de «Páramos de poniente»",
+      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones101-200_esES.sql",
+      "quest_id": 180,
+      "field": "Details"
+    },
+    {
+      "severity": "warning",
+      "code": "terminology",
+      "message": "usar «Páramos de Poniente» en lugar de «Páramos de poniente»",
+      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones101-200_esES.sql",
+      "quest_id": 184,
+      "field": "Details"
+    },
+    {
+      "severity": "warning",
+      "code": "terminology",
+      "message": "usar «Ventormenta» en lugar de «Stormwind»",
+      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones_esES.sql",
+      "quest_id": 7,
+      "field": "RewardText"
+    },
+    {
+      "severity": "warning",
+      "code": "terminology",
+      "message": "usar «Ventormenta» en lugar de «Stormwind»",
+      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones_esES.sql",
+      "quest_id": 11,
+      "field": "Details"
+    },
+    {
+      "severity": "warning",
+      "code": "terminology",
+      "message": "usar «Ventormenta» en lugar de «Stormwind»",
+      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones_esES.sql",
+      "quest_id": 21,
+      "field": "RewardText"
+    },
+    {
+      "severity": "warning",
+      "code": "terminology",
+      "message": "usar «Ventormenta» en lugar de «Stormwind»",
+      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones_esES.sql",
+      "quest_id": 36,
+      "field": "RewardText"
+    },
+    {
+      "severity": "warning",
+      "code": "terminology",
+      "message": "usar «Ventormenta» en lugar de «Stormwind»",
+      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones_esES.sql",
+      "quest_id": 56,
+      "field": "Details"
+    },
+    {
+      "severity": "warning",
+      "code": "terminology",
+      "message": "usar «Ventormenta» en lugar de «Stormwind»",
+      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones_esES.sql",
+      "quest_id": 59,
+      "field": "Objectives"
+    },
+    {
+      "severity": "warning",
+      "code": "terminology",
+      "message": "usar «Ventormenta» en lugar de «Stormwind»",
+      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones_esES.sql",
+      "quest_id": 60,
+      "field": "Details"
+    },
+    {
+      "severity": "warning",
+      "code": "terminology",
+      "message": "usar «Ventormenta» en lugar de «Stormwind»",
+      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones_esES.sql",
+      "quest_id": 70,
+      "field": "Details"
+    },
+    {
+      "severity": "warning",
+      "code": "terminology",
+      "message": "usar «Ventormenta» en lugar de «Stormwind»",
+      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones_esES.sql",
+      "quest_id": 78,
+      "field": "Details"
+    },
+    {
+      "severity": "warning",
+      "code": "terminology",
+      "message": "usar «Ventormenta» en lugar de «Stormwind»",
+      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones_esES.sql",
+      "quest_id": 89,
+      "field": "Details"
+    },
+    {
+      "severity": "warning",
+      "code": "terminology",
+      "message": "usar «Ventormenta» en lugar de «Stormwind»",
+      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones_esES.sql",
+      "quest_id": 90,
+      "field": "Objectives"
+    },
+    {
+      "severity": "warning",
+      "code": "terminology",
+      "message": "usar «Ventormenta» en lugar de «Stormwind»",
+      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones_esES.sql",
+      "quest_id": 90,
+      "field": "Details"
+    },
+    {
+      "severity": "warning",
+      "code": "terminology",
+      "message": "usar «Ventormenta» en lugar de «Stormwind»",
+      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones_esES.sql",
+      "quest_id": 91,
+      "field": "Details"
+    },
+    {
+      "severity": "warning",
+      "code": "terminology",
+      "message": "usar «Ventormenta» en lugar de «Stormwind»",
+      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones_esES.sql",
+      "quest_id": 92,
+      "field": "Details"
+    }
+  ]
+}
