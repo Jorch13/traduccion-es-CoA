@@ -261,7 +261,14 @@ INSERT INTO
         `VerifiedBuild`
     )
 VALUES
-    (108, 'esES', 'Recompensa misteriosa', '', '', 0) AS new_vals ON DUPLICATE KEY
+    (
+        108,
+        'esES',
+        '<TXT> Recompensa misteriosa',
+        '',
+        '',
+        0
+    ) AS new_vals ON DUPLICATE KEY
 UPDATE `Title` = new_vals.`Title`,
 `Objectives` = new_vals.`Objectives`,
 `Details` = new_vals.`Details`,
@@ -319,7 +326,7 @@ VALUES
         'esES',
         'Análisis de partes de insecto',
         'Consulta en Gadgetzan al alquimista Pestlezugg sobre su análisis de las partes de insecto.',
-        'Voy a dedicar un tiempo a examinar el equipo de topografía de Scrimshank... así como a ordenar sus efectos personales. Tengo el extraño presentimiento de que este no será nuestro último encontronazo con esos insectos.$B$BMe gustaría que comprobaras con el alquimista Pestlezugg si ya ha tenido ocasión de analizar las partes de insecto que le enviamos. Si están listas, $g chico : chica;, tráemelas.',
+        'Voy a dedicar un tiempo a revisar el equipo topográfico de Scrimshank... y también a poner en orden sus pertenencias personales. Me da en la nariz que esta no será la última baja que suframos contra estos bichos.$B$BMe gustaría que comprobaras con el alquimista Pestlezugg si ha tenido oportunidad de procesar las partes de insecto que le enviamos. Si están listas, tráemelas.',
         0
     ) AS new_vals ON DUPLICATE KEY
 UPDATE `Title` = new_vals.`Title`,
@@ -571,7 +578,7 @@ VALUES
         'esES',
         'Cerveza Trueno',
         'Lleva a Grimbooze Trueno 5 unidades de lúpulo para completar su brebaje especial.',
-        '¡Date prisa, amigo mío, muévete con ligereza!$b$bPara que nuestra buena cerveza sepa$b$bmás a cerveza y menos a potaje,$b$bhay que añadirle lúpulo para hacer la bebida.',
+        '¡Date prisa, amigo mío, muévete con ligereza!$b$bPara que nuestra buena cerveza sepa$b$bmás a cerveza y menos a estofado,$b$bhace falta lúpulo para hacer la bebida.',
         0
     ) AS new_vals ON DUPLICATE KEY
 UPDATE `Title` = new_vals.`Title`,
@@ -585,7 +592,7 @@ VALUES
     (
         117,
         'esES',
-        '¡Lúpulo y malta, levadura y cebada!$b$bEl paladar siente una auténtica maravilla,$b$bno hace falta ruego ni súplica,$b$b¡porque la cerveza Trueno llega en un barril!',
+        'Lúpulo y cebada, levadura y malta,$b$bel paladar siente un asalto sin falta;$b$bno hace falta rogar ni suplicar,$b$b¡que la cerveza Trueno en barril va a llegar!',
         0
     ) AS new_vals ON DUPLICATE KEY
 UPDATE `RewardText` = new_vals.`RewardText`,
@@ -1193,7 +1200,7 @@ VALUES
     (
         134,
         'esES',
-        '¡Gracias... bueno, gracias a ti, $N! Te has ganado con creces tu recompensa.$B¡Ah, qué noches tan felices nos esperan!',
+        'Gracias a los No... bueno, ¡gracias a TI, $N! Te has ganado tu recompensa con creces.$B$B¡Ajá! ¡Felices! ¡Felices noches nos esperan!',
         0
     ) AS new_vals ON DUPLICATE KEY
 UPDATE `RewardText` = new_vals.`RewardText`,
@@ -1285,7 +1292,7 @@ VALUES
     (
         137,
         'esES',
-        'Compensación de Ventormenta',
+        '<NYI> <TXT> Condecoración de Ventormenta',
         'El general Marcus Jonathan, en Ventormenta, aceptará una condecoración del bosque de Elwynn. Entregarle ese documento te recompensará con un escudo o una armadura a elegir.',
         'Si consigues una distinción de uno de nuestros mariscales, tráemela. Te servirá para conseguir unos guantes con el emblema del león.',
         0
@@ -1322,12 +1329,7 @@ UPDATE `Title` = new_vals.`Title`,
 INSERT INTO
     `quest_offer_reward_locale` (`ID`, `locale`, `RewardText`, `VerifiedBuild`)
 VALUES
-    (
-        138,
-        'esES',
-        '¡Buen trabajo, cazatesoros!',
-        0
-    ) AS new_vals ON DUPLICATE KEY
+    (138, 'esES', '¡Buen trabajo, cazatesoros!', 0) AS new_vals ON DUPLICATE KEY
 UPDATE `RewardText` = new_vals.`RewardText`,
 `VerifiedBuild` = new_vals.`VerifiedBuild`;
 
@@ -1887,7 +1889,7 @@ VALUES
         'esES',
         'Devuelve el peine',
         'Devuelve el peine de pelo espectral a Madame Eva en Villa Oscura.',
-        '¡NO!$B¡Toma, llévate este peine y lárgate de aquí!$B¡Soy un monstruo y nadie volverá a verme guapa nunca más!$B',
+        '¡NO!$B$B¡Llévatelo, quítame este peine de delante!$B$B¡Soy un monstruo y nadie volverá a verme hermosa nunca más!',
         0
     ) AS new_vals ON DUPLICATE KEY
 UPDATE `Title` = new_vals.`Title`,
@@ -1923,7 +1925,7 @@ VALUES
         'esES',
         'La Hermandad Defias',
         'Sirve de escolta al traidor Defias hasta la guarida secreta de la Hermandad Defias. Cuando el traidor Defias te indique dónde se esconden VanCleef y los suyos, vuelve junto a Gryan Stoutmantle con la información.',
-        '¿Conque Gryan Stoutmantle manda a un enclenque $r como tú a protegerme? Ya veremos si das la talla. Mejor tráete también a unos amigos.$b¿Sabes cómo va esto, no? Tú me cubres las espaldas y yo te llevo a la guarida Defias. Pero no te separes de mí. La Hermandad Defias quiere mi cabeza ahora mismo. Si me ven contigo, intentarán matarme.$bAvísame cuando tú y los que quieras reunir estéis listos para partir.$b',
+        '¿Conque Stoutmantle envía a un $r enclenque como tú a protegerme? Supongo que tendrá que servir. Será mejor que traigas también a unos amigos.$b$bSabes cuál es el trato, ¿no? Tú me cubres las espaldas y yo te llevo a la guarida de los Defias. Pero procura quedarte bien cerca de mí. La banda de los Defias quiere mi cabeza ahora mismo. Si me ven contigo, intentarán matarme.$b$bAvísame cuando tú y los amigos que puedas reunir estéis listos para salir.',
         0
     ) AS new_vals ON DUPLICATE KEY
 UPDATE `Title` = new_vals.`Title`,
@@ -2117,7 +2119,7 @@ VALUES
     (
         160,
         'esES',
-        'Ebonlocke examina la carta...$B¿Qué idioma es este? Parece antiguo... No puedo leerlo.$B',
+        '<Ello mira la carta...>$B$B¿Qué idioma es este? Parece antiguo... No puedo leerlo.',
         0
     ) AS new_vals ON DUPLICATE KEY
 UPDATE `RewardText` = new_vals.`RewardText`,

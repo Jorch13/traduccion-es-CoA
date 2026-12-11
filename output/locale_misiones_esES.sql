@@ -1871,7 +1871,7 @@ VALUES
         'esES',
         'Velas grandes de cera',
         'Consigue velas grandes de cera de los kóbolds en el Bosque de Elwynn.',
-        '¡Hola, $gbuen señor:mi señora;! ¿Tienes un momento?$B$BMi hermano y yo regentamos una botica en Ventormenta, y estoy aquí para recoger velas grandes por su cera. ¿Puedes ayudarme?$B$BPuedes conseguir velas grandes de los kóbolds, y he oído rumores de que están infestando las minas de Elwynn... la mina de Villadorada al sur y la mina de Jaspe al este. Te sugiero que busques velas en uno de esos lugares.',
+        '¡Hola, $gbuen señor:mi señora;! ¿Tienes un momento?$B$BMi hermano y yo regentamos una botica en Ventormenta, y estoy aquí para recoger velas grandes por su cera. ¿Puedes ayudarme?$B$BPuedes conseguir velas grandes de los kóbolds, y he oído rumores de que están infestando las minas de Elwynn... la mina de Villadorada al sur y la mina de Jaspe al este. Te sugiero que busques velas en uno de esos lugares.'
         0
     ) AS new_vals ON DUPLICATE KEY
 UPDATE `Title` = new_vals.`Title`,
@@ -2681,7 +2681,7 @@ VALUES
     (
         84,
         'esES',
-        'Mmm, delicioso! Este pastel es el mejor! Creo que mi memoria está empezando a regresar...',
+        'Mmm, ¡qué rico! Este pastel es el mejor.$b$bCreo que estoy recuperando la memoria...',
         0
     ) AS new_vals ON DUPLICATE KEY
 UPDATE `RewardText` = new_vals.`RewardText`,
@@ -2717,7 +2717,7 @@ VALUES
     (
         85,
         'esES',
-        '¿Perdiste un qué? Pues no me robaron ninguna collana, porque yo no soy ladrón!Posiblemente podría saber quién lo hizo, pero...<sonrisa>...tengo demasiada hambre para recordarlo.',
+        '¿Que perdiste qué? Bueno, yo no me llevé ningún collar, ¡porque no soy ningún ladrón!$b$bTal vez sepa quién lo hizo, pero...<grin>...tengo demasiada hambre para acordarme.',
         0
     ) AS new_vals ON DUPLICATE KEY
 UPDATE `RewardText` = new_vals.`RewardText`,
@@ -2825,7 +2825,7 @@ VALUES
     (
         88,
         'esES',
-        '¡Gracias al cielo! Ese cerdo estaba creciendo tanto que nos habría comido toda la cosecha! Gracias, $N.$b$b Ahora, ¿te conviene alguno de estos?',
+        'Los Brackwell tienen un cerdo ganador de premios, Princesa. ¡La cerda es ENORME, y se puso así colándose aquí y comiéndose mis verduras!$B$BAsí que antes de que llegue a nuestros campos... ¡Princesa tiene que morir! ¡Tráeme su collar como prueba de la hazaña y te daré algo por tus molestias!$B$BPrincesa suele andar por el Bancal de Calabazas de los Brackwell, al este y más allá de la granja de los MacLure. ¡Atrápala antes de que le entre hambre y vuelva aquí!',
         0
     ) AS new_vals ON DUPLICATE KEY
 UPDATE `RewardText` = new_vals.`RewardText`,
