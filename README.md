@@ -95,8 +95,8 @@ python -X utf8 revisar_hallazgos.py --severidad error --archivo output/ --limite
 
 Opciones principales de revisar_hallazgos.py:
 | Opción | Uso |
-| --- | --- |
-| --reporte | Ruta al archivo JSON del reporte (por defecto output/reporte_cobertura.json). |
+| ---- | --- |
+| --reporte  | Ruta al archivo JSON del reporte (por defecto output/reporte_cobertura.json). |
 | --severidad | Filtra por error o warning. |
 | --codigo | filtra por código de hallazgo (missing, untranslated, placeholder o terminology). |
 | --archivo | filtra por subcadena en la ruta del archivo afectado. |
