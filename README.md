@@ -86,22 +86,23 @@ python -X utf8 revisar_hallazgos.py --report output/reporte_cobertura-local.json
 python -X utf8 revisar_hallazgos.py --report output/reporte_cobertura-local.json --severidad error --codigo untranslated --limite 0
 ```
 
-- Opciones principales de revisar_hallazgos.py:
+Listar todos los hallazgos de un código concreto (por ejemplo, untranslated o placeholder) o de un archivo SQL:
+```bash
+python -X utf8 revisar_hallazgos.py --severidad error --codigo untranslated --limite 0
+python -X utf8 revisar_hallazgos.py --severidad error --codigo placeholder --limite 0
+python -X utf8 revisar_hallazgos.py --severidad error --archivo output/ --limite 0
+```
 
+- Opciones principales de revisar_hallazgos.py:
 | Opción | Uso |
 | --- | --- |
-|--reporte | Ruta al archivo JSON del reporte (por defecto output/reporte_cobertura.json). |
-|--severidad | Filtra por error o warning. |
-
---codigo: filtra por código de hallazgo (como missing, untranslated, placeholder o terminology).
-
---archivo: filtra por subcadena en la ruta del archivo afectado.
-
---limite: número máximo de resultados a mostrar (0 muestra todos; por defecto 50).
-
---ids: muestra únicamente los IDs de misión únicos si el reporte los incluye.
-
---resumen: muestra solo el resumen general sin el desglose de hallazgos.
+| --reporte | Ruta al archivo JSON del reporte (por defecto output/reporte_cobertura.json). |
+| --severidad | Filtra por error o warning. |
+| --codigo | filtra por código de hallazgo (missing, untranslated, placeholder o terminology). |
+| --archivo | filtra por subcadena en la ruta del archivo afectado. |
+| --limite | número máximo de resultados a mostrar (0 muestra todos; por defecto 50). |
+| --ids | muestra únicamente los IDs de misión únicos si el reporte los incluye. |
+| --resumen | muestra solo el resumen general sin el desglose de hallazgos. |
 
 ### Auditar y mantener la caché
 
