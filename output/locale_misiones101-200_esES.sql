@@ -2465,8 +2465,7 @@ VALUES
         'esES',
         'Una nueva amenaza',
         'Balir Martillo Frío quiere que mates a 6 troggs Piel Tosca y a 6 troggs Brutotes Piel Tosca.',
-        'Espero que estés aquí para echarnos una mano, $c. Tras el último ataque de los troggs, nos vendría de perlas toda la ayuda posible.$b$bHe oído que esos bichos han salido por todas partes, y parece que el Valle de Frío no es excepción. Los han visto por todas las colinas del sureste y cerca del lago helado.$b$bY por si fuera poco, hace apenas unas noches atacaron y tomaron nuestro campamento del oeste.$b$bAndamos algo escasos de gente por aquí, $gmuchacho:muchacha;, y necesitamos brazos fuertes para echar a los troggs.',
-        0
+'Espero que estés aquí para echarnos una mano, $c. Tras el último ataque de los troggs, nos vendría de perlas toda la ayuda posible.$b$bHe oído que esos bichos han salido por todas partes, y parece que el Valle de Frío no es excepción. Los han visto por todas las colinas del sureste y cerca del lago helado.$b$bY por si fuera poco, hace apenas unas noches atacaron y tomaron nuestro campamento del oeste.$b$bAndamos algo escasos de gente por aquí, $gmuchacho:muchacha;, y necesitamos brazos fuertes para echar a los troggs.',        0
     ) AS new_vals ON DUPLICATE KEY
 UPDATE `Title` = new_vals.`Title`,
 `Objectives` = new_vals.`Objectives`,
@@ -2501,7 +2500,7 @@ VALUES
         'esES',
         'El secreto de la torre',
         'Busca los documentos en lo alto de la torre al norte de Ventormenta y entrégaselos a Khelden Bremen.',
-        'Hay unos documentos importantes en lo alto de la torre al norte de Ventormenta, en el Valle de los Héroes. Necesito que te hagas con ellos. Están vigilados por guardias peligrosos, así que no será fácil. Si logras traerme esos documentos, te enseñaré un truco.',
+        'Has sido muy amable conmigo, $N. Nunca soñé que me fuera a divertir tanto durante la Semana de los Niños. Gracias. No quiero estar triste por lo que me ha pasado ni nada de eso; mis padres siempre me dijeron que me sobrepusiera a cualquier cosa mala que ocurra. ¿Sabes?, cuando sea mayor quiero ser un héroe... justo como tú.$B$BMe da pena decirlo, pero ya es hora de volver a casa. ¡Vamos y le diré a la matrona qué persona tan increíble eres!',
         0
     ) AS new_vals ON DUPLICATE KEY
 UPDATE `Title` = new_vals.`Title`,
@@ -2515,7 +2514,7 @@ VALUES
     (
         171,
         'esES',
-        'Excelente... Muy bien hecho, $N. Aquí tienes tu recompensa.',
+        'Que los cielos te bendigan, $N. Has hecho por Randis más de lo que la mayoría jamás pensaría hacer por él. Gracias; eres una estrella brillante en los cielos de la Alianza.$b$bPor favor, si puedes sacar un rato, vuelve a visitarnos. Sé que a Randis le gustaría, y a mí también.',
         0
     ) AS new_vals ON DUPLICATE KEY
 UPDATE `RewardText` = new_vals.`RewardText`,
