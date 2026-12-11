@@ -68,25 +68,34 @@ def extraer_campos_sql_por_id(sql_text: str) -> dict[tuple[int, str], str]:
 
 
 def cargar_json_originales() -> dict[tuple[int, str], str]:
-    """Extrae textos originales en inglés desde bloque_locale_sql de los JSON en ./data/."""
-    originales: dict[tuple[int, str], str] = {}
-    for json_path in sorted((BASE_DIR / "data").glob("*.json")):
-        if "cache" in json_path.name.lower() or json_path.name.endswith(".bak.json"):
-            continue
-        try:
-            payload = json.loads(json_path.read_text(encoding="utf-8"))
-        except Exception as exc:
-            print(f"Aviso: no se pudo leer {json_path.name}: {exc}")
-            continue
+  """Extrae textos originales en inglés desde bloque_locale_sql de los JSON en ./data/."""
+  originales: dict[tuple[int, str], str] = {}
+  for json_path in sorted((BASE_DIR / "data").glob("*.json")):
+    if "cache" in json_path.name.lower() or json_path.name.endswith(".bak.json"):
+      continue
+    try:
+      payload = json.loads(json_path.read_text(encoding="utf-8"))
+    except Exception as exc:
+      print(f"Aviso: no se pudo leer {json_path.name}: {exc}")
+      continue
 
-        rows = payload.get("rows", payload if isinstance(payload, list) else [])
-        for row in rows:
-            if not isinstance(row, dict):
-                continue
-            bloque = row.get("bloque_locale_sql")
-            if isinstance(bloque, str) and bloque.strip():
-                originales.update(extraer_campos_sql_por_id(bloque))
-    return originales
+    if isinstance(payload, list):
+      rows = payload
+    elif isinstance(payload, dict):
+      rows = payload.get("rows", [])
+    else:
+      rows = []
+
+    if not isinstance(rows, list):
+      continue
+
+    for row in rows:
+      if not isinstance(row, dict):
+        continue
+      bloque = row.get("bloque_locale_sql")
+      if isinstance(bloque, str) and bloque.strip():
+        originales.update(extraer_campos_sql_por_id(bloque))
+  return originales
 
 
 def main() -> None:

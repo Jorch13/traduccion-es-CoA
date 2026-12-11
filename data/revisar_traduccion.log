@@ -1,21 +1,65 @@
+[DIFERENCIA CONSERVADA] (1, 'Title') | EN: "Kanrethad's Quest"
+    CACHÉ : La Caza de Kanrethad
+    SQL   : Vuelve del mundo de la muerte
+[DIFERENCIA CONSERVADA] (1, 'Objectives') | EN: 'Speak to Kanrethad to restore your talents, weapon and mount.'
+    CACHÉ : Habla con Kanrethad para restaurar tus talentos, arma y montura.
+    SQL   : Habla con el espíritu que te aguarda.
+[DIFERENCIA CONSERVADA] (26, 'Title') | EN: 'A Lesson to Learn'
+    CACHÉ : Una lección que aprender
+    SQL   : La lección del agua
+[DIFERENCIA CONSERVADA] (26, 'Objectives') | EN: 'Speak with Dendrite Starblaze in the village of Nighthaven, Moonglade.'
+    CACHÉ : Habla con Dendrite Starblaze en el pueblo de Nighthaven, Moonglade.
+    SQL   : Viaja a Claro de la Luna y habla con Dendrite Llamaestelar.
+[DIFERENCIA CONSERVADA] (27, 'Title') | EN: 'A Lesson to Learn'
+    CACHÉ : Una lección que aprender
+    SQL   : La lección del agua
+[DIFERENCIA CONSERVADA] (27, 'Objectives') | EN: 'Speak with Dendrite Starblaze in the village of Nighthaven, Moonglade.'
+    CACHÉ : Habla con Dendrite Starblaze en el pueblo de Nighthaven, Moonglade.
+    SQL   : Viaja a Claro de la Luna y habla con Dendrite Llamaestelar.
 [SOSPECHOSO OMITIDO] (28, 'Objectives') | EN: "Find a Shrine Bauble in Lake Elune'ara, and take it to the Shrine of Remulos in northweste" | ES: 'Encuentra un Relicario del Templo en el Lago Eluneara y ñúmelo al Templo de Remulos en el noroeste de la Selva Lunar. Un'
 [SOSPECHOSO OMITIDO] (29, 'Objectives') | EN: "Find a Shrine Bauble in Lake Elune'ara, and take it to the Shrine of Remulos in northweste" | ES: 'Encuentra un Relicario del Templo en el Lago Eluneara y ñúmelo al Templo de Remulos en el noroeste de la Selva Lunar. Un'
 [DIFERENCIA CONSERVADA] (32, 'Title') | EN: 'Rise of the Silithid'
     CACHÉ : El avance de los silítidos
     SQL   : Subida de los Silithidos
-[SOSPECHOSO OMITIDO] (36, 'Details') | EN: "I never thought the day would come when I'd leave the farm.  But the fields are overrun wi" | ES: 'Nunca pensé que el día llegaría en que abandonaría la granja. Pero los campos están invadidos por ladrones y ahora es de'
+[DIFERENCIA CONSERVADA] (36, 'Title') | EN: 'Westfall Stew'
+    CACHÉ : Sopapilla de Westfall
+    SQL   : Estofado de los Páramos de Poniente
+[DIFERENCIA CONSERVADA] (36, 'Objectives') | EN: 'Verna Furlbrow wants you to deliver her recipe for Westfall Stew to Salma Saldea'
+    CACHÉ : Verna Furlbrow quiere que le entregues su receta para Sopapilas de Occidente a Salma Saldean.
+    SQL   : Lleva la receta de estofado de los Páramos de Poniente a Salma Saldean.
 [SOSPECHOSO OMITIDO] (40, 'Details') | EN: "$N, there's a new threat in Elwynn Forest!  Murlocs are swimming up the streams of eastern" | ES: '$N, hay un nuevo peligro en el Bosque de Elwynn! Los murlocos están nadando por los arroyos del este de Elwynn, asustand'
 [SOSPECHOSO OMITIDO] (46, 'Title') | EN: 'Bounty on Murlocs' | ES: 'Recompensa por murlocos'
 [SOSPECHOSO OMITIDO] (52, 'Objectives') | EN: 'Kill 8 Prowlers and 5 Young Forest Bears, and then return to Guard Thomas at the east Elwy' | ES: 'Matear a 8 Escurridizos y a 5 Jovenes Oso Silvestre, y luego regresa a Guardia Tomás en el puente este de Elwynn.'
 [DIFERENCIA CONSERVADA] (55, 'Objectives') | EN: "Use Morbent's Bane on Morbent Fel, kill Morbent Fel, then return Morbent's Bane "
     CACHÉ : Usa Morbent's Bane en Morbent Fel, mata a Morbent Fel, luego devuelve Morbent's Bane a Sven en su campamento.
     SQL   : Usa Morbents Bane en Morbent Fel, mata a Morbent Fel, luego devuelve Morbents Bane a Sven en su campamento.
+[DIFERENCIA CONSERVADA] (60, 'Title') | EN: 'Kobold Candles'
+    CACHÉ : Candelas de kobolds
+    SQL   : Velas grandes de cera
+[DIFERENCIA CONSERVADA] (60, 'Objectives') | EN: 'Bring 8 Large Candles to William Pestle in Goldshire.'
+    CACHÉ : Trae 8 Velas Grandes a William Mortero en Oroshire.
+    SQL   : Consigue velas grandes de cera de los kóbolds en el Bosque de Elwynn.
+[DIFERENCIA CONSERVADA] (73, 'Title') | EN: '<TXT> No Reward'
+    CACHÉ : Sin recompensa
+    SQL   : <TXT> Sin recompensa
+[DIFERENCIA CONSERVADA] (84, 'Details') | EN: 'Here you go.  And when you give this pie to that Billy, you tell him I hope he c'
+    CACHÉ : Aquí tienes. Y cuando le des este pastel a ese Billy, dile que espero que se lo trague whole!
+    SQL   : Aquí tienes. Y cuando le des este pastel a ese Billy, dile que espero que se lo trague entero!
+[DIFERENCIA CONSERVADA] (88, 'Objectives') | EN: 'Kill Princess, grab her collar, then bring it back to Ma Stonefield at the Stone'
+    CACHÉ : Mate a la princesa, agarra su collar y luego devuélvelo a Ma Stonefield en la Granja Stonefield.
+    SQL   : Tráele el collar de Princesa al granjero Pendelton en los viñedos Maclure.
 [DIFERENCIA CONSERVADA] (33, 'RewardText') | EN: "'Twas a grim task, friend, but you held up your part of the bargain.\r\n\r\nI have s"
     CACHÉ : Fue una tarea sombría, amigo, pero mantuviste tu parte del trato.
 
 Tengo algunas cosas aquí que podrías querer – ¡elige lo que te plazca!
     SQL   : Fue una tarea sombría, amigo, pero mantuviste tu parte del trato. Tengo algunas cosas aquí que podrías querer - ¡elige lo que te plazca!
 [SOSPECHOSO OMITIDO] (35, 'RewardText') | EN: "Yes, murlocs have settled in and around the streams of eastern Elwynn. We don't know why t" | ES: 'Sí, los murlocos se han asentado en y alrededor de los arroyos del este de Elwynn. No sabemos por qué están aquí, pero s'
+[DIFERENCIA CONSERVADA] (87, 'RewardText') | EN: 'Oh, you found it! Thank you, thank you dear!$B$BHere, take this. It was my husba'
+    CACHÉ : ¡Oh, lo encontraste! Gracias, gracias querida:$B$BAquí, toma esto. Era del que era mi esposo y siempre decía que era un objeto afortunado. ¡Si solo no lo hubiera olvidado en su última campaña asalto militar! *suspiro*
+    SQL   : ¡Oh, lo encontraste! Gracias, gracias querida:$B$BAquí, toma esto. Era del que era mi esposo y siempre decía que era un objeto afortunado. ¡Si solo no lo hubiera olvidado en su última campaña militar! *suspiro*
+[DIFERENCIA CONSERVADA] (88, 'RewardText') | EN: "Thank goodness! That pig was getting so big she'd have eaten our whole crop! Tha"
+    CACHÉ : ¡Gracias al cielo! Ese cerdo estaba creciendo tanto que nos habría comido toda la cosecha! Gracias, $N.$b$b Ahora, ¿te conviene alguno de estos?
+    SQL   : ¡Menos mal! ¡Ese cerdo se estaba poniendo tan grande que se habría comido toda nuestra cosecha! Gracias, $N.$b$bAhora, ¿te conviene alguna de estas opciones?
 [SOSPECHOSO OMITIDO] (101, 'Details') | EN: 'As the mystical taint creeps through the forest, the need for self-protection is undeniabl' | ES: 'Conforme el misticismo corrupto se cuela por el bosque, la necesidad de protección propia es indiscutible, $N. Las brisa'
 [DIFERENCIA CONSERVADA] (106, 'Objectives') | EN: "Give Maybell's Love Letter to Tommy Joe Stonefield."
     CACHÉ : Da la carta de amor de Maybell a Tommy Joe Stonefield.
@@ -23,12 +67,18 @@ Tengo algunas cosas aquí que podrías querer – ¡elige lo que te plazca!
 [DIFERENCIA CONSERVADA] (107, 'Objectives') | EN: "Take Gramma Stonefield's Note to William Pestle."
     CACHÉ : Entrega el papelote de Gramma Piedrafuerte a William Plaga.
     SQL   : Entrega la nota de la abuela Stonefield a William Pestle.
+[DIFERENCIA CONSERVADA] (108, 'Title') | EN: '<TXT> Mystery Reward'
+    CACHÉ : Recompensa misteriosa
+    SQL   : <TXT> Recompensa misteriosa
 [DIFERENCIA CONSERVADA] (109, 'Details') | EN: "Looks to me you've seen quite a bit of combat in your time, $c.  If you haven't "
     CACHÉ : Me parece que has visto bastante combate en tu tiempo, $c. Si aún no lo hiciste, deberías informarte con Gryan Stoutmantle. Él encabeza la Milicia del Pueblo, cuyo objetivo es proteger los campos de Westfall. Estoy seguro de que podría usar tu ayuda. Normalmente puedes encontrarlo en el torreón de piedra en la Colina del Sentinela, justo fuera del camino en medio de Westfall.
     SQL   : Me parece que ya has visto bastante combate en tu vida, $c. Si aún no lo has hecho, deberías presentarte ante Gryan Stoutmantle. Dirige la Milicia del Pueblo, cuyo objetivo es proteger las tierras de los Páramos de Poniente. Seguro que le vendrá bien tu ayuda. Suele encontrarse en el torreón de piedra de la Colina del Centinela, justo al lado del camino, en mitad de los Páramos de Poniente.
+[DIFERENCIA CONSERVADA] (110, 'Details') | EN: "I'm going to spend some time taking a look at Scrimshank's surveying gear... as "
+    CACHÉ : Voy a dedicar un tiempo a examinar el equipo de topografía de Scrimshank... así como a ordenar sus efectos personales. Tengo el extraño presentimiento de que este no será nuestro último encontronazo con esos insectos.$B$BMe gustaría que comprobaras con el alquimista Pestlezugg si ya ha tenido ocasión de analizar las partes de insecto que le enviamos. Si están listas, $g chico : chica;, tráemelas.
+    SQL   : Voy a dedicar un tiempo a revisar el equipo topográfico de Scrimshank... y también a poner en orden sus pertenencias personales. Me da en la nariz que esta no será la última baja que suframos contra estos bichos.$B$BMe gustaría que comprobaras con el alquimista Pestlezugg si ha tenido oportunidad de procesar las partes de insecto que le enviamos. Si están listas, tráemelas.
 [DIFERENCIA CONSERVADA] (117, 'Details') | EN: 'Hurry, my friend, move with haste $bIn order for our rich lager to taste $bMore '
     CACHÉ : ¡Date prisa, amigo mío, muévete con ligereza!$BPara que nuestra buena cerveza sepa$Bmás a cerveza y menos a potaje,$Bhay que añadirle lúpulo para hacer la bebida.
-    SQL   : ¡Date prisa, amigo mío, muévete con ligereza!$b$bPara que nuestra buena cerveza sepa$b$bmás a cerveza y menos a potaje,$b$bhay que añadirle lúpulo para hacer la bebida.
+    SQL   : Date prisa, amigo mío, muévete con ligereza $bPara que nuestra cerveza oscura sepa $bMás a cerveza y menos a estofado, $bHace falta lúpulo para hacer la bebida.
 [DIFERENCIA CONSERVADA] (126, 'Objectives') | EN: "Bring Yowler's Paw to Verner Osgood in Lakeshire."
     CACHÉ : Trae la Zarpita de Gruñón a Verner Osgood en Aguasbajas.
     SQL   : Trae la pata de Aullador a Verner Osgood en Lakeshire.
@@ -44,6 +94,9 @@ Tengo algunas cosas aquí que podrías querer – ¡elige lo que te plazca!
 [DIFERENCIA CONSERVADA] (136, 'Objectives') | EN: "Find Captain Sanders' footlocker and search it for the next clue."
     CACHÉ : Busca el baúl de pies del Capitán Sanders y busca en él el siguiente indicio.
     SQL   : Busca el baúl de los pies del capitán Sanders y revisa su interior en busca de la siguiente pista.
+[DIFERENCIA CONSERVADA] (137, 'Title') | EN: '<NYI> <TXT> Stormwind Commendation'
+    CACHÉ : Compensación de Ventormenta
+    SQL   : <NYI> <TXT> Condecoración de Ventormenta
 [DIFERENCIA CONSERVADA] (138, 'Title') | EN: "Captain Sanders' Hidden Treasure"
     CACHÉ : El Tesoro Oculto del Capitán Sanders
     SQL   : El tesoro oculto del capitán Sanders
@@ -101,6 +154,9 @@ Tengo algunas cosas aquí que podrías querer – ¡elige lo que te plazca!
 [DIFERENCIA CONSERVADA] (169, 'Objectives') | EN: "Kill Gath'Ilzogg and bring his head to Magistrate Solomon in Lakeshire for the r"
     CACHÉ : Mate a Gath'Ilzogg y trae su cabeza al Magistrado Solomon en Lakeshire para recibir tu recompensa.
     SQL   : Mata a Gath'Ilzogg y lleva su cabeza al magistrado Solomon en Lakeshire para recibir tu recompensa.
+[DIFERENCIA CONSERVADA] (170, 'Details') | EN: "I hope you're here to lend us a hand, $c. After the last trogg attack, we could "
+    CACHÉ : Espero que estés aquí para echarnos una mano, $c. Tras el último ataque de los troggs, nos vendría de perlas toda la ayuda posible.$b$bHe oído que esos bichos han salido por todas partes, y parece que el Valle de Frío no es excepción. Los han visto por todas las colinas del sureste y cerca del lago helado.$b$bY por si fuera poco, hace apenas unas noches atacaron y tomaron nuestro campamento del oeste.$b$bAndamos algo escasos de gente por aquí, $g muchacho : muchacha;, y necesitamos brazos fuertes para echar a los troggs.
+    SQL   : Espero que estés aquí para echarnos una mano, $c. Tras el último ataque de los troggs, nos vendría de perlas toda la ayuda posible.$b$bHe oído que esos bichos han salido por todas partes, y parece que el Valle de Frío no es excepción. Los han visto por todas las colinas del sureste y cerca del lago helado.$b$bY por si fuera poco, hace apenas unas noches atacaron y tomaron nuestro campamento del oeste. $b$bAndamos algo escasos de gente por aquí, $g lad : lass;, y necesitamos brazos fuertes para ayudar a echar a los troggs.
 [DIFERENCIA CONSERVADA] (172, 'Title') | EN: "Children's Week"
     CACHÉ : Semana de los Niños
     SQL   : La maldición de Sven
@@ -122,6 +178,12 @@ Tengo algunas cosas aquí que podrías querer – ¡elige lo que te plazca!
 [DIFERENCIA CONSERVADA] (175, 'Details') | EN: "According to Cog's blueprint, what I need now is a way to reflect light.  I reme"
     CACHÉ : Según el plano de Cog, lo que necesito ahora es una manera para reflejar la luz. Recuerdo a una mujer llamada Mary que se hizo famosa por estos parajes siempre llevando un espejo. Quizás puedas localizarla y ver si nos prestaría una superficie reflectante para este proyecto. Creo que alguna vez residía en el sur de Bosque Oscuro... .
     SQL   : ¿Y bien? ¿Qué ha dicho Calvo? Vuelve a verme y cuéntame su reacción.
+[DIFERENCIA CONSERVADA] (176, 'Title') | EN: 'Wanted:  "Hogger"'
+    CACHÉ : El capitán de la Guardia Nocturna
+    SQL   : Se busca: Hogger
+[DIFERENCIA CONSERVADA] (176, 'Objectives') | EN: 'Slay the gnoll Hogger and bring his Huge Gnoll Claw to Marshal Dughan.'
+    CACHÉ : Informa al comandante Althea Ebonlocke en Villa Oscura sobre el descubrimiento de Sven.
+    SQL   : Lleva la prueba de la muerte de Hogger al alguacil Dughan en Villadorada.
 [DIFERENCIA CONSERVADA] (177, 'Title') | EN: 'Look To The Stars'
     CACHÉ : Mira las estrellas
     SQL   : El capitán de la Guardia Nocturna
@@ -181,7 +243,7 @@ Tengo algunas cosas aquí que podrías querer – ¡elige lo que te plazca!
     SQL   : Gracias, $N. Los enviaré a destruir de inmediato.
 [DIFERENCIA CONSERVADA] (117, 'RewardText') | EN: 'Hops and Barley, yeast and malt $bThe taste-buds feel a virtual assault, $bNo ne'
     CACHÉ : ¡Lúpulo y malta, levadura y cebada!$BEl paladar siente una auténtica maravilla,$Bno hace falta ruego ni súplica,$B¡porque la cerveza Trueno llega en un barril!
-    SQL   : ¡Lúpulo y malta, levadura y cebada!$b$bEl paladar siente una auténtica maravilla,$b$bno hace falta ruego ni súplica,$b$b¡porque la cerveza Trueno llega en un barril!
+    SQL   : Lúpulo y cebada, levadura y malta $bLas papilas gustativas sienten un asalto sin falta, $bNo hace falta rogar ni suplicar $b¡Porque la cerveza Trueno llega en un barril!
 [DIFERENCIA CONSERVADA] (123, 'RewardText') | EN: 'Hm... I have heard of this "Collector" but I don\'t know whom he\'s working for. T'
     CACHÉ : Mmm... Hecho oídos sordos al "Colector", pero no sé para quién trabaja. Gracias por el horario. Nos ayudará a resolver este misterio.
     SQL   : Mmm... He oído hablar del «Recolector», pero no sé para quién trabaja. Gracias por el horario. Nos ayudará a resolver este misterio.
@@ -206,6 +268,9 @@ Tengo algunas cosas aquí que podrías querer – ¡elige lo que te plazca!
 [DIFERENCIA CONSERVADA] (158, 'RewardText') | EN: "You need some Zombie Juice, do you? Hmm...that's some strong stuff - I don't usu"
     CACHÉ : ¿Necesitas algún lúpulo zombi, ¿verdad? Humm... eso es algo fuerte - normalmente no recibo pedidos de él.
     SQL   : ¿Conque buscas algo de jugo de zombi, eh? Hum... eso es cosa fuerte; no es habitual que me lo pidan.
+[DIFERENCIA CONSERVADA] (160, 'RewardText') | EN: '<Ello looks at the letter...>$B$BWhat language is this? It looks ancient...I can'
+    CACHÉ : Ebonlocke examina la carta...$B¿Qué idioma es este? Parece antiguo... No puedo leerlo.$B
+    SQL   : <Ello looks at the letter...>$B$B¿Qué idioma es este? Parece antiguo... No puedo leerlo.
 [DIFERENCIA CONSERVADA] (161, 'RewardText') | EN: "Ah, well Ol' Hinderweir is wise to be worried."
     CACHÉ : Ah, bien que es sabio que Vieja Hinderweir esté preocupada.
     SQL   : Ah, bien prudente que es la vieja Hinderweir al preocuparse.
@@ -220,7 +285,16 @@ Tengo algunas cosas aquí que podrías querer – ¡elige lo que te plazca!
     SQL   : Si los problemas que tenemos aquí reflejan lo que pasa en otras zonas de nuestro territorio, ¡por la barba de Magni, tenemos lío para rato! Solo espero que el rey y el Senado estén tomando cartas en el asunto frente al peligro de los troggs.
 [DIFERENCIA CONSERVADA] (179, 'RewardText') | EN: "Ah! Wonderful. The wolf meat should do nicely. Oh, don't worry, $N, I wouldn't f"
     CACHÉ : ¡Ah! ¡Maravilloso. El carne de lobo debería servir perfectamente. Oh, no te preocupes, $N, no olvidaría mi parte del trato. Aquí, uno de estos deberían ajustarte bien.
-    SQL   : Mmm... esto es muy interesante. Gracias por traérmelo.
+    SQL   : ¡Ah! Maravilloso. La carne de lobo servirá de maravilla. Oh, no te preocupes, $N, no olvidaría mi parte del trato. Toma, uno de estos debería quedarte bien.
+[DIFERENCIA CONSERVADA] (180, 'RewardText') | EN: 'So the evil Lieutenant Fangore is dead? Good riddance to that foul creature. You'
+    CACHÉ : ¡Magnífico trabajo, $N! Con Fangore fuera de escena, nuestros caminos serán un poco más seguros.
+    SQL   : ¿Conque el malvado teniente Fangore está muerto? Buena falta hacía librarse de esa criatura inmunda. Eres muy valiente, $c. El municipio de Villa del Lago te agradece tu ayuda.
+[DIFERENCIA CONSERVADA] (182, 'RewardText') | EN: 'Argh! Those Light-blasted trolls!$B$B<He takes a few breaths and seems to settle'
+    CACHÉ : ¡Argh! ¡Esos trolls malditos!$B$B<Respira hondo y parece calmarse un poco... algo.>$B$BUn grupo de ellos se coló de noche y me robó el diario. Tendría que haber sabido que no podía fiarme de ese inútil...
+    SQL   : ¡Argh! ¡Esos trolls malditos de la Luz!$B$B<Respira hondo y parece calmarse un poco... algo.>$B$BUn grupo de ellos vino de noche y me robó el diario. Debería haber sabido que no podía fiarme de ese inútil aprendiz...
+[DIFERENCIA CONSERVADA] (189, 'RewardText') | EN: "Oh excellent, excellent. That'll help a little, for the present...$b$b<He trails"
+    CACHÉ : Oh, excelente, excelente. Esto servirá por ahora...$b$b<Se queda callado, refunfuñando sobre márgenes de beneficio y costes.>$b$b¿Qué? ¿Sigues aquí? ¡La recompensa! Oh, sí... claro, aquí tienes, toma esto... debería sobrarte.
+    SQL   : Oh, excelente, excelente. Eso ayudará un poco, por el momento...$b$b<Se queda callado, refunfuñando sobre márgenes de beneficio y costes...>$b$b¿Qué? ¿Sigues aquí? ¿Recompensa? Oh, claro... por supuesto, toma, agarra esto... debería ser más que suficiente.
 [DIFERENCIA CONSERVADA] (192, 'RewardText') | EN: "You've done well, $N!"
     CACHÉ : ¡Has hecho un buen trabajo, $N!
     SQL   : ¡Has hecho un gran trabajo, $N!
@@ -229,10 +303,16 @@ Tengo algunas cosas aquí que podrías querer – ¡elige lo que te plazca!
     SQL   : ¡Conque el gran Bhag'thera ha caído! ¡Un brindis por ti, $N! ¡Eres un $c bien poderoso, sí señor!
 [DIFERENCIA CONSERVADA] (194, 'RewardText') | EN: "Nicely done, $g old chap : m'lady;!"
     CACHÉ : ¡Bien hecho, $g old chap : m'lady;!
-    SQL   : Bien hecho, $g viejo amigo : señorita;.
+    SQL   : Bien hecho, $g old chap : m'lady;!
 [DIFERENCIA CONSERVADA] (195, 'RewardText') | EN: "Now that's how you get a trophy or two over the ol' hearth!  Nice killing, $N!"
     CACHÉ : ¡Eso sí que es cómo se consiguen trofeos o dos al lado del hogar viejo! ¡Buen trabajo matando, $N!
     SQL   : ¡Así sí se consiguen un par de buenos trofeos para colgar junto a la chimenea! ¡Buen trabajo cazando, $N!
+[DIFERENCIA CONSERVADA] (196, 'RewardText') | EN: 'Ho ho!! We have ourselves a true raptor slayer!  Nicely done, $g old chap : fair'
+    CACHÉ : ¡Jo, jo! ¡Tenemos ante nosotros a un verdadero cazador de raptores! Bien hecho, $g viejo amigo : bella dama;.
+    SQL   : ¡Jo, jo! ¡Tenemos ante nosotros a un auténtico cazador de raptores! Bien hecho, $g old chap : fair lady;!
+[DIFERENCIA CONSERVADA] (197, 'RewardText') | EN: '$G Master : Mistress; $N, the raptor slayer!$b$bHas a nice ring to it, eh?'
+    CACHÉ : $G Amo : Ama; $N, ¡el cazador de raptores!$b$bSuena bien, ¿eh?
+    SQL   : $g master : mistress; $N, ¡el cazador de raptores!$b$bSuena bien, ¿eh?
 [DIFERENCIA CONSERVADA] (198, 'RewardText') | EN: 'These land mines will help us defend ourselves from that animal Kurzen and his m'
     CACHÉ : Estas minas terrestres nos ayudarán a defendernos de ese animal Kurzen y sus hombres. Gracias por traerlas. Si necesitas más trabajo, puedo encontrar algo para que hagas. Y no tendrás que preocuparte por esos gnolls, ¿eh?
     SQL   : Estas minas nos ayudarán a defendernos de ese animal de Kurzen y de sus hombres. Gracias por traerlas. Si necesitas más trabajo, puedo buscarte algo que hacer. Y no tendrás que preocuparte por esos gnolls, ¿eh?
@@ -496,10 +576,13 @@ Tengo algunas cosas aquí que podrías querer – ¡elige lo que te plazca!
     SQL   : Rebuscando entre el montón de escombros, encuentras un pequeño libro manchado de tierra.$B$BEl libro no tiene título, pero... contiene información que a Sven le gustaría conocer.
 [DIFERENCIA CONSERVADA] (231, 'Title') | EN: "A Daughter's Love"
     CACHÉ : El Amor de una Hija
-    SQL   : El amor de una hija
+    SQL   : La lápida de Morgan Ladimore
 [DIFERENCIA CONSERVADA] (231, 'Objectives') | EN: "Take Sarah Ladimore's ring to Morgan Ladimore's grave."
     CACHÉ : Llévate el anillo de Sara Ladimore hasta el sepulcro de Morgan Ladimore.
-    SQL   : Lleva el anillo de Sarah Ladimore a la tumba de Morgan Ladimore.
+    SQL   : Lleva el anillo de Sarah a la tumba de Morgan Ladimore.
+[DIFERENCIA CONSERVADA] (231, 'Details') | EN: "Here, take this and lay it on his grave. Maybe... somehow, he'll know that I'm o"
+    CACHÉ : Toma, llévale esto y ponlo sobre su tumba. Tal vez... de algún modo, sepa que estoy bien y que ninguno de nosotros le culpa por lo que ocurrió.$b$b<Se le saltan las lágrimas mientras se desliza un anillo de su mano derecha y te lo pone en la mano.>$b$bY... gracias, $n.
+    SQL   : Toma, llévale esto y ponlo sobre su tumba. Tal vez... de algún modo, sepa que estoy bien y que ninguno de nosotros le culpa por lo que ocurrió.$b$b<There are tears in her eyes now, as she slides a ring from her right hand, and presses it into your hands.>$b$bY... gracias, $n.
 [DIFERENCIA CONSERVADA] (232, 'Title') | EN: 'Errand for Apothecary Zinge'
     CACHÉ : Comisión para la Apotecaria Zinge
     SQL   : Un encargo para la boticaria Zinge
@@ -553,22 +636,22 @@ Tengo algunas cosas aquí que podrías querer – ¡elige lo que te plazca!
     SQL   : La Guarnición de nuestra frontera occidental informa de un aumento de la actividad de gnolls y ladrones. Piden que enviemos más soldados de Ventormenta... ¡pero no tenemos ni uno de sobra!$B$BSi puedes echar una mano, nos vendría muy bien. Ve a hablar con el ayudante Rainer a la Guarnición de Poniente y mira qué necesita que se haga.$B$BLa Guarnición está carretera abajo hacia el oeste. Tras cruzar el puente sobre el pequeño arroyo, quedará a la derecha.
 [DIFERENCIA CONSERVADA] (241, 'Title') | EN: '<TEST> HEY MISTER WILSON!'
     CACHÉ : ¡PRUEBA: HOLA, SEÑOR WILSON!
-    SQL   : ¡Hola, señor Wilson!
+    SQL   : <TEST> ¡Hola, señor Wilson!
 [DIFERENCIA CONSERVADA] (241, 'Objectives') | EN: 'Log'
     CACHÉ : Registro
-    SQL   : Entrega el paquete del señor Wilson a Wilson en el Lago Nazferiti.
+    SQL   : Prueba.
 [DIFERENCIA CONSERVADA] (241, 'Details') | EN: 'Description'
     CACHÉ : Descripción
-    SQL   : Llévale este paquete a Wilson, junto al Lago Nazferiti.
+    SQL   : Prueba.
 [DIFERENCIA CONSERVADA] (242, 'Title') | EN: '<UNUSED>'
     CACHÉ : <SIN USAR>
-    SQL   : El clan Faucedraco
+    SQL   : <UNUSED> El clan Faucedraco
 [DIFERENCIA CONSERVADA] (242, 'Objectives') | EN: 'Kill 8 Dragonmaw Raiders,3 Dragonmaw Bonewarders,and a Dragonmaw Battlemaster.'
     CACHÉ : Mata a 8 asaltantes Faucedraco, 3 guardianes de huesos Faucedraco y a un maestro de batalla Faucedraco.
-    SQL   : Mata a 8 saqueadores Faucedraco, a 3 guardianes restituidores Faucedraco y a 1 maestro de batalla Faucedraco.
+    SQL   : Sin uso.
 [DIFERENCIA CONSERVADA] (242, 'Details') | EN: 'Throm-ka,$c. There is no time to waste. Orcs of the Dragonmaw clan have fortifie'
     CACHÉ : Throm-ka,$c. No hay tiempo que perder. Los orcos de la clan Dragonmaw se han fortificado en el valle al sur de aquí.$b$bHan negado el mandato del Jefe Guerrero, dejándonos solo una opción. Eliminaremos a los mismos para limpiar el nombre de la Horda.
-    SQL   : Throm-ka, $c. No hay tiempo que perder. Los orcos del clan Faucedraco se han atrincherado en el valle al sur de aquí.$b$bHan rechazado la autoridad del Jefe de Guerra, dejándonos sin otra opción. Acabaremos con ellos para limpiar el nombre de la Horda.
+    SQL   : Sin uso.
 [DIFERENCIA CONSERVADA] (244, 'Title') | EN: 'Encroaching Gnolls'
     CACHÉ : El avance de los gnolls
     SQL   : Atrapando gnolls
@@ -653,9 +736,6 @@ Tengo algunas cosas aquí que podrías querer – ¡elige lo que te plazca!
 [DIFERENCIA CONSERVADA] (255, 'Objectives') | EN: "Magistrate Bluntnose of Thelsamar has hired you to kill 4 Mo'grosh Ogres, 4 Mo'g"
     CACHÉ : Magistrado Naricudo de Thelsamar te ha contratado para matar 4 ogros Mo'grosh, 4 brutos Mo'grosh y 4 enforcadores Mo'grosh.
     SQL   : El magistrado Narizón, de Thelsamar, te ha contratado para matar a 4 ogros Mo'grosh, a 4 brutos Mo'grosh y a 4 ejecutores Mo'grosh.
-[DIFERENCIA CONSERVADA] (255, 'Details') | EN: "Two months just to hear from Ironforge that we'll be spared a handful of soldier"
-    CACHÉ : Two months just to hear from Ironforge that we'll be spared a handful of soldiers for our own defense, and another two months until they arrive! Bad enough that our town goes unprotected, but the excavation and the dam--the dam!--are open to attacks as well.$b$bI've no choice then, it seems. I'll need hired arms.$b$bHow about you? You seem a likely sort, $c. A group of ogres has set up camp on the northeast of the lake. Perhaps you will be the one to remove the threat to our town?
-    SQL   : ¡Dos meses solo para saber si Forjaz podrá mandarnos un puñado de soldados para defendernos, y otros dos meses más hasta que lleguen! Bastante malo es que el pueblo quede desprotegido, pero la excavación y la presa —¡la presa!— también están expuestas a los ataques.$b$bSupongo que no me queda otra. Tendré que contratar mercenarios.$b$b¿Qué me dices? Pareces alguien apañado, $c. Un grupo de ogros ha montado un campamento al nordeste del lago. ¿Quizá seas tú quien acabe con esta amenaza para nuestro pueblo?
 [DIFERENCIA CONSERVADA] (256, 'Objectives') | EN: "Kill Chok'sul and bring his head to Magistrate Bluntnose of Thelsamar."
     CACHÉ : Mate a Chok'sul y entrega su cabeza al Juez Naricudo de Thelsamar.
     SQL   : Mata a Chok'sul y llévale su cabeza al magistrado Narizón de Thelsamar.
@@ -664,37 +744,37 @@ Tengo algunas cosas aquí que podrías querer – ¡elige lo que te plazca!
     SQL   : Por orden del magistrado de Thelsamar:$b$bChok'sul, el ogro que al parecer dirige y coordina los ataques contra el pueblo de Thelsamar, la Presa de Piedra de Hierro y la excavación, se busca vivo o muerto por cualquier medio necesario.$b$bSe entregará una recompensa monetaria al presentar pruebas de la muerte de Chok'sul ante el magistrado.$b$bChok'sul fue visto por última vez en el campamento de ogros del nordeste de Loch Modan.
 [DIFERENCIA CONSERVADA] (257, 'Title') | EN: "A Hunter's Boast"
     CACHÉ : Orgullo del Cazador
-    SQL   : Orgullo de cazador
+    SQL   : El reto de Daryl el Valiente
 [DIFERENCIA CONSERVADA] (257, 'Objectives') | EN: 'Kill 6 Mountain Buzzards and return to Daryl the Youngling in the Farstrider Lod'
     CACHÉ : Mate a 6 bucardos montañosos y devuelve esto a Daryl el Joven en la Barraca de los Lejanos albercos dentro de 15 minutos.
-    SQL   : Mata a 6 buitres de las montañas y entrégaselo a Daryl el Joven en el Refugio de los Algáceres en 15 minutos.
+    SQL   : Abate a los buitres de Loch Modan en quince minutos.
 [DIFERENCIA CONSERVADA] (257, 'Details') | EN: 'Think you can match wits with Daryl the Bold, huh? I should think not! Of course'
     CACHÉ : Piensas que puedes medirte con Daryl el Valiente, ¿eh? No lo dudes ni un instante! Por supuesto, no hay ningún problema en que pruebes suerte. Aquí tienes una prueba que seguramente superará tus habilidades, así que no te sientas demasiado mal si no puedes enfrentarte a ella.$b$bUn grupo de buitres se ha hecho el nido aquí en Loch Modan. ¿Por qué no intentas derribar algunos de esos animales? Oye, si consigues superar mi reto en quince minutos, te daré mi arco o mi pistola.$b$b<Te mira con desdén>.$b$bParece que no tienes mucho que perder de todos modos.
-    SQL   : ¿Crees que puedes medirte con Daryl el Valiente, eh? ¡No lo creas ni un segundo! Claro que no hay problema en que lo intentes. Aquí tienes una prueba que seguramente superará tus habilidades, así que no te sientas mal si no das la talla.$b$bUn grupo de buitres ha anidado aquí, en Loch Modan. ¿Por qué no intentas abatir a unas cuantas de esas aves? Oye, si superas mi reto en quince minutos, te daré mi arco o mi pistola.$b$b<Te mira con suficiencia.>$b$bParece que no tienes mucho que perder de todos modos.
+    SQL   : ¿Crees que puedes medirte con Daryl el Valiente, eh? ¡No lo creas ni un segundo! Claro que no hay problema en que lo intentes. Aquí tienes una prueba que seguramente superará tus habilidades, así que no te sientas mal si no das la talla.$b$bUn grupo de buitres ha anidado aquí, en Loch Modan. ¿Por qué no intentas abatir a unas cuantas de esas aves? Oye, si superas mi reto en quince minutos, te daré mi arco o mi pistola.$b$b<He looks you over dismissively.>$b$bParece que no tienes mucho que perder de todos modos.
 [DIFERENCIA CONSERVADA] (258, 'Title') | EN: "A Hunter's Challenge"
     CACHÉ : Un Desafío para Cazadores
     SQL   : Un reto para cazadores
 [DIFERENCIA CONSERVADA] (258, 'Objectives') | EN: 'Kill 5 Elder Mountain Boars and return to Daryl the Youngling in the Farstrider '
     CACHÉ : Mate a 5 Jabalíes Montañeses Ancianos y devuelve esto a Daryl el Joven en la Barraca de los Lejanos Vástagos dentro de 12 minutos.
     SQL   : Mata a 5 jabalíes ancianos de las montañas y entrégaselo a Daryl el Joven en el Refugio de los Algáceres en 12 minutos.
-[DIFERENCIA CONSERVADA] (258, 'Details') | EN: "$nath, is it? I can tell you're bursting with pride over completing the first te"
-    CACHÉ : $nath, is it? I can tell you're bursting with pride over completing the first test, hm? As I told you before, it's no large feat.$b$bYou should try your hand at boar hunting. Trust me, this is no Coldridge Valley boar hunt, so you'd best have a care with them. I'll give you just twelve minutes this time.$b$bDon't feel bad if you fail. I'd give you the shirt off my back if you succeeded!$b$bHave I ever related to you the story of how I received my famous scar? No? It was two years ago...
-    SQL   : ¿$n, era así? Se nota que rebosas orgullo por haber superado la primera prueba, ¿eh? Como ya te dije antes, no es ninguna gran hazaña.$b$bDeberías probar suerte cazando jabalíes. Créeme, esto no es cazar jabalíes en el Valle de Coldridge, así que más te vale andar con ojo. Esta vez solo te daré doce minutos.$b$bNo te sientas mal si fallas. ¡Te daría hasta la camisa si lo consigues!$b$b¿Te he contado alguna vez cómo me hice esta famosa cicatriz? ¿No? Fue hace dos años...
 [DIFERENCIA CONSERVADA] (259, 'Title') | EN: '<UNUSED>'
     CACHÉ : <SIN USAR>
-    SQL   : Buscando a Kelt Thomasin
+    SQL   : <UNUSED> Buscando a Kelt Thomasin
+[DIFERENCIA CONSERVADA] (259, 'Objectives') | EN: 'Talk to Kelt Thomasin.'
+    CACHÉ : Habla con Kelt Thomasin.
+    SQL   : Sin uso.
 [DIFERENCIA CONSERVADA] (259, 'Details') | EN: "Hello there,$n. I've heard much about your exploits,and must say I'm honored to "
     CACHÉ : ¡Hola,$n.! He oído mucho sobre tus hazañas y debo decir que estoy honrado en conocerte. No supongo que hayas escuchado la historia de Ol' Kelt, ¿verdad? Bueno, bien, Ol' Kelt—Kelt Thomasin, para ser precisos—era considerado una vez uno de los mejores cazadores del reino entero. No había mucho que no hubiera hecho, pero entonces, un día, se obsesionó con una antigua historia... más bien, una leyenda. Pues según las historias, hay un enorme threshadon en el lago. Basura, si me preguntas a mí. Si te interesa, podrías hablar con Kelt.
-    SQL   : ¡Hola, $n! He oído hablar mucho de tus hazañas y tengo que decir que es un honor conocerte. No supongo que hayas oído la historia del viejo Kelt, ¿verdad? Bueno, pues el viejo Kelt —Kelt Thomasin, para ser exactos— fue en su día considerado uno de los mejores cazadores de todo el reino. No había mucho que no hubiera hecho, pero un día se obsesionó con una vieja historia... más bien una leyenda. Según dicen, en el lago vive un threshadon gigantesco. Patrañas, si me preguntas a mí. Si te interesa, podrías hablar con Kelt.
+    SQL   : Sin uso.
 [DIFERENCIA CONSERVADA] (260, 'Title') | EN: '<UNUSED>'
     CACHÉ : <SIN USAR>
-    SQL   : Dientes y garras de threshadon
+    SQL   : <UNUSED> Dientes y garras de threshadon
 [DIFERENCIA CONSERVADA] (260, 'Objectives') | EN: 'Collect 5 Threshadon Teeth and 5 Threshadon Claws, then bring them to Kelt Thoma'
     CACHÉ : Recoge 5 dientes de Threshadon y 5 garras de Threshadon, luego ñóntelos a Kelt Thomasin.
-    SQL   : Consigue 5 dientes de threshadon y 5 garras de threshadon, y luego entrégaselos a Kelt Thomasin.
+    SQL   : Consigue dientes y garras de threshadon.
 [DIFERENCIA CONSERVADA] (260, 'Details') | EN: "Now, this will no doubt convince you that I am, as they say--and don't deny it, "
     CACHÉ : Ahora, esto sin duda te convencerá de que soy, como dicen—y no lo niegues, sé lo que dicen—de una mente confusa, obsesionado con una leyenda imposible. Es una antigua leyenda dwarvina sobre un monstruo enorme que vive en las profundidades del Loch. Gasté buena parte de mi vida intentando rastrearlo y creo que estuve cerca, pero al fin y al cabo, temo que la edad me ha pillado por sorpresa. Si quieres probar a cazar el monstruo del Loch, tráeme algunos dientes y garras de treshadon.$b$b<Sonríe misteriosamente.>
-    SQL   : Ahora sí que te convencerás de que soy, como dicen —y no lo niegues, sé lo que dicen—, un pobre viejo de sesera revuelta, obsesionado con una leyenda imposible. Es una antigua leyenda enana sobre un monstruo descomunal que habita en las profundidades del Loch. Dediqué buena parte de mi vida a intentar darle caza y creo que estuve cerca, pero al final me temo que los años me han pasado factura. Si quieres probar a cazar al monstruo del Loch, tráeme algunos dientes y garras de threshadon.$b$b<Sonríe con misterio.>
+    SQL   : Ahora sí que te convencerás de que soy, como dicen —y no lo niegues, sé lo que dicen—, un pobre viejo de sesera revuelta, obsesionado con una leyenda imposible. Es una antigua leyenda enana sobre un monstruo descomunal que habita en las profundidades del Loch. Dediqué buena parte de mi vida a intentar darle caza y creo que estuve cerca, pero al final me temo que los años me han pasado factura. Si quieres probar a cazar al monstruo del Loch, tráeme algunos dientes y garras de threshadon.$b$b<He smiles mysteriously.>
 [DIFERENCIA CONSERVADA] (261, 'Title') | EN: 'Down the Scarlet Path'
     CACHÉ : Por el Camino Rojo
     SQL   : Por el Camino Escarlata
@@ -905,10 +985,13 @@ Tengo algunas cosas aquí que podrías querer – ¡elige lo que te plazca!
 [SOSPECHOSO OMITIDO] (288, 'Details') | EN: 'I was once First Mate on the Wave Mistress, ship-of-the-line in the Kul Tiras Third Fleet.' | ES: 'Serví como primer teniente en la Señora de las Olas, uno de los buques insignia de la Tercera Flota de Kul Tiras. La Flo'
 [DIFERENCIA CONSERVADA] (289, 'Title') | EN: 'The Cursed Crew'
     CACHÉ : La Tripulación Maldita
-    SQL   : La tripulación maldita
+    SQL   : La Tercera Flota
 [DIFERENCIA CONSERVADA] (289, 'Objectives') | EN: "Kill 13 Cursed Sailors, 5 Cursed Marines and First Mate Snellig.  Bring Snellig'"
     CACHÉ : Mate a 13 Marineros Malditos, 5 Marinos Malditos y el Primer Comandante Snellig. Trae la Caja de Polvo de Snellig al Primer Comandante Fitzsimmons en Puerto Menetil.
-    SQL   : Mata a 13 marineros malditos, a 5 marinos malditos y al primer mate Snellig. Llévale la caja de pólvora de Snellig a Primoprima Fitzsimmons en Puerto de Menethil.
+    SQL   : Libera a los espíritus de la Tercera Flota en las costas del norte.
+[DIFERENCIA CONSERVADA] (289, 'Details') | EN: '<Bolstered, Fitzsimmons continues his tale...>$B$BI am the sole survivor of the '
+    CACHÉ : <Con un buen trago entre pecho y espalda, Fitzsimmons prosigue su relato...>$B$BSoy el único superviviente de la Tercera Flota de Kul Tiras, que naufragó frente a las costas del norte. Pero aunque sea el único miembro de la flota que sigue vivo, ¡no soy el único que anda suelto! Porque en uno de nuestros barcos iba oculto un tesoro enorme y terrible, y su influjo poderoso e inquietante mantiene a mis compañeros atrapados dentro de los cascos podridos de las naves.$B$BCon todo, si logras liberar a algunos de mis hombres, quizá puedas romper su maldición.
+    SQL   : <Bolstered, Fitzsimmons continues his tale...>$B$BSoy el único superviviente de la Tercera Flota de Kul Tiras, que naufragó frente a las costas del norte. Pero aunque sea el único miembro de la flota que sigue vivo, ¡no soy el único que anda suelto! Porque en uno de nuestros barcos iba oculto un tesoro enorme y terrible, y su influjo poderoso e inquietante mantiene a mis compañeros atrapados dentro de los cascos podridos de las naves.$B$BCon todo, si logras liberar a algunos de mis hombres, quizá puedas romper su maldición.
 [DIFERENCIA CONSERVADA] (290, 'Title') | EN: 'Lifting the Curse'
     CACHÉ : Alzando la Maldición
     SQL   : Rompiendo la maldición
@@ -1076,7 +1159,7 @@ Tengo algunas cosas aquí que podrías querer – ¡elige lo que te plazca!
     SQL   : <Sven lee las páginas del libro y luego lo cierra de golpe.>$B$B¡Esa figura sombría que vi fue testigo de la muerte de mi familia! Quiero hacerle unas preguntas a ese hombre... ¡si tan solo supiera quién era!
 [DIFERENCIA CONSERVADA] (231, 'RewardText') | EN: "<A ghostly voice sounds on the wind...>$B$BThis is...? Sarah? Could it be she's "
     CACHÉ : <Una voz fantasmal se cuelga en el viento...>$B$BEste es...? Sarah? ¿Podría ser que aún esté viviendo? El peso se retira de mis hombros...$B$B$N. Tómate mi espada, Archeus. Mientras mi alma descansa, ya no tengo más necesidad de ella. Fue fundida para hacer el bien, y aunque he demostrado ser indigno de llevarla, perhaps you will continuar la Luz a través de ella.$B$BLys, mi amor...
-    SQL   : <Una voz fantasmal flota en el viento...>$B$B¿Eres tú...? ¿Sarah? ¿Podría ser que aún vivas? El peso se aparta de mis hombros...$B$B$N. Toma mi espada, Archeus. Mientras mi alma descansa, ya no la necesito. Fue forjada para hacer el bien y, aunque he demostrado ser indigno de empuñarla, quizá tú continúes la Luz a través de ella.$B$BLys, amor mío...
+    SQL   : <A ghostly voice sounds on the wind...>$B$B¿Eres tú...? ¿Sarah? ¿Podría ser que aún vivas? El peso se aparta de mis hombros...$B$B$N. Toma mi espada, Archeus. Mientras mi alma descansa, ya no la necesito. Fue forjada para hacer el bien y, aunque he demostrado ser indigno de empuñarla, quizá tú continúes la Luz a través de ella.$B$BLys, amor mío...
 [DIFERENCIA CONSERVADA] (232, 'RewardText') | EN: 'Ah, Zinge needs a kit, does she?  It saddens me that Zinge does not choose to gr'
     CACHÉ : Ah, Zinge necesita un kit, ¿verdad? Me entristece que Zinge no elija gracerme con su dulce presencia.$B$BMuy bien, permíteme adquirir un kit para ti.
     SQL   : Ah, Zinge necesita un equipo, ¿eh? Qué pena que Zinge no decida honrarme con su dulce presencia.$B$BMuy bien, déjame conseguirte uno.
@@ -1095,9 +1178,6 @@ Tengo algunas cosas aquí que podrías querer – ¡elige lo que te plazca!
 [DIFERENCIA CONSERVADA] (239, 'RewardText') | EN: "Marshall Dughan sent you, eh? Well you're not from the army, but if Dughan sent "
     CACHÉ : Marshall Dughan te ha enviado, ¿eh? Bueno, no eres del ejército, pero si Dughan te ha enviado, eso es lo suficientemente bueno para mí!$b$bNuestra situación, por decirlo de alguna manera, está bastante estresada. Espero que puedas ayudarnos.
     SQL   : ¿Te ha enviado el alguacil Dughan, eh? Bueno, no eres del ejército, pero si te manda Dughan, me vale.$b$bNuestra situación es, por decirlo suavemente, bastante tensa. Espero que nos eches una mano.
-[DIFERENCIA CONSERVADA] (240, 'RewardText') | EN: 'Aha! Thank you, $N. Those really hit the spot!$B$BAnd here, please let me pay yo'
-    CACHÉ : Aha! Thank you, $N. Those really hit the spot!$B$BAnd here, please let me pay you for these!
-    SQL   : ¡Ajá! Gracias, $N. ¡Me han venido de maravilla!$B$BY toma, por favor, déjame pagarte por ellas.
 [DIFERENCIA CONSERVADA] (243, 'RewardText') | EN: 'Ah, our model 4711-FTZ power sources! We normally use them to power the water we'
     CACHÉ : Ah, nuestras fuentes de poder modelo 4711-FTZ! Normalmente las usamos para alimentar los pozos de agua, pero GRACIAS A LOS NOMADAS VILENOS, tenemos una sobrante considerable de fuentes de poder en este momento.$b$bClaro, puedo conseguirte una fuente de poder para tu experimento científico que intuyes es mejor ocultar. Pero no va a ser gratis,$R. Nada es gratuito en Gadgetzan.
     SQL   : ¡Ah, nuestras fuentes de energía modelo 4711-FTZ! Normalmente las usamos para alimentar los pozos de agua, pero GRACIAS A LOS NÓMADAS VILENOS, tenemos un buen excedente de fuentes de energía ahora mismo.$b$bClaro, puedo conseguirte una fuente de energía para tu experimento científico que, por lo visto, es mejor ocultar. Pero no va a ser gratis, $R. Nada es gratis en Gadgetzan.
@@ -1109,7 +1189,7 @@ Tengo algunas cosas aquí que podrías querer – ¡elige lo que te plazca!
     SQL   : ¡Ah! Has vuelto. Y no tienes mala pinta, al menos a simple vista. Por supuesto, $N, la Guardia Nocturna agradece tu trabajo y te prometí una recompensa, así que aquí la tienes.
 [DIFERENCIA CONSERVADA] (246, 'RewardText') | EN: "<Deputy Feldon listens to your report...>$b$bThere's a sizable force of gnolls e"
     CACHÉ : <Deputy Feldon escucha tu informe...>$b$bHay una fuerza considerable de gnolls acampados allí, y según lo que me cuentas, son unos oponentes duros. Seguro que no fue fácil para ti recoger esta información.$b$bAquí estás,$N. Estamos agradecidos por tu ayuda.$b$bY si aún no te has dirigido a ellos, habla con Marshal Marris y Magistrado Solomon en Lakeshire. Nuestra situación se vuelve cada vez más desesperada - seguramente esos dos necesitarán de ti.
-    SQL   : <El ayudante Feldon escucha tu informe...>$b$bHay un contingente considerable de gnolls acampados por allí y, según me cuentas, son rivales duros. Seguro que no te resultó fácil reunir esta información.$b$bToma, $N. Te agradecemos tu ayuda.$b$bY si aún no has hablado con ellos, acércate al mariscal Marris y al magistrado Salomón en Villadorada. Nuestra situación es cada vez más desesperada; seguro que ambos necesitarán tu ayuda.
+    SQL   : <Deputy Feldon listens to your report...>$b$bHay un contingente considerable de gnolls acampados por allí y, según me cuentas, son rivales duros. Seguro que no te resultó fácil reunir esta información.$b$bToma, $N. Te agradecemos tu ayuda.$b$bY si aún no has hablado con ellos, acércate al mariscal Marris y al magistrado Salomón en Villadorada. Nuestra situación es cada vez más desesperada; seguro que ambos necesitarán tu ayuda.
 [DIFERENCIA CONSERVADA] (247, 'RewardText') | EN: '$N, you have slain all three beasts that comprise the Ashenvale Hunt. You have b'
     CACHÉ : $N, has matado todos los tres animales que componen la Cacería de Árbolevante. Has traído pruebas suficientes de su muerte; no hay duda sobre tu fuerza y tenacidad. El sangre del cazador corre por tus venas, y debes ser alabado!$B$BPor favor, acepta este joyero como signo de felicitación por tus hazañas en Árbolevante para la Horda hoy. Que tus antepasados te vigilen!
     SQL   : $N, has abatido a las tres bestias que componen la Cacería de Albaráiz. Has traído pruebas suficientes de su muerte; no cabe duda de tu fuerza y tenacidad. La sangre de cazador corre por tus venas y mereces ser honrado.$B$BAcepta este joyero como muestra de reconocimiento por tus hazañas en Albaráiz para la Horda hoy. ¡Que tus antepasados velen por ti!
@@ -1124,10 +1204,10 @@ Tengo algunas cosas aquí que podrías querer – ¡elige lo que te plazca!
     SQL   : El barril sospechosamente parecido contiene un polvo extraño y de olor penetrante.
 [DIFERENCIA CONSERVADA] (251, 'RewardText') | EN: '<Sirra begins translating the note...>'
     CACHÉ : <Sirra empieza a traducir la nota...>
-    SQL   : <Sirra comienza a traducir la nota...>
+    SQL   : <Sirra begins translating the note...>
 [DIFERENCIA CONSERVADA] (252, 'RewardText') | EN: '<Ello reads the letter...and his face goes white. He then looks at you...>$b$bAl'
     CACHÉ : <Eollo lee la carta...y su cara se pone blanca. Luego te mira...>$b$bAunque el auxilio que le diste a Abercrombie estuvo motivado por bondad, tus acciones han condenado nuestro pueblo.$b$b+"<ollo pierde el hilo de sus pensamientos...>"
-    SQL   : <Eagan lee la carta... y palidece. Luego te mira...>$b$bAunque ayudar a Abercrombie naciera de la bondad, tus actos han condenado a nuestro pueblo.$b$b<Eagan pierde el hilo de sus pensamientos...>
+    SQL   : <Ello reads the letter...and his face goes white. He then looks at you...>$b$bAunque ayudar a Abercrombie naciera de la bondad, tus actos han condenado a nuestro pueblo.$b$b<Ello becomes lost in his thoughts...>
 [DIFERENCIA CONSERVADA] (253, 'RewardText') | EN: "You've done it! The magic within his heart will be proof against the Embalmer's "
     CACHÉ : ¡Lo has logrado! El magia dentro de su corazón será prueba contra el mal del Embalsamador, y un poderoso escudo para la aldea de Villadorada.$B$BHas hecho una gran cosa por nuestro pueblo,$N. Tu nombre quedará grabado en nuestros registros para siempre.
     SQL   : ¡Lo has conseguido! La magia de su corazón servirá como prueba contra la maldad del Embalsamador y como un sólido baluarte para Villa Oscura.$B$BHas hecho algo grande por nuestro pueblo, $N. Tu nombre quedará grabado en nuestros anales para siempre.
@@ -1172,10 +1252,13 @@ Tengo algunas cosas aquí que podrías querer – ¡elige lo que te plazca!
     SQL   : ¡Este diario me aclara muchas cosas y me pone sobre la pista de los montaraces oscuros! He visto a esos montaraces por el Bosque del Ocaso y he visto cómo hablaban con el brujo Morbent Fel en la Taberna Abandonada.
 [DIFERENCIA CONSERVADA] (269, 'RewardText') | EN: '<After reading the journal and hearing your intent...>$B$BAn evil taint has gain'
     CACHÉ : Después de leer el diario y escuchar tu intención...$B$BUna maldad maligna ha logrado establecerse en el ya agobiado Bosque del Ocaso. Agradezco la Luz que tenemos un héroe como tú para enfrentarlo.$B$BPero primero debes prepararte para el futuro reto...ya que el Necromante Morbent Fel es enormemente poderoso, y ha lanzado encantamientos oscuros a su alrededor para protegerse de los ataques físicos. Si deseas vencerlo, necesitarás un arma que sea inmune a estas protecciónes.
-    SQL   : Tras leer el diario y escuchar tu propósito...$B$BUna maldad abominable ha logrado asentarse en el ya castigado Bosque del Ocaso. Doy gracias a la Luz por tener a un héroe como tú para hacerle frente.$B$BPrimero, sin embargo, debes prepararte para el reto que te espera... pues el nigromante Morbent Fel es terriblemente poderoso y ha tejido encantamientos oscuros a su alrededor para protegerse de los ataques físicos. Si quieres derrotarlo, necesitarás un arma inmune a esas defensas.
+    SQL   : <After reading the journal and hearing your intent...>$B$BUna maldad abominable ha logrado asentarse en el ya castigado Bosque del Ocaso. Doy gracias a la Luz por tener a un héroe como tú para hacerle frente.$B$BPrimero, sin embargo, debes prepararte para el reto que te espera... pues el nigromante Morbent Fel es terriblemente poderoso y ha tejido encantamientos oscuros a su alrededor para protegerse de los ataques físicos. Si quieres derrotarlo, necesitarás un arma inmune a esas defensas.
 [DIFERENCIA CONSERVADA] (270, 'RewardText') | EN: 'Lightforge Iron is a precious metal, but it sounds like your quest is a dire one'
     CACHÉ : Metalforja Hierro es un metal precioso, pero parece que tu misión es una grave tarea. Has viajado lejos,$gBrother:Sister;. Con suerte, podrías encontrar lo que buscas!$B$BY si consigues el hierro, sé quién puede fundirlo en una arma contra este Necromante de los que hablas en Bosque del Ocaso.
     SQL   : El hierro de forja ligera es un metal precioso, pero parece que tu misión es de suma gravedad. Has venido de lejos, $ghermano:hermana;. ¡Con suerte, quizá encuentres lo que buscas!$B$BY si consigues el hierro, sé quién puede fundirlo en un arma contra ese nigromante del Bosque del Ocaso del que hablas.
+[DIFERENCIA CONSERVADA] (271, 'RewardText') | EN: "Er... what's this? A bear's head, by the looks at it.$B$B<He runs a finger along"
+    CACHÉ : Eh... ¿qué es esto? Un hocico de oso, por lo que parece.$B$B<Se pasa un dedo por la cicatriz sin darse cuenta.>$B$BBueno, es una presa bastante curiosa la que has cobrado. No será aquel oso de entonces...$B$B<Se le apaga la voz y empieza a temblar visiblemente.>$B$B¡Oh, quítamelo, quítamelo! ¡Saca esa cosa espantosa de aquí!
+    SQL   : Eh... ¿qué es esto? Un hocico de oso, por lo que parece.$B$B<He runs a finger along his scar unconsciously.>$B$BBueno, es una presa bastante curiosa la que has cobrado. No será aquel oso de entonces...$B$B<He trails off then starts to visibly shake.>$B$B¡Oh, quítamelo, quítamelo! ¡Saca esa cosa espantosa de aquí!
 [DIFERENCIA CONSERVADA] (272, 'RewardText') | EN: "You've completed the Trial of the Sea Lion, $N - congratulations.$B$BEach task i"
     CACHÉ : Has completado la Prueba del Loro Marítimo, $N - felicidades.$B$BCada tarea en obtener el collar demuestra que tanto agilidad como resistencia son necesarias para actuar en armonía con lo que deseas hacer bajo el agua. Ni la una puede existir sin la otra, y ambas no pueden realizarse sin tu voluntad de abrazar el aspecto del lorito marítimo.$B$BRecuerda bien estas lecciones, y cuenta con ellas una vez hayas adquirido tu forma acuática.
     SQL   : Has completado la prueba del león marino, $N; enhorabuena.$B$BCada paso para conseguir el colgante demuestra que hacen falta tanto agilidad como resistencia para actuar en armonía con lo que buscas bajo el agua. Ni la una puede existir sin la otra, y ninguna se logra sin tu voluntad de abrazar el aspecto del león marino.$B$BGrábate bien estas enseñanzas y sírvete de ellas una vez obtengas tu forma acuática.
@@ -1197,9 +1280,6 @@ Tengo algunas cosas aquí que podrías querer – ¡elige lo que te plazca!
 [DIFERENCIA CONSERVADA] (278, 'RewardText') | EN: 'Just in time, $N!'
     CACHÉ : Justo a tiempo,$N!
     SQL   : ¡Justo a tiempo, $N!
-[DIFERENCIA CONSERVADA] (279, 'RewardText') | EN: 'Ah, well done $N.$b$bAccept this as payment for fulfillment of your contract wit'
-    CACHÉ : ¡Buen trabajo$N.! $BAcepta esto como pago por el cumplimiento de tu contrato con las Mercaderías Marítimas.$b$b
-    SQL   : ¡Buen trabajo, $N! Acepta esto como pago por cumplir tu contrato con la Compañía Mercantil Marítima.
 [DIFERENCIA CONSERVADA] (280, 'RewardText') | EN: 'The keg fizzles slightly as the Disarming Mixture settles in.'
     CACHÉ : La barrilita burbujea ligeramente mientras se instala la Mezcla Desarmante.
     SQL   : El barril burbujea ligeramente al aplicar la mezcla neutralizante.
@@ -1223,7 +1303,7 @@ Tengo algunas cosas aquí que podrías querer – ¡elige lo que te plazca!
     SQL   : El capitán de la Princesa Ciega respirará aliviado al saber que hemos recuperado este valioso cargamento. Te has ganado bien esta recompensa por tus servicios.$B$BDa gusto ver a gente tan fiable en tiempos como estos.
 [DIFERENCIA CONSERVADA] (287, 'RewardText') | EN: "Ah, $N! I didn't think you'd have much trouble finding the place, my directions "
     CACHÉ : Ah,$N! No pensé que tendrías demasiados problemas encontrando el lugar, mis indicaciones son excelentes, sabes…$b$bDejenme terminar mi informe primero.$b$b<Trae algunos papeles y se apresura a escribir en ellos brevemente.>$b$b¡Ahí está! Bueno, jaja, ahora esto definitivamente es gracioso… No me importaría pedirte un último favor,$N, ¿verdad?
-    SQL   : ¡Ah, $N! No dudaba de que darías con el sitio sin problemas; mis indicaciones son de primera, ya sabes...$b$bDéjame terminar primero mi informe.$b$b<Saca unos papeles y se pone a garabatear en ellos deprisa.>$b$b¡Listo! Bueno, jaja, esto sí que tiene gracia... No me importaría pedirte un último favor, $N, ¿verdad?
+    SQL   : ¡Ah, $N! No dudaba de que darías con el sitio sin problemas; mis indicaciones son de primera, ya sabes...$b$bDéjame terminar primero mi informe.$b$b<He brings out some paper and scribbles on it momentarily.>$b$b¡Listo! Bueno, jaja, esto sí que tiene gracia... No me importaría pedirte un último favor, $N, ¿verdad?
 [DIFERENCIA CONSERVADA] (288, 'RewardText') | EN: 'Ah! That hits the spot, and loosens the tongue. Thanks, mate!'
     CACHÉ : ¡Eso hace el truco y suelta la lengua! Gracias, compañero!
     SQL   : ¡Eso sí que sienta bien y desata la lengua! ¡Gracias, compañero!
@@ -1235,7 +1315,7 @@ Tengo algunas cosas aquí que podrías querer – ¡elige lo que te plazca!
     SQL   : La llave está oxidada, pero encaja a la perfección en la cerradura.
 [DIFERENCIA CONSERVADA] (291, 'RewardText') | EN: '<He quickly peruses the report.>$b$bAuthority of the KING!? Has Magni taken comp'
     CACHÉ : <Leerá rápidamente el informe.>$b$bAutoridad del REY!? ¿Ha tomado Magni por completo el camino de la locura! Y ese maldito Whitebeard... ¿Se ha tomado las cosas en sus propias manos, verdad? El Senado no estará contento al enterarse de esto, ni un poco.$b$b¿Qué, aún estás aquí? Vete, antes de que llame a los guardias!
-    SQL   : <Lee el informe a toda prisa.>$b$b¿¡Autoridad del REY!? ¿Se ha vuelto del todo loco Magni? Y ese maldito Barbaparda... ¡Se está tomando la justicia por su mano, claro que sí! Al Senado no le va a hacer ni pizca de gracia enterarse de esto.$b$b¿Qué, aún sigues aquí? ¡Largo antes de que llame a los guardias!
+    SQL   : <He quickly peruses the report.>$b$b¿¡Autoridad del REY!? ¿Se ha vuelto del todo loco Magni? Y ese maldito Barbaparda... ¡Se está tomando la justicia por su mano, claro que sí! Al Senado no le va a hacer ni pizca de gracia enterarse de esto.$b$b¿Qué, aún sigues aquí? ¡Largo antes de que llame a los guardias!
 [DIFERENCIA CONSERVADA] (292, 'RewardText') | EN: "An Eye of Paleth? Amazing! Hmm... there's something wrong with this one. You fou"
     CACHÉ : Un Ojo de Paleth? ¡Increíble! Hmm... algo no cuadra con este. Lo encontraste en uno de esos naufragios, ¿verdad? Pues eso explica todo. Pero... no sabía que tenían un Ojo así en la Tercera Flota...$B$BNo es de extrañar que Fitzsimmons estuviera tan asustado. Un Ojo de Paleth Maldito no es motivo para reírse.
     SQL   : ¿Un Ojo de Paleth? ¡Increíble! Hmm... algo no encaja con este. Lo sacaste de uno de esos pecios, ¿verdad? Pues eso lo explica todo. Aunque... no sabía que llevaran un Ojo así en la Tercera Flota...$B$BNo me extraña que Fitzsimmons estuviera tan asustado. Un Ojo de Paleth maldito no es ninguna broma.
