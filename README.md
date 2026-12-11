@@ -88,9 +88,10 @@ python -X utf8 revisar_hallazgos.py --report output/reporte_cobertura-local.json
 
 - Opciones principales de revisar_hallazgos.py:
 
---reporte: ruta al archivo JSON del reporte (por defecto output/reporte_cobertura.json).
-
---severidad: filtra por error o warning.
+| Opción | Uso |
+| --- | --- |
+|--reporte | Ruta al archivo JSON del reporte (por defecto output/reporte_cobertura.json). |
+|--severidad | Filtra por error o warning. |
 
 --codigo: filtra por código de hallazgo (como missing, untranslated, placeholder o terminology).
 
