@@ -1992,9 +1992,9 @@ VALUES
     (
         257,
         'esES',
-        'Orgullo de cazador',
-        'Mata a 6 buitres de las montañas y entrégaselo a Daryl el Joven en el Refugio de los Algáceres en 15 minutos.',
-        '¿Crees que puedes medirte con Daryl el Valiente, eh? ¡No lo creas ni un segundo! Claro que no hay problema en que lo intentes. Aquí tienes una prueba que seguramente superará tus habilidades, así que no te sientas mal si no das la talla.$b$bUn grupo de buitres ha anidado aquí, en Loch Modan. ¿Por qué no intentas abatir a unas cuantas de esas aves? Oye, si superas mi reto en quince minutos, te daré mi arco o mi pistola.$b$b<Te mira con suficiencia.>$b$bParece que no tienes mucho que perder de todos modos.',
+        'El reto de Daryl el Valiente',
+        'Abate a los buitres de Loch Modan en quince minutos.',
+        '¿Crees que puedes medirte con Daryl el Valiente, eh? ¡No lo creas ni un segundo! Claro que no hay problema en que lo intentes. Aquí tienes una prueba que seguramente superará tus habilidades, así que no te sientas mal si no das la talla.$b$bUn grupo de buitres ha anidado aquí, en Loch Modan. ¿Por qué no intentas abatir a unas cuantas de esas aves? Oye, si superas mi reto en quince minutos, te daré mi arco o mi pistola.$b$b<He looks you over dismissively.>$b$bParece que no tienes mucho que perder de todos modos.',
         0
     ) AS new_vals ON DUPLICATE KEY
 UPDATE `Title` = new_vals.`Title`,
@@ -2064,9 +2064,9 @@ VALUES
     (
         259,
         'esES',
-        'Buscando a Kelt Thomasin',
-        'Habla con Kelt Thomasin.',
-        '¡Hola, $n! He oído hablar mucho de tus hazañas y tengo que decir que es un honor conocerte. No supongo que hayas oído la historia del viejo Kelt, ¿verdad? Bueno, pues el viejo Kelt —Kelt Thomasin, para ser exactos— fue en su día considerado uno de los mejores cazadores de todo el reino. No había mucho que no hubiera hecho, pero un día se obsesionó con una vieja historia... más bien una leyenda. Según dicen, en el lago vive un threshadon gigantesco. Patrañas, si me preguntas a mí. Si te interesa, podrías hablar con Kelt.',
+        '<UNUSED> Buscando a Kelt Thomasin',
+        'Sin uso.',
+        'Sin uso.',
         0
     ) AS new_vals ON DUPLICATE KEY
 UPDATE `Title` = new_vals.`Title`,
@@ -2088,9 +2088,9 @@ VALUES
     (
         260,
         'esES',
-        'Dientes y garras de threshadon',
-        'Consigue 5 dientes de threshadon y 5 garras de threshadon, y luego entrégaselos a Kelt Thomasin.',
-        'Ahora sí que te convencerás de que soy, como dicen —y no lo niegues, sé lo que dicen—, un pobre viejo de sesera revuelta, obsesionado con una leyenda imposible. Es una antigua leyenda enana sobre un monstruo descomunal que habita en las profundidades del Loch. Dediqué buena parte de mi vida a intentar darle caza y creo que estuve cerca, pero al final me temo que los años me han pasado factura. Si quieres probar a cazar al monstruo del Loch, tráeme algunos dientes y garras de threshadon.$b$b<Sonríe con misterio.>',
+        '<UNUSED> Dientes y garras de threshadon',
+        'Consigue dientes y garras de threshadon.',
+        'Ahora sí que te convencerás de que soy, como dicen —y no lo niegues, sé lo que dicen—, un pobre viejo de sesera revuelta, obsesionado con una leyenda imposible. Es una antigua leyenda enana sobre un monstruo descomunal que habita en las profundidades del Loch. Dediqué buena parte de mi vida a intentar darle caza y creo que estuve cerca, pero al final me temo que los años me han pasado factura. Si quieres probar a cazar al monstruo del Loch, tráeme algunos dientes y garras de threshadon.$b$b<He smiles mysteriously.>',
         0
     ) AS new_vals ON DUPLICATE KEY
 UPDATE `Title` = new_vals.`Title`,
@@ -2098,7 +2098,6 @@ UPDATE `Title` = new_vals.`Title`,
 `Details` = new_vals.`Details`,
 `VerifiedBuild` = new_vals.`VerifiedBuild`;
 
--- === MISION ID: 261 (LOCALE esES) ===
 -- === MISION ID: 261 (LOCALE esES) ===
 INSERT INTO
     `quest_template_locale` (
@@ -2417,7 +2416,7 @@ VALUES
     (
         269,
         'esES',
-        'Tras leer el diario y escuchar tu propósito...$B$BUna maldad abominable ha logrado asentarse en el ya castigado Bosque del Ocaso. Doy gracias a la Luz por tener a un héroe como tú para hacerle frente.$B$BPrimero, sin embargo, debes prepararte para el reto que te espera... pues el nigromante Morbent Fel es terriblemente poderoso y ha tejido encantamientos oscuros a su alrededor para protegerse de los ataques físicos. Si quieres derrotarlo, necesitarás un arma inmune a esas defensas.',
+        '<After reading the journal and hearing your intent...>$B$BUna maldad abominable ha logrado asentarse en el ya castigado Bosque del Ocaso. Doy gracias a la Luz por tener a un héroe como tú para hacerle frente.$B$BPrimero, sin embargo, debes prepararte para el reto que te espera... pues el nigromante Morbent Fel es terriblemente poderoso y ha tejido encantamientos oscuros a su alrededor para protegerse de los ataques físicos. Si quieres derrotarlo, necesitarás un arma inmune a esas defensas.',
         0
     ) AS new_vals ON DUPLICATE KEY
 UPDATE `RewardText` = new_vals.`RewardText`,
@@ -2489,7 +2488,7 @@ VALUES
     (
         271,
         'esES',
-        'Eh... ¿qué es esto? Un hocico de oso, por lo que parece.$B$B<Se pasa un dedo por la cicatriz sin darse cuenta.>$B$BBueno, es una presa bastante curiosa la que has cobrado. No será aquel oso de entonces...$B$B<Se le apaga la voz y empieza a temblar visiblemente.>$B$B¡Oh, quítamelo, quítamelo! ¡Saca esa cosa espantosa de aquí!',
+        'Eh... ¿qué es esto? Un hocico de oso, por lo que parece.$B$B<He runs a finger along his scar unconsciously.>$B$BBueno, es una presa bastante curiosa la que has cobrado. No será aquel oso de entonces...$B$B<He trails off then starts to visibly shake.>$B$B¡Oh, quítamelo, quítamelo! ¡Saca esa cosa espantosa de aquí!',
         0
     ) AS new_vals ON DUPLICATE KEY
 UPDATE `RewardText` = new_vals.`RewardText`,
@@ -3060,7 +3059,7 @@ VALUES
     (
         287,
         'esES',
-        '¡Ah, $N! No dudaba de que darías con el sitio sin problemas; mis indicaciones son de primera, ya sabes...$b$bDéjame terminar primero mi informe.$b$b<Saca unos papeles y se pone a garabatear en ellos deprisa.>$b$b¡Listo! Bueno, jaja, esto sí que tiene gracia... No me importaría pedirte un último favor, $N, ¿verdad?',
+        '¡Ah, $N! No dudaba de que darías con el sitio sin problemas; mis indicaciones son de primera, ya sabes...$b$bDéjame terminar primero mi informe.$b$b<He brings out some paper and scribbles on it momentarily.>$b$b¡Listo! Bueno, jaja, esto sí que tiene gracia... No me importaría pedirte un último favor, $N, ¿verdad?',
         0
     ) AS new_vals ON DUPLICATE KEY
 UPDATE `RewardText` = new_vals.`RewardText`,
@@ -3116,9 +3115,9 @@ VALUES
     (
         289,
         'esES',
-        'La tripulación maldita',
-        'Mata a 13 marineros malditos, a 5 marinos malditos y al primer mate Snellig. Llévale la caja de pólvora de Snellig a Primoprima Fitzsimmons en Puerto de Menethil.',
-        '<Con un buen trago entre pecho y espalda, Fitzsimmons prosigue su relato...>$B$BSoy el único superviviente de la Tercera Flota de Kul Tiras, que naufragó frente a las costas del norte. Pero aunque sea el único miembro de la flota que sigue vivo, ¡no soy el único que anda suelto! Porque en uno de nuestros barcos iba oculto un tesoro enorme y terrible, y su influjo poderoso e inquietante mantiene a mis compañeros atrapados dentro de los cascos podridos de las naves.$B$BCon todo, si logras liberar a algunos de mis hombres, quizá puedas romper su maldición.',
+        'La Tercera Flota',
+        'Libera a los espíritus de la Tercera Flota en las costas del norte.',
+        '<Bolstered, Fitzsimmons continues his tale...>$B$BSoy el único superviviente de la Tercera Flota de Kul Tiras, que naufragó frente a las costas del norte. Pero aunque sea el único miembro de la flota que sigue vivo, ¡no soy el único que anda suelto! Porque en uno de nuestros barcos iba oculto un tesoro enorme y terrible, y su influjo poderoso e inquietante mantiene a mis compañeros atrapados dentro de los cascos podridos de las naves.$B$BCon todo, si logras liberar a algunos de mis hombres, quizá puedas romper su maldición.',
         0
     ) AS new_vals ON DUPLICATE KEY
 UPDATE `Title` = new_vals.`Title`,
@@ -3204,7 +3203,7 @@ VALUES
     (
         291,
         'esES',
-        '<Lee el informe a toda prisa.>$b$b¿¡Autoridad del REY!? ¿Se ha vuelto del todo loco Magni? Y ese maldito Barbaparda... ¡Se está tomando la justicia por su mano, claro que sí! Al Senado no le va a hacer ni pizca de gracia enterarse de esto.$b$b¿Qué, aún sigues aquí? ¡Largo antes de que llame a los guardias!',
+        '<He quickly peruses the report.>$b$b¿¡Autoridad del REY!? ¿Se ha vuelto del todo loco Magni? Y ese maldito Barbaparda... ¡Se está tomando la justicia por su mano, claro que sí! Al Senado no le va a hacer ni pizca de gracia enterarse de esto.$b$b¿Qué, aún sigues aquí? ¡Largo antes de que llame a los guardias!',
         0
     ) AS new_vals ON DUPLICATE KEY
 UPDATE `RewardText` = new_vals.`RewardText`,

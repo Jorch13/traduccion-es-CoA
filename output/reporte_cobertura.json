@@ -1,19 +1,11 @@
 {
   "coverage": {
     "source_fields": 1540,
-    "translated_fields": 1141,
-    "coverage_percent": 74.09,
-    "missing_fields": 399
+    "translated_fields": 1144,
+    "coverage_percent": 74.29,
+    "missing_fields": 396
   },
   "findings": [
-    {
-      "severity": "error",
-      "code": "sql-parse",
-      "message": "número de columnas y valores distinto",
-      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones_esES.sql",
-      "quest_id": null,
-      "field": null
-    },
     {
       "severity": "error",
       "code": "missing",
@@ -37,30 +29,6 @@
       "path": "C:\\Games\\Traduccion COA\\data\\1-100.json",
       "quest_id": 36,
       "field": "RewardText"
-    },
-    {
-      "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\1-100.json",
-      "quest_id": 60,
-      "field": "Title"
-    },
-    {
-      "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\1-100.json",
-      "quest_id": 60,
-      "field": "Objectives"
-    },
-    {
-      "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\1-100.json",
-      "quest_id": 60,
-      "field": "Details"
     },
     {
       "severity": "error",
@@ -136,30 +104,6 @@
     },
     {
       "severity": "error",
-      "code": "placeholder",
-      "message": "los placeholders o variables no coinciden con el original",
-      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones101-200_esES.sql",
-      "quest_id": 194,
-      "field": "RewardText"
-    },
-    {
-      "severity": "error",
-      "code": "placeholder",
-      "message": "los placeholders o variables no coinciden con el original",
-      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones101-200_esES.sql",
-      "quest_id": 196,
-      "field": "RewardText"
-    },
-    {
-      "severity": "error",
-      "code": "placeholder",
-      "message": "los placeholders o variables no coinciden con el original",
-      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones101-200_esES.sql",
-      "quest_id": 197,
-      "field": "RewardText"
-    },
-    {
-      "severity": "error",
       "code": "html-tag",
       "message": "las etiquetas HTML no coinciden con el original",
       "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones201-300_esES.sql",
@@ -208,22 +152,6 @@
     },
     {
       "severity": "error",
-      "code": "html-tag",
-      "message": "las etiquetas HTML no coinciden con el original",
-      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones201-300_esES.sql",
-      "quest_id": 231,
-      "field": "Details"
-    },
-    {
-      "severity": "error",
-      "code": "html-tag",
-      "message": "las etiquetas HTML no coinciden con el original",
-      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones201-300_esES.sql",
-      "quest_id": 231,
-      "field": "RewardText"
-    },
-    {
-      "severity": "error",
       "code": "placeholder",
       "message": "los placeholders o variables no coinciden con el original",
       "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones201-300_esES.sql",
@@ -232,74 +160,26 @@
     },
     {
       "severity": "error",
-      "code": "html-tag",
-      "message": "las etiquetas HTML no coinciden con el original",
-      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones201-300_esES.sql",
-      "quest_id": 241,
-      "field": "Title"
-    },
-    {
-      "severity": "error",
-      "code": "html-tag",
-      "message": "las etiquetas HTML no coinciden con el original",
+      "code": "placeholder",
+      "message": "los placeholders o variables no coinciden con el original",
       "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones201-300_esES.sql",
       "quest_id": 242,
-      "field": "Title"
+      "field": "Details"
     },
     {
       "severity": "error",
-      "code": "html-tag",
-      "message": "las etiquetas HTML no coinciden con el original",
-      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones201-300_esES.sql",
-      "quest_id": 246,
-      "field": "RewardText"
-    },
-    {
-      "severity": "error",
-      "code": "html-tag",
-      "message": "las etiquetas HTML no coinciden con el original",
+      "code": "untranslated",
+      "message": "el texto coincide con el original",
       "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones201-300_esES.sql",
       "quest_id": 251,
       "field": "RewardText"
     },
     {
       "severity": "error",
-      "code": "html-tag",
-      "message": "las etiquetas HTML no coinciden con el original",
-      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones201-300_esES.sql",
-      "quest_id": 252,
-      "field": "RewardText"
-    },
-    {
-      "severity": "error",
-      "code": "html-tag",
-      "message": "las etiquetas HTML no coinciden con el original",
-      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones201-300_esES.sql",
-      "quest_id": 257,
-      "field": "Details"
-    },
-    {
-      "severity": "error",
-      "code": "html-tag",
-      "message": "las etiquetas HTML no coinciden con el original",
+      "code": "placeholder",
+      "message": "los placeholders o variables no coinciden con el original",
       "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones201-300_esES.sql",
       "quest_id": 259,
-      "field": "Title"
-    },
-    {
-      "severity": "error",
-      "code": "html-tag",
-      "message": "las etiquetas HTML no coinciden con el original",
-      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones201-300_esES.sql",
-      "quest_id": 260,
-      "field": "Title"
-    },
-    {
-      "severity": "error",
-      "code": "html-tag",
-      "message": "las etiquetas HTML no coinciden con el original",
-      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones201-300_esES.sql",
-      "quest_id": 260,
       "field": "Details"
     },
     {
@@ -312,14 +192,6 @@
     },
     {
       "severity": "error",
-      "code": "html-tag",
-      "message": "las etiquetas HTML no coinciden con el original",
-      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones201-300_esES.sql",
-      "quest_id": 269,
-      "field": "RewardText"
-    },
-    {
-      "severity": "error",
       "code": "placeholder",
       "message": "los placeholders o variables no coinciden con el original",
       "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones201-300_esES.sql",
@@ -328,42 +200,10 @@
     },
     {
       "severity": "error",
-      "code": "html-tag",
-      "message": "las etiquetas HTML no coinciden con el original",
-      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones201-300_esES.sql",
-      "quest_id": 271,
-      "field": "RewardText"
-    },
-    {
-      "severity": "error",
       "code": "placeholder",
       "message": "los placeholders o variables no coinciden con el original",
       "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones201-300_esES.sql",
       "quest_id": 279,
-      "field": "RewardText"
-    },
-    {
-      "severity": "error",
-      "code": "html-tag",
-      "message": "las etiquetas HTML no coinciden con el original",
-      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones201-300_esES.sql",
-      "quest_id": 287,
-      "field": "RewardText"
-    },
-    {
-      "severity": "error",
-      "code": "html-tag",
-      "message": "las etiquetas HTML no coinciden con el original",
-      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones201-300_esES.sql",
-      "quest_id": 289,
-      "field": "Details"
-    },
-    {
-      "severity": "error",
-      "code": "html-tag",
-      "message": "las etiquetas HTML no coinciden con el original",
-      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones201-300_esES.sql",
-      "quest_id": 291,
       "field": "RewardText"
     },
     {

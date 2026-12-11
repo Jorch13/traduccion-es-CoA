@@ -3328,7 +3328,7 @@ VALUES
     (
         194,
         'esES',
-        'Bien hecho, $g viejo amigo : señorita;!',
+        'Bien hecho, $g old chap : m''lady;!',
         0
     ) AS new_vals ON DUPLICATE KEY
 UPDATE `RewardText` = new_vals.`RewardText`,
@@ -3400,7 +3400,7 @@ VALUES
     (
         196,
         'esES',
-        '¡Jo, jo! ¡Tenemos ante nosotros a un auténtico cazador de raptores! Bien hecho, $g viejo amigo : bella dama;!',
+        '¡Jo, jo! ¡Tenemos ante nosotros a un auténtico cazador de raptores! Bien hecho, $g old chap : fair lady;!',
         0
     ) AS new_vals ON DUPLICATE KEY
 UPDATE `RewardText` = new_vals.`RewardText`,
@@ -3436,7 +3436,7 @@ VALUES
     (
         197,
         'esES',
-        '$G Amo : Ama; $N, ¡el cazador de raptores!$b$bSuena bien, ¿eh?',
+        '$g master : mistress; $N, ¡el cazador de raptores!$b$bSuena bien, ¿eh?',
         0
     ) AS new_vals ON DUPLICATE KEY
 UPDATE `RewardText` = new_vals.`RewardText`,

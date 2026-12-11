@@ -1871,7 +1871,7 @@ VALUES
         'esES',
         'Velas grandes de cera',
         'Consigue velas grandes de cera de los kóbolds en el Bosque de Elwynn.',
-        '¡Hola, $gbuen señor:mi señora;! ¿Tienes un momento?$B$BMi hermano y yo regentamos una botica en Ventormenta, y estoy aquí para recoger velas grandes por su cera. ¿Puedes ayudarme?$B$BPuedes conseguir velas grandes de los kóbolds, y he oído rumores de que están infestando las minas de Elwynn... la mina de Villadorada al sur y la mina de Jaspe al este. Te sugiero que busques velas en uno de esos lugares.',
+        '¡Hola, $ggood sir:my lady;! ¿Tienes un momento?$B$BMi hermano y yo regentamos una botica en Ventormenta, y estoy aquí para recoger velas grandes por su cera. ¿Puedes ayudarme?$B$BPuedes conseguir velas grandes de los kóbolds, y he oído rumores de que están infestando las minas de Elwynn... la mina de Villadorada al sur y la mina de Jaspe al este. Te sugiero que busques velas en uno de esos lugares.',
         0
     ) AS new_vals ON DUPLICATE KEY
 UPDATE `Title` = new_vals.`Title`,
