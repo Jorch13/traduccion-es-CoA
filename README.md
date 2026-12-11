@@ -50,10 +50,17 @@ El traductor usa `http://localhost:11434`. Si el servicio no está iniciado, int
 
 ### Traducir un rango de misiones
 
-Desde la raíz del repositorio, el traductor está configurado inicialmente para leer `data/701-800.json`, usar `data/cache_traduccion_es.json` y escribir `locale_misiones701-800_esES.sql` en la raíz:
-
+Desde la raíz del repositorio:
 ```bash
 python traducir_json.py
+```
+
+Para indicar el fichero a traducir y los ficheros de salida en **traducir_json.py**
+```python
+INPUT_JSON = Path("./data/701-800.json")
+OUTPUT_SQL = Path("locale_misiones701-800_esES.sql")
+PARTIAL_SQL = Path("locale_misiones701-800_esES_parcial.sql")
+CACHE_FILE = Path("./data/cache_traduccion_es.json")
 ```
 
 La entrada debe contener una lista `rows`; cada fila puede incluir un bloque SQL en `bloque_locale_sql`. El script procesa sentencias de `quest_template_locale` y `quest_offer_reward_locale`. Para traducir otro rango, cambia las constantes `INPUT_JSON`, `OUTPUT_SQL` y `PARTIAL_SQL` al inicio de [`traducir_json.py`](traducir_json.py). El archivo parcial se elimina al terminar correctamente; la caché se conserva entre ejecuciones.
