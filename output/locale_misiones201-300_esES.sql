@@ -1793,17 +1793,7 @@ UPDATE `Title` = new_vals.`Title`,
 `Details` = new_vals.`Details`,
 `VerifiedBuild` = new_vals.`VerifiedBuild`;
 
-INSERT INTO
-    `quest_offer_reward_locale` (`ID`, `locale`, `RewardText`, `VerifiedBuild`)
-VALUES
-    (
-        251,
-        'esES',
-        '<Sirra begins translating the note...>',
-        0
-    ) AS new_vals ON DUPLICATE KEY
-UPDATE `RewardText` = new_vals.`RewardText`,
-`VerifiedBuild` = new_vals.`VerifiedBuild`;
+INSERT INTO `quest_offer_reward_locale` (`ID`, `locale`, `RewardText`, `VerifiedBuild`) VALUES (251, 'esES', '<Sirra begins translating the note...>', 0) AS new_vals ON DUPLICATE KEY UPDATE `RewardText` = new_vals.`RewardText`, `VerifiedBuild` = new_vals.`VerifiedBuild`;
 
 -- === MISION ID: 252 (LOCALE esES) ===
 INSERT INTO

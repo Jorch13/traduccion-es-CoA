@@ -162,7 +162,11 @@ def validate_pair(original: str, translated: str) -> list[tuple[str, str]]:
     if any(ord(char) < 32 and char not in "\n\r\t" for char in translated):
         errors.append(("control-character", "contiene caracteres de control"))
     if original.strip() and original.strip() == translated.strip() and len(original.split()) >= 4:
-        errors.append(("untranslated", "el texto coincide con el original"))
+        orig_clean = original.strip()
+        html_matches = HTML_TAG_RE.findall(orig_clean)
+        solo_etiqueta_completa = bool(html_matches) and "".join(html_matches) == orig_clean
+        if not solo_etiqueta_completa:
+            errors.append(("untranslated", "el texto coincide con el original"))
     return errors
 def load_glossary(path: Path) -> list[dict[str, object]]:
     if not path.exists():
