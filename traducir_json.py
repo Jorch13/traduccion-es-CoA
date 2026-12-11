@@ -4,18 +4,22 @@ import subprocess
 import time
 from pathlib import Path
 import requests
+from collections import Counter
 
-INPUT_JSON = Path("101-200.json")
-OUTPUT_SQL = Path("locale_misiones101-200_esES.sql")
-PARTIAL_SQL = Path("locale_misiones101-200_esES_parcial.sql")
-CACHE_FILE = Path("cache_traduccion_es.json")
+INPUT_JSON = Path("201-300.json")
+OUTPUT_SQL = Path("locale_misiones201-300_esES.sql")
+PARTIAL_SQL = Path("locale_misiones201-300_esES_parcial.sql")
+CACHE_FILE = Path("./data/cache_traduccion_es.json")
 
 OLLAMA_URL = "http://localhost:11434/api/generate"
 OLLAMA_TAGS_URL = "http://localhost:11434/api/tags"
 OLLAMA_MODEL = "qwen2.5:7b"
 
 # Variables de formato de WoW ($B, $b, $N, $n, $c, $r, $g...;)
-TOKEN_RE = re.compile(r"(\$[BbNnCcRr]|\$[Gg][^:;]+:[^;]+;)")
+TOKEN_RE = re.compile(
+    r"(?:\$[Bb]){2,}|\$[Gg][^:;]+:[^;]+;|\$[NnCcRrBb]",
+    flags=re.IGNORECASE,
+)
 
 # Caracteres chinos / CJK que no deben aparecer en español
 CJK_RE = re.compile(r"[\u3400-\u9fff\uf900-\ufaff]")
@@ -97,12 +101,16 @@ def proteger_tokens(texto: str) -> tuple[str, list[str]]:
 def restaurar_tokens(texto: str, tokens: list[str]) -> str:
     resultado = texto
     for idx, tok in enumerate(tokens):
+        # Cubre __TOK_0__, TOK_0__, __TOK_0, TOK_0, [TOK_0], con espacios o guiones sueltos
         resultado = re.sub(
-            rf"\[*\s*_+\s*tok_{idx}\s*_+\s*\]*|\[+\s*:?\s*tok_{idx}\s*\]+",
+            rf"\[?\s*_*\s*tok[_\s-]*{idx}\s*_*\s*\]?",
             lambda _m, t=tok: t,
             resultado,
             flags=re.IGNORECASE,
         )
+    # Limpia restos de guiones bajos huérfanos pegados a puntuación (longitud fija en look-behind)
+    resultado = re.sub(r"(?<![A-Za-z0-9_])_{2,}(?=\s*[,.;:?!])", "", resultado)
+    resultado = re.sub(r"(?<=[,.;:?!])(\s*)_{2,}(?![A-Za-z0-9_])", r"\1", resultado)
     # Quita corchetes sueltos pegados justo antes de una variable de WoW (ej. [$b -> $b)
     resultado = re.sub(r"\[(\$[BbNnCcRr]|\$[Gg])", r"\1", resultado)
     # Convierte saltos de línea reales en $b para no romper sentencias SQL
@@ -118,6 +126,12 @@ def limpiar_salida_llm(salida: str, original: str) -> str:
         limpio,
         flags=re.IGNORECASE,
     ).strip()
+    # Corta si aparece un marcador de rol como "assistant" en su propia línea
+    limpio = re.split(r"\r?\n\s*assistant\s*(?:\r?\n|$)", limpio, maxsplit=1, flags=re.IGNORECASE)[0].strip()
+    # Corta desde el primer carácter CJK si el modelo empieza a alucinar en chino al final
+    m_cjk = CJK_RE.search(limpio)
+    if m_cjk and m_cjk.start() > 0:
+        limpio = limpio[: m_cjk.start()].rstrip()
     if (
         len(limpio) >= 2
         and limpio[0] == limpio[-1]
@@ -147,10 +161,8 @@ def es_traduccion_valida(original: str, traducido: str, num_tokens: int) -> tupl
         flags=re.IGNORECASE,
     ):
         return False, "posible corte al final"
-    orig_vars = len(TOKEN_RE.findall(original))
-    trad_vars = len(TOKEN_RE.findall(traducido))
-    if orig_vars > 0 and trad_vars < orig_vars - 1:
-        return False, f"descuadre variables WoW ({trad_vars}/{orig_vars})"
+    if Counter(TOKEN_RE.findall(original)) != Counter(TOKEN_RE.findall(traducido)):
+        return False, "marcadores WoW alterados, omitidos o duplicados"
     return True, "ok"
 
 
@@ -231,10 +243,16 @@ def traducir_texto(texto: str) -> str:
                 return restaurado
 
             print(f"\n[Reintento {intento}/4 por calidad ({motivo})] en: {texto[:55]!r}")
-            time.sleep(1.5)
+            print(f"  protegido : {protegido!r}")
+            print(f"  limpio    : {limpio!r}")
+            print(f"  restaurado: {restaurado!r}")
+            time.sleep(1.0)
+
+            print(f"\n[Reintento {intento}/3 por calidad ({motivo})] en: {texto[:55]!r}")
+            time.sleep(1.0)
         except Exception as exc:
             espera = min(16.0, 2.0 ** intento)
-            print(f"\n[Error Ollama {intento}/4] {exc} -> esperando {espera:.0f}s...")
+            print(f"\n[Error Ollama {intento}/3] {exc} -> esperando {espera:.0f}s...")
             time.sleep(espera)
 
     print(f"\n[Aviso] No se pudo validar traducción para: {texto[:65]!r}. Se mantiene original.")

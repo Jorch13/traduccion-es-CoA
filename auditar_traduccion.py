@@ -3,8 +3,8 @@ import json
 import re
 from pathlib import Path
 
-CACHE_FILE = Path("cache_traduccion_es.json")
-SQL_FILE = Path("locale_misiones101-200_esES.sql")
+CACHE_FILE = Path("./data/cache_traduccion_es.json")
+SQL_FILE = Path("locale_misiones201-300_esES.sql")
 
 CHINO_RE = re.compile(r"[\u4e00-\u9fff\u3400-\u4dbf]")
 TOK_ROTO_RE = re.compile(r"(\[\[|\bTOK_\d+\b|\(TOK_\d+\))", re.IGNORECASE)
