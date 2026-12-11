@@ -12,9 +12,9 @@ VALUES
     (
         1,
         'esES',
-        'La Caza de Kanrethad',
-        'Habla con Kanrethad para restaurar tus talentos, arma y montura.',
-        'Vuelve del mundo de la muerte. $BEn una era lejana te encontrabas orgulloso, un héroe entre tus congéneres. Ahora estás caído y roto - un relicario del pasado. Ante mí permanece, mientras despierto la leyenda que fuiste. $BRestauraré las armas y poderes que has perdido, reconstruyéndote de nuevo.',
+        'Vuelve del mundo de la muerte',
+        'Habla con el espíritu que te aguarda.',
+        'Bienvenido de vuelta desde el mundo de la muerte. $B$BEn una era lejana te alzabas orgulloso, un héroe entre tus congéneres. Ahora estás caído y roto, una reliquia del pasado. Preséntate ante mí mientras despierto la leyenda que fuiste en otro tiempo. $B$B Restauraré las armas y poderes que has perdido, haciéndote entero una vez más.',
         0
     ) AS new_vals ON DUPLICATE KEY
 UPDATE `Title` = new_vals.`Title`,
@@ -845,26 +845,14 @@ VALUES
     (
         26,
         'esES',
-        'Una lección que aprender',
-        'Habla con Dendrite Starblaze en el pueblo de Nighthaven, Moonglade.',
-        '$N, he hechicero, me ha estado siguiendo tu progreso con gran alegría. Sin duda estás desarrollándote en un valioso protector de la naturaleza.$BHa llegado el momento para que aprendas más sobre uno de los diversos aspectos animales que Cenarius nos ha bendecido con la capacidad de cambiar a - uno que te otorga el dominio y la maestría del agua. Para esto, debes viajar hasta el pueblo de Nighthaven en Moonglade y hablar con Dendrite Starblaze del Círculo Cenarion. Él te guiará más allá.$B$B',
+        'La lección del agua',
+        'Viaja a Claro de la Luna y habla con Dendrite Llamaestelar.',
+        '$N, he seguido tus progresos con gran deleite. Sin duda te estás convirtiendo en un valioso protector de la naturaleza.$B$BHa llegado el momento de que aprendas más sobre uno de los diversos aspectos animales que Cenarius nos ha bendecido con la capacidad de adoptar: uno que te otorga el dominio y la maestría del agua. Para ello, debes viajar hasta la aldea de Claro de la Luna y hablar allí con Dendrite Llamaestelar del Círculo Cenarion. Él te guiará más allá.',
         0
     ) AS new_vals ON DUPLICATE KEY
 UPDATE `Title` = new_vals.`Title`,
 `Objectives` = new_vals.`Objectives`,
 `Details` = new_vals.`Details`,
-`VerifiedBuild` = new_vals.`VerifiedBuild`;
-
-INSERT INTO
-    `quest_offer_reward_locale` (`ID`, `locale`, `RewardText`, `VerifiedBuild`)
-VALUES
-    (
-        26,
-        'esES',
-        'Salutations, joven $c; ha llegado el momento de que conozcas nuestra forma acuática. Es una forma que te permitirá moverte libremente e indefinidamente por el agua. Encontrarás que este aspecto es un instrumento útil y una bendición... pero es uno que debe ser ganado antes de ser maestrado.$B$BTendrás que enfrentar dos pruebas para superarlas. La primera probará tu habilidad para trabajar bajo agua bajo presión. La segunda probará tu voluntad para entender los aspectos de la propia forma.$B$BEstá listo, ya que el momento del examen ha llegado.',
-        0
-    ) AS new_vals ON DUPLICATE KEY
-UPDATE `RewardText` = new_vals.`RewardText`,
 `VerifiedBuild` = new_vals.`VerifiedBuild`;
 
 -- === MISION ID: 27 (LOCALE esES) ===
@@ -881,26 +869,14 @@ VALUES
     (
         27,
         'esES',
-        'Una lección que aprender',
-        'Habla con Dendrite Starblaze en el pueblo de Nighthaven, Moonglade.',
-        '$N, he hechicero, me ha estado siguiendo tu progreso con gran alegría. Sin duda estás desarrollándote en un valioso protector de la naturaleza.$BHa llegado el momento para que aprendas más sobre uno de los diversos aspectos animales que Cenarius nos ha bendecido con la capacidad de cambiar a - uno que te otorga el dominio y la maestría del agua. Para esto, debes viajar hasta el pueblo de Nighthaven en Moonglade y hablar con Dendrite Starblaze del Círculo Cenarion. Él te guiará más allá.$B$B',
+        'La lección del agua',
+        'Viaja a Claro de la Luna y habla con Dendrite Llamaestelar.',
+        '$N, he seguido tus progresos con gran deleite. Sin duda te estás convirtiendo en un valioso protector de la naturaleza.$B$BHa llegado el momento de que aprendas más sobre uno de los diversos aspectos animales que Cenarius nos ha bendecido con la capacidad de adoptar: uno que te otorga el dominio y la maestría del agua. Para ello, debes viajar hasta la aldea de Claro de la Luna y hablar allí con Dendrite Llamaestelar del Círculo Cenarion. Él te guiará más allá.',
         0
     ) AS new_vals ON DUPLICATE KEY
 UPDATE `Title` = new_vals.`Title`,
 `Objectives` = new_vals.`Objectives`,
 `Details` = new_vals.`Details`,
-`VerifiedBuild` = new_vals.`VerifiedBuild`;
-
-INSERT INTO
-    `quest_offer_reward_locale` (`ID`, `locale`, `RewardText`, `VerifiedBuild`)
-VALUES
-    (
-        27,
-        'esES',
-        'Salutations, joven $c; ha llegado el momento de que conozcas nuestra forma acuática. Es una forma que te permitirá moverte libremente e indefinidamente por el agua. Encontrarás que este aspecto es un instrumento útil y una bendición... pero es uno que debe ser ganado antes de ser maestrado.$B$BTendrás que enfrentar dos pruebas para superarlas. La primera probará tu habilidad para trabajar bajo agua bajo presión. La segunda probará tu voluntad para entender los aspectos de la propia forma.$B$BEstá listo, ya que el momento del examen ha llegado.',
-        0
-    ) AS new_vals ON DUPLICATE KEY
-UPDATE `RewardText` = new_vals.`RewardText`,
 `VerifiedBuild` = new_vals.`VerifiedBuild`;
 
 -- === MISION ID: 28 (LOCALE esES) ===
@@ -1205,26 +1181,14 @@ VALUES
     (
         36,
         'esES',
-        'Sopapilla de Westfall',
-        'Verna Furlbrow quiere que le entregues su receta para Sopapilas de Occidente a Salma Saldean.',
-        'Nunca pensé que el día llegaría en que abandonaría la granja. Pero los campos están invadidos por ladrones y ahora es demasiado peligroso para nosotros quedarnos aquí. Tan pronto como el Granjero Furlbrow arregle la carretilla, nos pondremos en marcha. $b Quizás puedas hacerme un favor? Déjame anotar mi receta de guisado del Oeste. Por favor, ñúmelo a Salma Saldean allá por la granja que está más allá. La granja de los Saldean está justo al otro lado de la bifurcación en la carretera.',
+        'Estofado de los Páramos de Poniente',
+        'Lleva la receta de estofado de los Páramos de Poniente a Salma Saldean.',
+        'Nunca pensé que llegaría el día en que abandonaría la granja. Pero los campos están plagados de ladrones y ahora es demasiado peligroso para nosotros quedarnos aquí. Tan pronto como el granjero Furlbrow arregle la carreta, nos pondremos en marcha. $b$b¿Quizás puedas hacerme un favor? Déjame anotar mi receta de estofado de los Páramos de Poniente. Por favor, llévasela a Salma Saldean, allá por la granja. La granja de los Saldean está justo más allá del cruce del camino.',
         0
     ) AS new_vals ON DUPLICATE KEY
 UPDATE `Title` = new_vals.`Title`,
 `Objectives` = new_vals.`Objectives`,
 `Details` = new_vals.`Details`,
-`VerifiedBuild` = new_vals.`VerifiedBuild`;
-
-INSERT INTO
-    `quest_offer_reward_locale` (`ID`, `locale`, `RewardText`, `VerifiedBuild`)
-VALUES
-    (
-        36,
-        'esES',
-        'Era siempre tan dulce aquella Verna. La echaremos de menos en Occidente, pero entre tú y yo, es una ciudadana al fondo del corazón y Stormwind le irá perfectamente. Pero basta con chismes ahora mismo que podemos hacer Sopa de Occidente!',
-        0
-    ) AS new_vals ON DUPLICATE KEY
-UPDATE `RewardText` = new_vals.`RewardText`,
 `VerifiedBuild` = new_vals.`VerifiedBuild`;
 
 -- === MISION ID: 37 (LOCALE esES) ===
@@ -1905,26 +1869,14 @@ VALUES
     (
         60,
         'esES',
-        'Candelas de kobolds',
-        'Trae 8 Velas Grandes a William Mortero en Oroshire.',
-        '¡Hola, $ggood sir:my lady;! ¿Me dedicas un momento?$BMi hermano y yo administramos una farmacia en Stormwind, y estoy aquí para recoger velas grandes de cera. ¿Podrías ayudarme?$BPuedes conseguir velas grandes de los kobolds, y oigo rumores de que estos criaturas están infestando las minas de Elwynn ... la Minas Fargodeep al sur y la Minas Jasperlode al este. Te sugiero buscar velas en uno de esos lugares.$B',
+        'Velas grandes de cera',
+        'Consigue velas grandes de cera de los kóbolds en el Bosque de Elwynn.',
+        '¡Hola, $gbuen señor:mi señora;! ¿Tienes un momento?$B$BMi hermano y yo regentamos una botica en Ventormenta, y estoy aquí para recoger velas grandes por su cera. ¿Puedes ayudarme?$B$BPuedes conseguir velas grandes de los kóbolds, y he oído rumores de que están infestando las minas de Elwynn... la mina de Villadorada al sur y la mina de Jaspe al este. Te sugiero que busques velas en uno de esos lugares.',
         0
     ) AS new_vals ON DUPLICATE KEY
 UPDATE `Title` = new_vals.`Title`,
 `Objectives` = new_vals.`Objectives`,
 `Details` = new_vals.`Details`,
-`VerifiedBuild` = new_vals.`VerifiedBuild`;
-
-INSERT INTO
-    `quest_offer_reward_locale` (`ID`, `locale`, `RewardText`, `VerifiedBuild`)
-VALUES
-    (
-        60,
-        'esES',
-        '¿Estabas ocupado cazando koboldillos, ¿verdad? Gracias por las velas, $N, y aquí tienes tu recompensa...',
-        0
-    ) AS new_vals ON DUPLICATE KEY
-UPDATE `RewardText` = new_vals.`RewardText`,
 `VerifiedBuild` = new_vals.`VerifiedBuild`;
 
 -- === MISION ID: 61 (LOCALE esES) ===
@@ -2037,35 +1989,12 @@ UPDATE `RewardText` = new_vals.`RewardText`,
 
 -- === MISION ID: 64 (LOCALE esES) ===
 INSERT INTO
-    `quest_template_locale` (
-        `ID`,
-        `locale`,
-        `Title`,
-        `Objectives`,
-        `Details`,
-        `VerifiedBuild`
-    )
-VALUES
-    (
-        64,
-        'esES',
-        'El Legado Olvidado',
-        'El granjero Furlbrow quiere que recuperes su reloj de bolsillo del armario en su granja rural, situada hacia el oeste en el campo de calabazas.',
-        'Fue horroroso! Verna me despertó cuando escuchó un alboroto en los campos. Los campos estaban llenos de malhechores. Salimos a toda prisa y olvidé llevarme mi reloj de bolsillo. Mi padre le dio ese reloj a Verna el día del matrimonio, y me siento tan enfermo sabiendo que esos ladrones lo tienen. Dejaré el reloj en la armario de la granja. Busca el campo de calabazas hacia el oeste —no puedes perdértelo—. Si me traes de vuelta ese reloj, estaría muy agradecido!',
-        0
-    ) AS new_vals ON DUPLICATE KEY
-UPDATE `Title` = new_vals.`Title`,
-`Objectives` = new_vals.`Objectives`,
-`Details` = new_vals.`Details`,
-`VerifiedBuild` = new_vals.`VerifiedBuild`;
-
-INSERT INTO
     `quest_offer_reward_locale` (`ID`, `locale`, `RewardText`, `VerifiedBuild`)
 VALUES
     (
         64,
         'esES',
-        '¡Mi vigilancia! Muchas gracias, caballero bondadoso!Somos simples campesinos y hemos perdido nuestra tierra, pero por favor acepta este premio como un signo de nuestro agradecimiento.',
+        '¡Mi reloj! ¡Muchas gracias, amable señor! $b$bNo somos más que pobres campesinos y hemos perdido nuestras tierras, pero por favor acepta esta recompensa como muestra de nuestro agradecimiento.',
         0
     ) AS new_vals ON DUPLICATE KEY
 UPDATE `RewardText` = new_vals.`RewardText`,
@@ -2365,7 +2294,14 @@ INSERT INTO
         `VerifiedBuild`
     )
 VALUES
-    (73, 'esES', 'Sin recompensa', '', '', 0) AS new_vals ON DUPLICATE KEY
+    (
+        73,
+        'esES',
+        '<TXT> Sin recompensa',
+        'Sin recompensa.',
+        'Sin recompensa.',
+        0
+    ) AS new_vals ON DUPLICATE KEY
 UPDATE `Title` = new_vals.`Title`,
 `Objectives` = new_vals.`Objectives`,
 `Details` = new_vals.`Details`,
@@ -2620,26 +2556,15 @@ UPDATE `RewardText` = new_vals.`RewardText`,
 
 -- === MISION ID: 81 (LOCALE esES) ===
 INSERT INTO
-    `quest_template_locale` (
-        `ID`,
-        `locale`,
-        `Title`,
-        `Objectives`,
-        `Details`,
-        `VerifiedBuild`
-    )
+    `quest_offer_reward_locale` (`ID`, `locale`, `RewardText`, `VerifiedBuild`)
 VALUES
     (
         81,
         'esES',
-        'Entrega de Ondas',
-        'Entrega el barril a Dran Droffers en Orgrimmar.',
-        'He hecho el paso adicional de asegurar no solo la onda embotellada de Dran en el barril, sino también las botellas extra de onda que está hurtando. Aunque no tengo muy buena opinión de Dran, nada es peor que una onda sacudida. Estoy agradecido.$B$BAhora, entrega ese barril a Dran Droffers en su emporio de salvamento en Orgrimmar. Por favor, dile a Malton que le extiendo mis más cálidos saludos; que si alguna vez tiene sed de un buen beber y mejores compañeros para beber, nos honraría con su visita.',
+        '¡A ver qué hay en este barril!$b$bSí, sí, parece que está todo aquí. Aquí tienes tu tarifa por el paquete, buen trabajo con eso. ¡Me sacaré cinco veces esa tarifa cuando lo venda a la taberna! ¡Ja, ja!$b$bEstas botellas extra de Miel de las Tierras del Interior van a quedar reservadas para una ocasión especial. Creo que beberé un poco con champán. Lo llamaré... champiel.',
         0
     ) AS new_vals ON DUPLICATE KEY
-UPDATE `Title` = new_vals.`Title`,
-`Objectives` = new_vals.`Objectives`,
-`Details` = new_vals.`Details`,
+UPDATE `RewardText` = new_vals.`RewardText`,
 `VerifiedBuild` = new_vals.`VerifiedBuild`;
 
 INSERT INTO

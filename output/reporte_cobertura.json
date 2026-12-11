@@ -1,42 +1,42 @@
 {
   "coverage": {
     "source_fields": 1154,
-    "translated_fields": 1154,
-    "coverage_percent": 100.0,
-    "missing_fields": 0
+    "translated_fields": 1144,
+    "coverage_percent": 99.13,
+    "missing_fields": 10
   },
   "findings": [
     {
       "severity": "error",
-      "code": "placeholder",
-      "message": "los placeholders o variables no coinciden con el original",
+      "code": "duplicate",
+      "message": "clave SQL duplicada",
       "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones_esES.sql",
-      "quest_id": 1,
-      "field": "Details"
+      "quest_id": 81,
+      "field": "RewardText"
     },
     {
       "severity": "error",
-      "code": "placeholder",
-      "message": "los placeholders o variables no coinciden con el original",
-      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones_esES.sql",
+      "code": "missing",
+      "message": "falta la traducción del campo original no vacío",
+      "path": "C:\\Games\\Traduccion COA\\data\\1-100.json",
       "quest_id": 26,
-      "field": "Details"
+      "field": "RewardText"
     },
     {
       "severity": "error",
-      "code": "placeholder",
-      "message": "los placeholders o variables no coinciden con el original",
-      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones_esES.sql",
+      "code": "missing",
+      "message": "falta la traducción del campo original no vacío",
+      "path": "C:\\Games\\Traduccion COA\\data\\1-100.json",
       "quest_id": 27,
-      "field": "Details"
+      "field": "RewardText"
     },
     {
       "severity": "error",
-      "code": "placeholder",
-      "message": "los placeholders o variables no coinciden con el original",
-      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones_esES.sql",
+      "code": "missing",
+      "message": "falta la traducción del campo original no vacío",
+      "path": "C:\\Games\\Traduccion COA\\data\\1-100.json",
       "quest_id": 36,
-      "field": "Details"
+      "field": "RewardText"
     },
     {
       "severity": "error",
@@ -48,27 +48,59 @@
     },
     {
       "severity": "error",
-      "code": "placeholder",
-      "message": "los placeholders o variables no coinciden con el original",
-      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones_esES.sql",
-      "quest_id": 64,
+      "code": "missing",
+      "message": "falta la traducción del campo original no vacío",
+      "path": "C:\\Games\\Traduccion COA\\data\\1-100.json",
+      "quest_id": 60,
       "field": "RewardText"
     },
     {
       "severity": "error",
-      "code": "html-tag",
-      "message": "las etiquetas HTML no coinciden con el original",
-      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones_esES.sql",
-      "quest_id": 73,
+      "code": "missing",
+      "message": "falta la traducción del campo original no vacío",
+      "path": "C:\\Games\\Traduccion COA\\data\\1-100.json",
+      "quest_id": 64,
       "field": "Title"
     },
     {
       "severity": "error",
-      "code": "placeholder",
-      "message": "los placeholders o variables no coinciden con el original",
-      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones_esES.sql",
+      "code": "missing",
+      "message": "falta la traducción del campo original no vacío",
+      "path": "C:\\Games\\Traduccion COA\\data\\1-100.json",
+      "quest_id": 64,
+      "field": "Objectives"
+    },
+    {
+      "severity": "error",
+      "code": "missing",
+      "message": "falta la traducción del campo original no vacío",
+      "path": "C:\\Games\\Traduccion COA\\data\\1-100.json",
+      "quest_id": 64,
+      "field": "Details"
+    },
+    {
+      "severity": "error",
+      "code": "missing",
+      "message": "falta la traducción del campo original no vacío",
+      "path": "C:\\Games\\Traduccion COA\\data\\1-100.json",
       "quest_id": 81,
-      "field": "RewardText"
+      "field": "Title"
+    },
+    {
+      "severity": "error",
+      "code": "missing",
+      "message": "falta la traducción del campo original no vacío",
+      "path": "C:\\Games\\Traduccion COA\\data\\1-100.json",
+      "quest_id": 81,
+      "field": "Objectives"
+    },
+    {
+      "severity": "error",
+      "code": "missing",
+      "message": "falta la traducción del campo original no vacío",
+      "path": "C:\\Games\\Traduccion COA\\data\\1-100.json",
+      "quest_id": 81,
+      "field": "Details"
     },
     {
       "severity": "error",
@@ -777,6 +809,30 @@
     {
       "severity": "warning",
       "code": "terminology",
+      "message": "usar «Páramos de Poniente» en lugar de «Páramos de poniente»",
+      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones_esES.sql",
+      "quest_id": 36,
+      "field": "Title"
+    },
+    {
+      "severity": "warning",
+      "code": "terminology",
+      "message": "usar «Páramos de Poniente» en lugar de «Páramos de poniente»",
+      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones_esES.sql",
+      "quest_id": 36,
+      "field": "Objectives"
+    },
+    {
+      "severity": "warning",
+      "code": "terminology",
+      "message": "usar «Páramos de Poniente» en lugar de «Páramos de poniente»",
+      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones_esES.sql",
+      "quest_id": 36,
+      "field": "Details"
+    },
+    {
+      "severity": "warning",
+      "code": "terminology",
       "message": "usar «Ventormenta» en lugar de «Stormwind»",
       "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones_esES.sql",
       "quest_id": 7,
@@ -803,14 +859,6 @@
       "code": "terminology",
       "message": "usar «Ventormenta» en lugar de «Stormwind»",
       "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones_esES.sql",
-      "quest_id": 36,
-      "field": "RewardText"
-    },
-    {
-      "severity": "warning",
-      "code": "terminology",
-      "message": "usar «Ventormenta» en lugar de «Stormwind»",
-      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones_esES.sql",
       "quest_id": 56,
       "field": "Details"
     },
@@ -821,14 +869,6 @@
       "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones_esES.sql",
       "quest_id": 59,
       "field": "Objectives"
-    },
-    {
-      "severity": "warning",
-      "code": "terminology",
-      "message": "usar «Ventormenta» en lugar de «Stormwind»",
-      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones_esES.sql",
-      "quest_id": 60,
-      "field": "Details"
     },
     {
       "severity": "warning",
