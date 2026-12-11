@@ -2463,7 +2463,7 @@ VALUES
         'esES',
         'Una nueva amenaza',
         'Balir Martillo Frío quiere que mates a 6 troggs Piel Tosca y a 6 troggs Brutotes Piel Tosca.',
-        'Espero que estés aquí para echarnos una mano, $c. Tras el último ataque de los troggs, nos vendría de perlas toda la ayuda posible.$b$bHe oído que esos bichos han salido por todas partes, y parece que el Valle de Frío no es excepción. Los han visto por todas las colinas del sureste y cerca del lago helado.$b$bY por si fuera poco, hace apenas unas noches atacaron y tomaron nuestro campamento del oeste.$b$bAndamos algo escasos de gente por aquí, $g muchacho : muchacha;, y necesitamos brazos fuertes para echar a los troggs.',
+        'Espero que estés aquí para echarnos una mano, $c. Tras el último ataque de los troggs, nos vendría de perlas toda la ayuda posible.$b$bHe oído que esos bichos han salido por todas partes, y parece que el Valle de Frío no es excepción. Los han visto por todas las colinas del sureste y cerca del lago helado.$b$bY por si fuera poco, hace apenas unas noches atacaron y tomaron nuestro campamento del oeste.$b$bAndamos algo escasos de gente por aquí, $gmuchacho:muchacha;, y necesitamos brazos fuertes para echar a los troggs.',
         0
     ) AS new_vals ON DUPLICATE KEY
 UPDATE `Title` = new_vals.`Title`,
@@ -2483,7 +2483,6 @@ VALUES
 UPDATE `RewardText` = new_vals.`RewardText`,
 `VerifiedBuild` = new_vals.`VerifiedBuild`;
 
--- === MISION ID: 171 (LOCALE esES) ===
 -- === MISION ID: 171 (LOCALE esES) ===
 INSERT INTO
     `quest_template_locale` (
