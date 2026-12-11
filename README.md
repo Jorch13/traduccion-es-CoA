@@ -68,18 +68,39 @@ La entrada debe contener una lista `rows`; cada fila puede incluir un bloque SQL
 
 ### Validar las traducciones
 
-El validador compara los JSON de `data/` con los archivos SQL de `output/`. Copia allí el SQL recién generado si quieres incluirlo en esa comprobación:
+El validador compara los JSON de data/ con los archivos SQL de output/. Copia allí el SQL recién generado si quieres incluirlo en esa comprobación:
 
 ```bash
 cp locale_misiones701-800_esES.sql output/
 python validar_traduccion.py --report output/reporte_cobertura-local.json
 ```
-
-El comando muestra la cobertura y las incidencias. Devuelve un código distinto de cero cuando encuentra errores; los avisos terminológicos deben revisarse, aunque no fallen por sí solos. El informe JSON es opcional. Para indicar otras ubicaciones, usa `--sources`, `--outputs` o `--glossary`; por ejemplo:
+El comando muestra la cobertura y las incidencias. Devuelve un código distinto de cero cuando encuentra errores; los avisos terminológicos deben revisarse, aunque no fallen por sí solos. El informe JSON es opcional. Para indicar otras ubicaciones, usa --sources, --outputs o --glossary; por ejemplo:
 
 ```bash
 python validar_traduccion.py --sources data --outputs output --glossary data/glosario_esES.json
 ```
+Para resumir o filtrar los resultados guardados en el reporte sin abrir el JSON a mano, usa revisar_hallazgos.py:
+
+```bash
+python -X utf8 revisar_hallazgos.py --report output/reporte_cobertura-local.json --resumen
+python -X utf8 revisar_hallazgos.py --report output/reporte_cobertura-local.json --severidad error --codigo untranslated --limite 0
+```
+
+- Opciones principales de revisar_hallazgos.py:
+
+--reporte: ruta al archivo JSON del reporte (por defecto output/reporte_cobertura.json).
+
+--severidad: filtra por error o warning.
+
+--codigo: filtra por código de hallazgo (como missing, untranslated, placeholder o terminology).
+
+--archivo: filtra por subcadena en la ruta del archivo afectado.
+
+--limite: número máximo de resultados a mostrar (0 muestra todos; por defecto 50).
+
+--ids: muestra únicamente los IDs de misión únicos si el reporte los incluye.
+
+--resumen: muestra solo el resumen general sin el desglose de hallazgos.
 
 ### Auditar y mantener la caché
 
