@@ -1,28 +1,53 @@
 # Traducción al español de CoA
 
-Herramientas para traducir al español de España (`esES`) textos de misiones de World of Warcraft. El traductor usa un modelo local mediante [Ollama](https://ollama.com/), conserva las variables de formato de WoW y genera sentencias SQL para las tablas de localización. No se conecta ni modifica la base de datos del juego.
+Herramientas para traducir al español de España (`esES`) textos de misiones de World of Warcraft. El proyecto utiliza un modelo local mediante [Ollama](https://ollama.com/), conserva las variables y etiquetas propias de WoW y genera sentencias SQL para las tablas de localización.
+
+La traducción se realiza de forma local. **Los scripts no se conectan ni modifican la base de datos del juego.** El SQL generado debe revisarse y aplicarse manualmente en un entorno de desarrollo compatible.
+
+## Estado actual
+
+El flujo principal está operativo y cuenta con datos y herramientas para traducir, validar y auditar las misiones disponibles:
+
+- Pipeline de traducción mediante Ollama.
+- Caché local de traducciones reutilizable.
+- Validación estructural de los SQL generados.
+- Control de cobertura frente a los textos originales.
+- Glosario de terminología canonical.
+- Pruebas unitarias básicas del validador.
+
+Según el último reporte generado:
+
+- **1.927 campos fuente** detectados.
+- **1.927 campos traducidos** presentes en los SQL de salida.
+- **Cobertura del 100 %**.
+- Existen 6 errores pendientes y 46 avisos terminológicos registrados en el reporte.
+
+La cobertura indica presencia de traducciones, no que todas estén aprobadas lingüísticamente. Los resultados deben revisarse antes de usarse en una base de datos real.
 
 ## Qué incluye
 
-- **`traducir_json.py`**: lee bloques SQL incluidos en un JSON, traduce los textos de `quest_template_locale` y `quest_offer_reward_locale`, valida el resultado y guarda las traducciones en caché.
-- **`auditar_traduccion.py`**: detecta posibles problemas en la caché y en el SQL, como variables alteradas, marcadores sin traducir o texto sospechoso.
-- **`validar_traduccion.py`**: compara cada campo traducido con los SQL originales, revisa placeholders, comandos/etiquetas, codificación, claves duplicadas o faltantes y calcula cobertura.
+### Scripts
 
-- **`tests/`**: pruebas automatizadas del validador.
-- **`data/glosario_esES.json`**: términos canónicos y variantes que conviene corregir.
-- **`validar_traduccion.py`**: compara cada campo traducido con los SQL originales, revisa placeholders, comandos/etiquetas, codificación, claves duplicadas o faltantes y calcula cobertura.
-- **`tests/`**: pruebas automatizadas del validador.
-- **`data/glosario_esES.json`**: términos canónicos y variantes que conviene corregir.
-- **`data/`**: entradas JSON y archivos de caché de referencia.
-- **`output/`**: ejemplos de SQL generado.
-- **`sql/`**: consultas y plantillas de apoyo para buscar y preparar información de misiones.
-- **`archive/`**: scripts SQL anteriores conservados como referencia.
+- **`traducir_json.py`**: lee los bloques SQL incluidos en un archivo JSON, traduce los textos de `quest_template_locale` y `quest_offer_reward_locale`, valida el resultado y guarda las traducciones en caché.
+- **`validar_traduccion.py`**: compara originales y traducciones y comprueba placeholders, variables y comandos de WoW, etiquetas HTML, UTF-8, claves duplicadas o faltantes y cobertura.
+- **`auditar_traduccion.py`**: busca problemas sospechosos en la caché y en un SQL concreto. Con `--limpiar` elimina las entradas problemáticas y conserva una copia de seguridad.
+- **`poblar_cache_desde_sql.py`**: incorpora traducciones revisadas de SQL existentes a la caché y registra diferencias entre caché y SQL.
+
+### Datos y salida
+
+- **`data/`**: JSON originales, caché de traducciones, copia de seguridad, glosario y registro de revisión.
+- **`data/glosario_esES.json`**: términos canónicos y variantes terminológicas que deben evitarse.
+- **`output/`**: ejemplos de SQL generado y `reporte_cobertura.json`.
+- **`sql/`**: consultas y plantillas para localizar, comparar y preparar datos de misiones.
+- **`archive/`**: scripts SQL anteriores conservados únicamente como referencia.
+- **`tests/`**: pruebas unitarias del validador.
 
 ## Requisitos
 
 - Python 3.9 o posterior.
-- [Ollama](https://ollama.com/) instalado y el modelo `qwen2.5:7b` disponible localmente.
-- La dependencia Python `requests`.
+- Ollama instalado.
+- Modelo local `qwen2.5:7b`.
+- Dependencia Python `requests`.
 
 Instala la dependencia y descarga el modelo:
 
@@ -31,72 +56,127 @@ python -m pip install requests
 ollama pull qwen2.5:7b
 ```
 
-El script utiliza por defecto `http://localhost:11434` y puede intentar iniciar el servidor de Ollama si no está activo.
+Por defecto, el traductor usa `http://localhost:11434` y puede intentar iniciar el servidor de Ollama si no está disponible.
 
-## Traducir un archivo
+## Traducir misiones
 
-`traducir_json.py` busca `101-200.json` en el directorio desde el que se ejecuta. El archivo de referencia está en `data/`, así que, desde la raíz del repositorio, cópialo antes de ejecutar:
+Actualmente, `traducir_json.py` tiene como valores predeterminados:
+
+- Entrada: `201-300.json`.
+- Caché: `data/cache_traduccion_es.json`.
+- SQL de salida: `locale_misiones201-300_esES.sql`.
+
+Los archivos originales están dentro de `data/`. Antes de ejecutar el script desde la raíz del repositorio:
 
 ```bash
-cp data/101-200.json ./101-200.json
+cp data/201-300.json ./201-300.json
 python traducir_json.py
 ```
 
-La entrada debe ser un JSON con una lista `rows`; cada fila puede contener un bloque SQL en `bloque_locale_sql`. El script procesa los bloques compatibles con las tablas de localización de misiones.
+Para trabajar con otro rango, modifica las constantes `INPUT_JSON`, `OUTPUT_SQL`, `PARTIAL_SQL` y `CACHE_FILE` al inicio del script.
 
-Al finalizar, genera en el directorio actual:
+La entrada debe ser un JSON con una lista `rows`. Cada fila puede contener un bloque SQL en `bloque_locale_sql`. El script procesa las sentencias compatibles con:
 
-- `locale_misiones101-200_esES.sql`: SQL con las traducciones.
-- `cache_traduccion_es.json`: caché reutilizable para evitar traducir de nuevo textos ya procesados.
+- `quest_template_locale`.
+- `quest_offer_reward_locale`.
 
-Mientras trabaja también escribe un archivo SQL parcial. Si una traducción no supera las comprobaciones, se conserva el texto original y se muestra un aviso en consola. Revisa las traducciones y el SQL antes de usarlos.
+Durante la ejecución genera:
 
-## Auditar las traducciones
+- `locale_misiones201-300_esES.sql`: SQL completo con las traducciones.
+- Un archivo SQL parcial mientras procesa los bloques.
+- `data/cache_traduccion_es.json`: caché reutilizable.
 
-Desde el mismo directorio que contiene la caché y el SQL generado:
+Cuando una traducción no supera las comprobaciones, el texto original se conserva y se muestra una advertencia en consola.
+
+## Poblar la caché desde SQL revisado
+
+El script `poblar_cache_desde_sql.py` carga los SQL indicados en `SQL_FILES`, relaciona sus traducciones con los originales y actualiza la caché:
+
+```bash
+python poblar_cache_desde_sql.py
+```
+
+Antes de modificar la caché crea automáticamente una copia en `data/cache_traduccion_es.bak.json` y escribe las diferencias encontradas en `data/revisar_traduccion.log`.
+
+## Auditar traducciones
+
+Para revisar la caché actual:
 
 ```bash
 python auditar_traduccion.py
 ```
 
-Para eliminar de la caché las entradas marcadas como sospechosas, usa:
+Para eliminar entradas sospechosas:
 
 ```bash
 python auditar_traduccion.py --limpiar
 ```
 
-Esta opción crea primero una copia `cache_traduccion_es.bak.json`. La auditoría informa de hallazgos; no sustituye la revisión lingüística y técnica.
+La opción `--limpiar` crea una copia con nombre `.bak.json` antes de eliminar entradas problemáticas.
 
-Para validar todos los originales y traducciones del repositorio desde su raíz:
+Esta auditoría es una ayuda técnica y no sustituye la revisión lingüística.
+
+## Validar originales y resultados
+
+Desde la raíz del repositorio:
 
 ```bash
 python validar_traduccion.py
 ```
 
-La validación devuelve un código distinto de cero si hay errores estructurales o de integridad; las inconsistencias del glosario se muestran como avisos. Para guardar el resumen de cobertura y los hallazgos en JSON:
+El validador devuelve un código distinto de cero si encuentra errores estructurales o de integridad. Los avisos terminológicos no impiden la ejecución, pero deben revisarse.
+
+Para guardar el reporte de cobertura y las incidencias:
 
 ```bash
-python validar_traduccion.py --report cobertura.json
+python validar_traduccion.py --report output/reporte_cobertura.json
 ```
 
-Ejecuta las pruebas locales antes de entregar cambios:
+Ejecuta las pruebas unitarias con:
 
 ```bash
 python -m unittest discover -s tests -v
 ```
 
-Al añadir traducciones, actualiza el glosario si se acuerda una forma canónica nueva y revisa los avisos terminológicos.
+Las pruebas cubren actualmente placeholders, etiquetas, análisis de literales SQL, traducciones ausentes y cobertura completa.
+
+## Incidencias conocidas
+
+El último reporte de validación disponible contiene:
+
+- 5 textos que coinciden con su original y podrían no estar traducidos.
+- 1 texto cuyo conjunto de placeholders no coincide con el original.
+- 46 avisos terminológicos, principalmente por variantes de nombres de zonas o nombres propios.
+
+Los archivos afectados y los campos implicados están registrados en `output/reporte_cobertura.json`.
+
+Al añadir o corregir traducciones:
+
+1. Actualiza el glosario si se acepta una forma canónica nueva.
+2. Ejecuta el validador.
+3. Ejecuta las pruebas unitarias.
+4. Revisa los avisos lingüísticos y técnicos.
 
 ## Aplicar el SQL
 
-El SQL generado contiene datos para las tablas de localización; no se ejecuta automáticamente. Comprueba que corresponde a la versión y al esquema de tu base de datos, revisa los cambios y prueba primero con una copia de seguridad o un entorno de desarrollo. No ejecutes scripts de `archive/` sin verificar antes su propósito y sus consultas.
+El SQL generado contiene datos para las tablas de localización. No se aplica automáticamente.
 
-## Prueba en el juego/mod
+Antes de usarlo:
 
-La validación local no instala ni ejecuta World of Warcraft ni el mod. Antes de entregar una versión, aplica el SQL en una base de datos de desarrollo compatible y haz una prueba manual dentro del cliente: comprueba títulos, objetivos, textos de misión y recompensas; revisa variables como `$N` y `$B`, etiquetas/comandos visibles y caracteres acentuados; y prueba varias misiones de cada bloque. Nunca uses una base de datos de producción para esta comprobación.
+- Comprueba que corresponde a la versión y al esquema de tu base de datos.
+- Haz una revisión completa de títulos, objetivos, detalles y recompensas.
+- Comprueba variables como `$N`, `$B`, `$g` y `$G`, además de etiquetas HTML y comandos visibles de WoW.
+- Conserva una copia de seguridad.
+- Prueba primero en una copia o entorno de desarrollo.
 
-## Notas
+No ejecutes scripts de `archive/` sin verificar previamente su propósito y sus consultas.
 
-- El modelo se ejecuta localmente a través de Ollama; la traducción requiere que el servicio esté disponible en el equipo.
-- El modelo y las reglas de traducción están definidos en `traducir_json.py` (`OLLAMA_MODEL`, glosario y validaciones).
-- Los nombres y las rutas de entrada y salida también están definidos en ese script; si trabajas con otro archivo, ajusta `INPUT_JSON` antes de ejecutarlo.
+## Prueba manual en el cliente
+
+La validación local no instala ni ejecuta World of Warcraft. Después de aplicar una copia revisada del SQL en una base de desarrollo compatible:
+
+- Comprueba títulos y objetivos de varias misiones.
+- Comprueba textos de detalles y recompensas.
+- Prueba variables como `$N` y `$B`.
+- Revisa etiquetas, saltos de línea y caracteres acentuados.
+- Usa solo bases de datos de desarrollo o respaldo; nunca una base de datos de producción para la comprobación inicial.
