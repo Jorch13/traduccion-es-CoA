@@ -115,6 +115,7 @@ python -m unittest discover -s tests -v
 | [`validar_traduccion.py`](validar_traduccion.py) | Valida cobertura e integridad de las traducciones. |
 | [`auditar_traduccion.py`](auditar_traduccion.py) | Busca problemas sospechosos en la caché y en un SQL. |
 | [`poblar_cache_desde_sql.py`](poblar_cache_desde_sql.py) | Importa traducciones revisadas desde SQL a la caché. |
+| [`revisar_hallazgos.py`] (listar, agrupar y filtrar los errores) | Extraer directamente las misiones afectadas o ver qué códigos de error quedan. |
 
 ## Ayuda y contribuciones
 
