@@ -6,6 +6,13 @@ Herramientas para traducir al español de España (`esES`) textos de misiones de
 
 - **`traducir_json.py`**: lee bloques SQL incluidos en un JSON, traduce los textos de `quest_template_locale` y `quest_offer_reward_locale`, valida el resultado y guarda las traducciones en caché.
 - **`auditar_traduccion.py`**: detecta posibles problemas en la caché y en el SQL, como variables alteradas, marcadores sin traducir o texto sospechoso.
+- **`validar_traduccion.py`**: compara cada campo traducido con los SQL originales, revisa placeholders, comandos/etiquetas, codificación, claves duplicadas o faltantes y calcula cobertura.
+
+- **`tests/`**: pruebas automatizadas del validador.
+- **`data/glosario_esES.json`**: términos canónicos y variantes que conviene corregir.
+- **`validar_traduccion.py`**: compara cada campo traducido con los SQL originales, revisa placeholders, comandos/etiquetas, codificación, claves duplicadas o faltantes y calcula cobertura.
+- **`tests/`**: pruebas automatizadas del validador.
+- **`data/glosario_esES.json`**: términos canónicos y variantes que conviene corregir.
 - **`data/`**: entradas JSON y archivos de caché de referencia.
 - **`output/`**: ejemplos de SQL generado.
 - **`sql/`**: consultas y plantillas de apoyo para buscar y preparar información de misiones.
@@ -60,9 +67,33 @@ python auditar_traduccion.py --limpiar
 
 Esta opción crea primero una copia `cache_traduccion_es.bak.json`. La auditoría informa de hallazgos; no sustituye la revisión lingüística y técnica.
 
+Para validar todos los originales y traducciones del repositorio desde su raíz:
+
+```bash
+python validar_traduccion.py
+```
+
+La validación devuelve un código distinto de cero si hay errores estructurales o de integridad; las inconsistencias del glosario se muestran como avisos. Para guardar el resumen de cobertura y los hallazgos en JSON:
+
+```bash
+python validar_traduccion.py --report cobertura.json
+```
+
+Ejecuta las pruebas locales antes de entregar cambios:
+
+```bash
+python -m unittest discover -s tests -v
+```
+
+Al añadir traducciones, actualiza el glosario si se acuerda una forma canónica nueva y revisa los avisos terminológicos.
+
 ## Aplicar el SQL
 
 El SQL generado contiene datos para las tablas de localización; no se ejecuta automáticamente. Comprueba que corresponde a la versión y al esquema de tu base de datos, revisa los cambios y prueba primero con una copia de seguridad o un entorno de desarrollo. No ejecutes scripts de `archive/` sin verificar antes su propósito y sus consultas.
+
+## Prueba en el juego/mod
+
+La validación local no instala ni ejecuta World of Warcraft ni el mod. Antes de entregar una versión, aplica el SQL en una base de datos de desarrollo compatible y haz una prueba manual dentro del cliente: comprueba títulos, objetivos, textos de misión y recompensas; revisa variables como `$N` y `$B`, etiquetas/comandos visibles y caracteres acentuados; y prueba varias misiones de cada bloque. Nunca uses una base de datos de producción para esta comprobación.
 
 ## Notas
 
