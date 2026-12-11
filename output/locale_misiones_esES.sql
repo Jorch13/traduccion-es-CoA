@@ -1871,7 +1871,8 @@ VALUES
         'esES',
         'Velas grandes de cera',
         'Consigue velas grandes de cera de los kóbolds en el Bosque de Elwynn.',
-        '¡Hola, $gbuen señor:mi señora;! ¿Tienes un momento?$B$BMi hermano y yo regentamos una botica en Ventormenta, y estoy aquí para recoger velas grandes por su cera. ¿Puedes ayudarme?$B$BPuedes conseguir velas grandes de los kóbolds, y he oído rumores de que están infestando las minas de Elwynn... la mina de Villadorada al sur y la mina de Jaspe al este. Te sugiero que busques velas en uno de esos lugares.' 0
+        '¡Hola, $gbuen señor:mi señora;! ¿Tienes un momento?$B$BMi hermano y yo regentamos una botica en Ventormenta, y estoy aquí para recoger velas grandes por su cera. ¿Puedes ayudarme?$B$BPuedes conseguir velas grandes de los kóbolds, y he oído rumores de que están infestando las minas de Elwynn... la mina de Villadorada al sur y la mina de Jaspe al este. Te sugiero que busques velas en uno de esos lugares.',
+        0
     ) AS new_vals ON DUPLICATE KEY
 UPDATE `Title` = new_vals.`Title`,
 `Objectives` = new_vals.`Objectives`,
@@ -2566,18 +2567,6 @@ VALUES
 UPDATE `RewardText` = new_vals.`RewardText`,
 `VerifiedBuild` = new_vals.`VerifiedBuild`;
 
-INSERT INTO
-    `quest_offer_reward_locale` (`ID`, `locale`, `RewardText`, `VerifiedBuild`)
-VALUES
-    (
-        81,
-        'esES',
-        'Bien, veamos qué hay en este barril!Sí, sí, parece que todo está aquí. Aquí tienes tu comisión por el paquete, buen trabajo con eso. Ganaré cinco veces esa comisión cuando la venda a la taberna! Jajaja!Estas botellas adicionales de Miel de las Fronteras están destinadas para una ocasión especial. Creo que beberé alguna con champán. La llamaré... champipple.',
-        0
-    ) AS new_vals ON DUPLICATE KEY
-UPDATE `RewardText` = new_vals.`RewardText`,
-`VerifiedBuild` = new_vals.`VerifiedBuild`;
-
 -- === MISION ID: 82 (LOCALE esES) ===
 INSERT INTO
     `quest_template_locale` (
@@ -2666,7 +2655,7 @@ VALUES
         'esES',
         'Volver a Billy',
         'Trae el Pastel de Tripa porcina a Billy Maclure en los Viñedos Maclure.',
-        'Aquí tienes. Y cuando le des este pastel a ese Billy, dile que espero que se lo trague whole!',
+        'Aquí tienes. Y cuando le des este pastel a ese Billy, dile que espero que se lo trague entero!',
         0
     ) AS new_vals ON DUPLICATE KEY
 UPDATE `Title` = new_vals.`Title`,
@@ -2788,7 +2777,7 @@ VALUES
     (
         87,
         'esES',
-        '¡Oh, lo encontraste! Gracias, gracias querida:$B$BAquí, toma esto. Era del que era mi esposo y siempre decía que era un objeto afortunado. ¡Si solo no lo hubiera olvidado en su última campaña asalto militar! *suspiro*',
+        '¡Oh, lo encontraste! Gracias, gracias querida:$B$BAquí, toma esto. Era del que era mi esposo y siempre decía que era un objeto afortunado. ¡Si solo no lo hubiera olvidado en su última campaña militar! *suspiro*',
         0
     ) AS new_vals ON DUPLICATE KEY
 UPDATE `RewardText` = new_vals.`RewardText`,
@@ -2809,8 +2798,8 @@ VALUES
         88,
         'esES',
         '¡La Princesa Debe Morir!',
+        'Tráele el collar de Princesa al granjero Pendelton en los viñedos Maclure.',
         'Los Brackwell tienen un cerdo ganador de premios, Princesa. La cerda es ENORME, y se puso así colándose aquí y comiéndose mis verduras.$B$BAsí que antes de que llegue a nuestros campos... ¡Princesa tiene que morir! Tráeme su collar como prueba del hecho y te daré algo por tu tiempo.$B$BPrincesa suele andar por el Bancal de Calabazas de los Brackwell, al este y más allá de la granja de los MacLure. ¡Atrápala antes de que le entre hambre y vuelva aquí!',
-        'Los Brackwells tienen un cerdo ganador del premio, Princesa. La sementera es GRANDE, y se hizo así robando mis verduras aquí mismo!Así que antes de que venga a nuestros campos...Princesa debe morir! Traeme su collar como prueba del hecho y te daré algo por tu tiempo!Normalmente Princesa está en el Jardín de Calabazas Brackwell, al este y más allá de la granja MacLure. Únete a ella antes de que se haga tarde y vuelva aquí!',
         0
     ) AS new_vals ON DUPLICATE KEY
 UPDATE `Title` = new_vals.`Title`,

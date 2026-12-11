@@ -1094,9 +1094,9 @@ VALUES
     (
         231,
         'esES',
-        'El amor de una hija',
-        'Lleva el anillo de Sarah Ladimore a la tumba de Morgan Ladimore.',
-        'Toma, llévale esto y ponlo sobre su tumba. Tal vez... de algún modo, sepa que estoy bien y que ninguno de nosotros le culpa por lo que ocurrió.$b$b<Se le saltan las lágrimas mientras se desliza un anillo de su mano derecha y te lo pone en la mano.>$b$bY... gracias, $n.',
+        'La lápida de Morgan Ladimore',
+        'Lleva el anillo de Sarah a la tumba de Morgan Ladimore.',
+        'Toma, llévale esto y ponlo sobre su tumba. Tal vez... de algún modo, sepa que estoy bien y que ninguno de nosotros le culpa por lo que ocurrió.$b$b<There are tears in her eyes now, as she slides a ring from her right hand, and presses it into your hands.>$b$bY... gracias, $n.',
         0
     ) AS new_vals ON DUPLICATE KEY
 UPDATE `Title` = new_vals.`Title`,
@@ -1110,7 +1110,7 @@ VALUES
     (
         231,
         'esES',
-        '<Una voz fantasmal flota en el viento...>$B$B¿Eres tú...? ¿Sarah? ¿Podría ser que aún vivas? El peso se aparta de mis hombros...$B$B$N. Toma mi espada, Archeus. Mientras mi alma descansa, ya no la necesito. Fue forjada para hacer el bien y, aunque he demostrado ser indigno de empuñarla, quizá tú continúes la Luz a través de ella.$B$BLys, amor mío...',
+        '<A ghostly voice sounds on the wind...>$B$B¿Eres tú...? ¿Sarah? ¿Podría ser que aún vivas? El peso se aparta de mis hombros...$B$B$N. Toma mi espada, Archeus. Mientras mi alma descansa, ya no la necesito. Fue forjada para hacer el bien y, aunque he demostrado ser indigno de empuñarla, quizá tú continúes la Luz a través de ella.$B$BLys, amor mío...',
         0
     ) AS new_vals ON DUPLICATE KEY
 UPDATE `RewardText` = new_vals.`RewardText`,
@@ -1441,7 +1441,6 @@ UPDATE `RewardText` = new_vals.`RewardText`,
 `VerifiedBuild` = new_vals.`VerifiedBuild`;
 
 -- === MISION ID: 241 (LOCALE esES) ===
--- === MISION ID: 241 (LOCALE esES) ===
 INSERT INTO
     `quest_template_locale` (
         `ID`,
@@ -1455,9 +1454,9 @@ VALUES
     (
         241,
         'esES',
-        '¡Hola, señor Wilson!',
-        'Entrega el paquete del señor Wilson a Wilson en el Lago Nazferiti.',
-        'Llévale este paquete a Wilson, junto al Lago Nazferiti.',
+        '<TEST> ¡Hola, señor Wilson!',
+        'Prueba.',
+        'Prueba.',
         0
     ) AS new_vals ON DUPLICATE KEY
 UPDATE `Title` = new_vals.`Title`,
@@ -1479,9 +1478,9 @@ VALUES
     (
         242,
         'esES',
-        'El clan Faucedraco',
-        'Mata a 8 saqueadores Faucedraco, a 3 guardianes restituidores Faucedraco y a 1 maestro de batalla Faucedraco.',
-        'Throm-ka, $c. No hay tiempo que perder. Los orcos del clan Faucedraco se han atrincherado en el valle al sur de aquí.$b$bHan rechazado la autoridad del Jefe de Guerra, dejándonos sin otra opción. Acabaremos con ellos para limpiar el nombre de la Horda.',
+        '<UNUSED> El clan Faucedraco',
+        'Sin uso.',
+        'Sin uso.',
         0
     ) AS new_vals ON DUPLICATE KEY
 UPDATE `Title` = new_vals.`Title`,
@@ -1627,7 +1626,7 @@ VALUES
     (
         246,
         'esES',
-        '<El ayudante Feldon escucha tu informe...>$b$bHay un contingente considerable de gnolls acampados por allí y, según me cuentas, son rivales duros. Seguro que no te resultó fácil reunir esta información.$b$bToma, $N. Te agradecemos tu ayuda.$b$bY si aún no has hablado con ellos, acércate al mariscal Marris y al magistrado Salomón en Villadorada. Nuestra situación es cada vez más desesperada; seguro que ambos necesitarán tu ayuda.',
+        '<Deputy Feldon listens to your report...>$b$bHay un contingente considerable de gnolls acampados por allí y, según me cuentas, son rivales duros. Seguro que no te resultó fácil reunir esta información.$b$bToma, $N. Te agradecemos tu ayuda.$b$bY si aún no has hablado con ellos, acércate al mariscal Marris y al magistrado Salomón en Villadorada. Nuestra situación es cada vez más desesperada; seguro que ambos necesitarán tu ayuda.',
         0
     ) AS new_vals ON DUPLICATE KEY
 UPDATE `RewardText` = new_vals.`RewardText`,
@@ -1800,7 +1799,7 @@ VALUES
     (
         251,
         'esES',
-        '<Sirra comienza a traducir la nota...>',
+        '<Sirra begins translating the note...>',
         0
     ) AS new_vals ON DUPLICATE KEY
 UPDATE `RewardText` = new_vals.`RewardText`,
@@ -1836,7 +1835,7 @@ VALUES
     (
         252,
         'esES',
-        '<Eagan lee la carta... y palidece. Luego te mira...>$b$bAunque ayudar a Abercrombie naciera de la bondad, tus actos han condenado a nuestro pueblo.$b$b<Eagan pierde el hilo de sus pensamientos...>',
+        '<Ello reads the letter...and his face goes white. He then looks at you...>$b$bAunque ayudar a Abercrombie naciera de la bondad, tus actos han condenado a nuestro pueblo.$b$b<Ello becomes lost in his thoughts...>',
         0
     ) AS new_vals ON DUPLICATE KEY
 UPDATE `RewardText` = new_vals.`RewardText`,
