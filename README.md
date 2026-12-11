@@ -1,34 +1,71 @@
-🛠️ **COA Translation Progress (`quest_template` / `quest_offer_reward`)**
+# Traducción al español de CoA
 
-📊 **Quest Summary**
-* **112 quests with content** translated in total (`111` in the **780–900** range + `4641`).
-* **122 IDs** covered in total (`780–900` + `4641`), of which **10** are completely empty `<UNUSED>` entries (`796–803`, `839`, `859`) and require no translation.
-* Tone adapted into English, with escaped formatting ready to run in HeidiSQL (`F9`).
+Herramientas para traducir al español de España (`esES`) textos de misiones de World of Warcraft. El traductor usa un modelo local mediante [Ollama](https://ollama.com/), conserva las variables de formato de WoW y genera sentencias SQL para las tablas de localización. No se conecta ni modifica la base de datos del juego.
 
-📁 **Files (10 files · 139,666 bytes)**
-* **Queries and templates:** `BUSQUEDA_ TITULO.sql`, `INFO_ mision.sql`, `PLANTILLA_1mision.sql`, `PLANTILLA_n_misiones.sql`, `PLANTILLA_rango_misiones.sql`
-* **Control and export:** `Traducidas.sql`, `PRUEBA.csv`
-* **Load scripts (`UPDATE`):** `UPDATE_1mision.sql`, `UPDATE_n_misiones.sql`, `UPDATE_n_misiones_2.sql`
+## Qué incluye
 
-🔄 **Post-Execution on Server / Client**
-1. Run the corresponding `.sql` file in HeidiSQL (`F9`).
-2. Reload the tables in the `worldserver` console: `reload quest_template` and `reload quest_offer_reward`.
-3. Delete the client's `Cache` folder to remove cached text.
-------------------------------------------------------------------------------------------------------------------
-------------------------------------------------------------------------------------------------------------------
-🛠️ **Avance Traducción COA (`quest_template` / `quest_offer_reward`)**
+- **`traducir_json.py`**: lee bloques SQL incluidos en un JSON, traduce los textos de `quest_template_locale` y `quest_offer_reward_locale`, valida el resultado y guarda las traducciones en caché.
+- **`auditar_traduccion.py`**: detecta posibles problemas en la caché y en el SQL, como variables alteradas, marcadores sin traducir o texto sospechoso.
+- **`data/`**: entradas JSON y archivos de caché de referencia.
+- **`output/`**: ejemplos de SQL generado.
+- **`sql/`**: consultas y plantillas de apoyo para buscar y preparar información de misiones.
+- **`archive/`**: scripts SQL anteriores conservados como referencia.
 
-📊 **Resumen de misiones**
-* **112 misiones con contenido** traducidas en total (`111` en el rango **780–900** + la **4641**).
-* **122 IDs** contemplados en total (`780–900` + `4641`), de los cuales **10** son `<UNUSED>` totalmente vacías (`796–803`, `839`, `859`) y no requieren traducción.
-* Tono adaptado en español con formato escapado listo para ejecutar en HeidiSQL (`F9`).
+## Requisitos
 
-📁 **Archivos (10 archivos · 139.666 bytes)**
-* **Consultas y plantillas:** `BUSQUEDA_ TITULO.sql`, `INFO_ mision.sql`, `PLANTILLA_1mision.sql`, `PLANTILLA_n_misiones.sql`, `PLANTILLA_rango_misiones.sql`
-* **Control y exportación:** `Traducidas.sql`, `PRUEBA.csv`
-* **Scripts de carga (`UPDATE`):** `UPDATE_1mision.sql`, `UPDATE_n_misiones.sql`, `UPDATE_n_misiones_2.sql`
+- Python 3.9 o posterior.
+- [Ollama](https://ollama.com/) instalado y el modelo `qwen2.5:7b` disponible localmente.
+- La dependencia Python `requests`.
 
-🔄 **Post-ejecución en servidor / cliente**
-1. Ejecutar el `.sql` correspondiente en HeidiSQL (`F9`).
-2. Recargar tablas en consola de `worldserver`: `reload quest_template` y `reload quest_offer_reward`.
-3. Borrar la carpeta `Cache` del cliente para evitar textos cacheados.
+Instala la dependencia y descarga el modelo:
+
+```bash
+python -m pip install requests
+ollama pull qwen2.5:7b
+```
+
+El script utiliza por defecto `http://localhost:11434` y puede intentar iniciar el servidor de Ollama si no está activo.
+
+## Traducir un archivo
+
+`traducir_json.py` busca `101-200.json` en el directorio desde el que se ejecuta. El archivo de referencia está en `data/`, así que, desde la raíz del repositorio, cópialo antes de ejecutar:
+
+```bash
+cp data/101-200.json ./101-200.json
+python traducir_json.py
+```
+
+La entrada debe ser un JSON con una lista `rows`; cada fila puede contener un bloque SQL en `bloque_locale_sql`. El script procesa los bloques compatibles con las tablas de localización de misiones.
+
+Al finalizar, genera en el directorio actual:
+
+- `locale_misiones101-200_esES.sql`: SQL con las traducciones.
+- `cache_traduccion_es.json`: caché reutilizable para evitar traducir de nuevo textos ya procesados.
+
+Mientras trabaja también escribe un archivo SQL parcial. Si una traducción no supera las comprobaciones, se conserva el texto original y se muestra un aviso en consola. Revisa las traducciones y el SQL antes de usarlos.
+
+## Auditar las traducciones
+
+Desde el mismo directorio que contiene la caché y el SQL generado:
+
+```bash
+python auditar_traduccion.py
+```
+
+Para eliminar de la caché las entradas marcadas como sospechosas, usa:
+
+```bash
+python auditar_traduccion.py --limpiar
+```
+
+Esta opción crea primero una copia `cache_traduccion_es.bak.json`. La auditoría informa de hallazgos; no sustituye la revisión lingüística y técnica.
+
+## Aplicar el SQL
+
+El SQL generado contiene datos para las tablas de localización; no se ejecuta automáticamente. Comprueba que corresponde a la versión y al esquema de tu base de datos, revisa los cambios y prueba primero con una copia de seguridad o un entorno de desarrollo. No ejecutes scripts de `archive/` sin verificar antes su propósito y sus consultas.
+
+## Notas
+
+- El modelo se ejecuta localmente a través de Ollama; la traducción requiere que el servicio esté disponible en el equipo.
+- El modelo y las reglas de traducción están definidos en `traducir_json.py` (`OLLAMA_MODEL`, glosario y validaciones).
+- Los nombres y las rutas de entrada y salida también están definidos en ese script; si trabajas con otro archivo, ajusta `INPUT_JSON` antes de ejecutarlo.
