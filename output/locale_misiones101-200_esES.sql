@@ -64,7 +64,7 @@ VALUES
     (
         102,
         'esES',
-        'Bien hecho, $N. Con valientes aventureros como tú luchando a favor de la Milicia del Pueblo, el Oeste Field podría volver a ser el próspero huerto que alguna vez fue. Por favor acepta esto en reconocimiento de tus esfuerzos.',
+        'Bien hecho, $N. Con valientes aventureros como tú luchando a favor de la Milicia del Pueblo, el Páramos de Poniente podría volver a ser el próspero huerto que alguna vez fue. Por favor acepta esto en reconocimiento de tus esfuerzos.',
         0
     ) AS new_vals ON DUPLICATE KEY
 UPDATE `RewardText` = new_vals.`RewardText`,

@@ -160,7 +160,7 @@ VALUES
     (
         7,
         'esES',
-        'Bien hecho, ciudadano. Esos kobolds son ladrones y cobardes, pero en grandes números representan una amenaza para nosotros. Y los humanos de Stormwind no necesitan otra amenaza.$B$BGracias por derrotarlos.',
+        'Bien hecho, ciudadano. Esos kobolds son ladrones y cobardes, pero en grandes números representan una amenaza para nosotros. Y los humanos de Ventormenta no necesitan otra amenaza.$B$BGracias por derrotarlos.',
         0
     ) AS new_vals ON DUPLICATE KEY
 UPDATE `RewardText` = new_vals.`RewardText`,
@@ -232,7 +232,7 @@ VALUES
     (
         9,
         'esES',
-        'Buen trabajo, amigo. Has ganado tu pago bien. Quizás Westfall florecerá de nuevo.',
+        'Buen trabajo, amigo. Has ganado tu pago bien. Quizás Páramos de Poniente florecerá de nuevo.',
         0
     ) AS new_vals ON DUPLICATE KEY
 UPDATE `RewardText` = new_vals.`RewardText`,
@@ -290,7 +290,7 @@ VALUES
         'esES',
         'Recompensa de Jaurera del Río',
         'Trae 8 Pulseras de Guerreros Pintados a Subteniente Rainer en los Almacenes.',
-        'Los gnolls, criaturas brutales sin ningún negocio decente en estos territorios, han sido vistos a lo largo de los límites del Bosque de Elwynn. Un gran grupo de ellos, mucho más de lo que podemos manejar solos, se ha infestado en los bosques al sur de la torre de guardia allá. Otra banda ha infestado las áreas alrededor del Lago Morrocañon a este.$B$BEl Ejército de Stormwind condecorará a quienquiera que ayude a matarlos. Traeme sus armbandas pintadas de gnoll como prueba de tu hazaña.',
+        'Los gnolls, criaturas brutales sin ningún negocio decente en estos territorios, han sido vistos a lo largo de los límites del Bosque de Elwynn. Un gran grupo de ellos, mucho más de lo que podemos manejar solos, se ha infestado en los bosques al sur de la torre de guardia allá. Otra banda ha infestado las áreas alrededor del Lago Morrocañon a este.$B$BEl Ejército de Ventormenta condecorará a quienquiera que ayude a matarlos. Traeme sus armbandas pintadas de gnoll como prueba de tu hazaña.',
         0
     ) AS new_vals ON DUPLICATE KEY
 UPDATE `Title` = new_vals.`Title`,
@@ -326,7 +326,7 @@ VALUES
         'esES',
         'La Milicia del Pueblo',
         'Gryan Fuertecilaza quiere que mates 15 Cazadores Defias y 15 Contrabandistas Defias, y luego vuelves a él en la Colina del Sentinela.',
-        'La Milicia del Pueblo tiene un solo objetivo: defender los territorios de Westfall y devolver la paz a nuestro alrededor. Desafortunadamente, el precio de la paz a menudo es sangre. $b$bUno de mis escogues ha traído noticias de una banda de Cazadores Defias causando estragos por aquí. Tengo informes de avistamientos de Cazadores Defias cerca de la Mina Jangolode al Noroeste, así como en la Granja Molsen y la Granja de Calabazas de Furlbrow. Si buscas unirte a nuestras filas, mátalos 15 Cazadores Defias y 15 Contrabandistas Defias, y luego vuelve a mí.',
+        'La Milicia del Pueblo tiene un solo objetivo: defender los territorios de Páramos de Poniente y devolver la paz a nuestro alrededor. Desafortunadamente, el precio de la paz a menudo es sangre. $b$bUno de mis escogues ha traído noticias de una banda de Cazadores Defias causando estragos por aquí. Tengo informes de avistamientos de Cazadores Defias cerca de la Mina Jangolode al Noroeste, así como en la Granja Molsen y la Granja de Calabazas de Furlbrow. Si buscas unirte a nuestras filas, mátalos 15 Cazadores Defias y 15 Contrabandistas Defias, y luego vuelve a mí.',
         0
     ) AS new_vals ON DUPLICATE KEY
 UPDATE `Title` = new_vals.`Title`,
@@ -362,7 +362,7 @@ VALUES
         'esES',
         'La Milicia del Pueblo',
         'Gryan Firmebarba quiere que mates 15 Pillagadores Defias y 15 Ladrones Defias y vuelvas a él en la Colina del Sentinela.',
-        'Una banda de pillas Defias viles ha sido vista saqueando la Cantera de la Costa Dorada, el Prado de la Luna y la Finca de Alexston. La Milicia del Pueblo no permitirá ese tipo de comportamiento. Envíate inmediatamente, $n, y haz que la Presencia del Luz se haga notar en Westfall.$b$bLa Cantera de la Costa Dorada está cerca de la costa, al oeste de la torre. Como el siguiente paso de tu entrenamiento, quiero que mates 15 de esos aborrecibles Defias Pillagers y 15 Defias Ladrones.',
+        'Una banda de pillas Defias viles ha sido vista saqueando la Cantera de la Costa Dorada, el Prado de la Luna y la Finca de Alexston. La Milicia del Pueblo no permitirá ese tipo de comportamiento. Envíate inmediatamente, $n, y haz que la Presencia del Luz se haga notar en Páramos de Poniente.$b$bLa Cantera de la Costa Dorada está cerca de la costa, al oeste de la torre. Como el siguiente paso de tu entrenamiento, quiero que mates 15 de esos aborrecibles Defias Pillagers y 15 Defias Ladrones.',
         0
     ) AS new_vals ON DUPLICATE KEY
 UPDATE `Title` = new_vals.`Title`,
@@ -398,7 +398,7 @@ VALUES
         'esES',
         'La Milicia del Pueblo',
         'Gryan Firmequiebre quiere que mates 15 Caballeros de Defias, 5 Caminantes del Camino de Defias y 5 Puños de Defias, luego vuelve a él en la Colina del Sentinela.',
-        'Algunos Defias nos han evadido. Mi más confiable escudo informa que estos Defias han estado saqueando y pillaje el campo, hasta las tierras sur de Westfall. Creemos que se esconden en las Colinas del Cuchillo, planeando su próximo movimiento. Mata a estos miserable en nombre de la Milicia del Pueblo.',
+        'Algunos Defias nos han evadido. Mi más confiable escudo informa que estos Defias han estado saqueando y pillaje el campo, hasta las tierras sur de Páramos de Poniente. Creemos que se esconden en las Colinas del Cuchillo, planeando su próximo movimiento. Mata a estos miserable en nombre de la Milicia del Pueblo.',
         0
     ) AS new_vals ON DUPLICATE KEY
 UPDATE `Title` = new_vals.`Title`,
@@ -412,7 +412,7 @@ VALUES
     (
         14,
         'esES',
-        'Cuando abandoné las tierras contaminadas de Lordaeron, regresé a un estado de asuntos sombríos en mi patria. Pero aún hay esperanza para Westfall. Basándome en tu valentía en el combate, es evidente que sirves a nuestra causa con honor. Con gran orgullo, te inducto en La Milicia del Pueblo. Que la Luz te acompañe.',
+        'Cuando abandoné las tierras contaminadas de Lordaeron, regresé a un estado de asuntos sombríos en mi patria. Pero aún hay esperanza para Páramos de Poniente. Basándome en tu valentía en el combate, es evidente que sirves a nuestra causa con honor. Con gran orgullo, te inducto en La Milicia del Pueblo. Que la Luz te acompañe.',
         0
     ) AS new_vals ON DUPLICATE KEY
 UPDATE `RewardText` = new_vals.`RewardText`,
@@ -681,7 +681,7 @@ VALUES
     (
         21,
         'esES',
-        'Una vez más, has ganado mi respeto y la gratitud del Ejército de Stormwind. Aún pueden haber kobolds en la mina, pero yo marshalaré a otros contra ellos. Tareas adicionales te esperan.',
+        'Una vez más, has ganado mi respeto y la gratitud del Ejército de Ventormenta. Aún pueden haber kobolds en la mina, pero yo marshalaré a otros contra ellos. Tareas adicionales te esperan.',
         0
     ) AS new_vals ON DUPLICATE KEY
 UPDATE `RewardText` = new_vals.`RewardText`,
@@ -1241,7 +1241,7 @@ VALUES
     (
         38,
         'esES',
-        'Sopapilla de Westfall',
+        'Sopapilla de Páramos de Poniente',
         'Salma Saldean quiere 3 Carnes de Cóndor Suave, 3 Fauces de Escudospinoso, 3 Ojos de Murolok y 3 Berenjenas.',
         'Ayúdame a obtener: $b $b 3 Carne de Águila Cadavérica $b 3 Bigotes de Colmillo Duro $b 3 Ojos de Murloc $b 3 Okra',
         0
@@ -1257,7 +1257,7 @@ VALUES
     (
         38,
         'esES',
-        '¡Esa Okra beberá esta sopa perfectamente! Ahora solo necesitamos añadir Carne de Águila Cadenciosa, unas cuantas Ojos de Murloc y narices de Goretusk. ¡Y listo! Por tu ayuda, $N, quiero que lleves la primera taza del Caldo de Westfall de hoy!',
+        '¡Esa Okra beberá esta sopa perfectamente! Ahora solo necesitamos añadir Carne de Águila Cadenciosa, unas cuantas Ojos de Murloc y narices de Goretusk. ¡Y listo! Por tu ayuda, $N, quiero que lleves la primera taza del Caldo de Páramos de Poniente de hoy!',
         0
     ) AS new_vals ON DUPLICATE KEY
 UPDATE `RewardText` = new_vals.`RewardText`,
@@ -1293,7 +1293,7 @@ VALUES
     (
         39,
         'esES',
-        'Mmm, esta noticia es preocupante. Ya nuestras defensas están estiradas al máximo, y perder a Rolf y Malakai entre esos murlocs nos ha puesto en una situación aún peor.$B$BSi las cosas no mejoran, habrá combates en Goldshire para el final de la semana!',
+        'Mmm, esta noticia es preocupante. Ya nuestras defensas están estiradas al máximo, y perder a Rolf y Malakai entre esos murlocs nos ha puesto en una situación aún peor.$B$BSi las cosas no mejoran, habrá combates en Villa Dorada para el final de la semana!',
         0
     ) AS new_vals ON DUPLICATE KEY
 UPDATE `RewardText` = new_vals.`RewardText`,
@@ -1422,7 +1422,7 @@ VALUES
         47,
         'esES',
         'Intercambio de Arena Dorada',
-        'Trae 10 Polvo de Oro a Remy "Dos Veces" en Goldshire. El Polvo de Oro se recoge de los Coboldos en el Bosque de Elwynn.',
+        'Trae 10 Polvo de Oro a Remy "Dos Veces" en Villa Dorada. El Polvo de Oro se recoge de los Coboldos en el Bosque de Elwynn.',
         'Los Cobreros de estas partes a veces llevan Arena Dorada consigo. Realmente necesitaría ese material - tráeme una carga y te daré el mejor precio en todo el pueblo... ¡el mejor precio en todo el pueblo!$B$BPuedes encontrar cobreros en la Mina Fargodeep al sur, y por las zonas de la Mina Jasperlode hacia el sureste.',
         0
     ) AS new_vals ON DUPLICATE KEY
@@ -1583,7 +1583,7 @@ VALUES
         'esES',
         'Protégue la Frontera',
         'Matear a 8 Escurridizos y a 5 Jovenes Oso Silvestre, y luego regresa a Guardia Tomás en el puente este de Elwynn.',
-        '¡Salve, $N. Los animales salvajes están volviéndose cada vez más agresivos a medida que nos alejamos de Goldshire, y el Campamento de Corte Oriental Valese sufre casi ataques constantes de lobos y osos!$B$BPodríamos usar tu ayuda por aquí.',
+        '¡Salve, $N. Los animales salvajes están volviéndose cada vez más agresivos a medida que nos alejamos de Villa Dorada, y el Campamento de Corte Oriental Valese sufre casi ataques constantes de lobos y osos!$B$BPodríamos usar tu ayuda por aquí.',
         0
     ) AS new_vals ON DUPLICATE KEY
 UPDATE `Title` = new_vals.`Title`,
@@ -1653,9 +1653,9 @@ VALUES
     (
         54,
         'esES',
-        'Dirígete a Goldshire',
+        'Dirígete a Villa Dorada',
         'Entrega los Documentos del Teniente General McBride al Teniente General Dughan en Oroshira.',
-        '$N, eres un $c con interés probado en la seguridad de Northshire. Ahora te encarga proteger el bosque circundante de Elwynn.$B$BSi aceptas esta misión, he preparado documentos que debes entregar al Teniente Dughan en Goldshire. Goldshire se encuentra a lo largo del camino sur, pasando las puertas fronterizas.',
+        '$N, eres un $c con interés probado en la seguridad de Northshire. Ahora te encarga proteger el bosque circundante de Elwynn.$B$BSi aceptas esta misión, he preparado documentos que debes entregar al Teniente Dughan en Villa Dorada. Villa Dorada se encuentra a lo largo del camino sur, pasando las puertas fronterizas.',
         0
     ) AS new_vals ON DUPLICATE KEY
 UPDATE `Title` = new_vals.`Title`,
@@ -1727,7 +1727,7 @@ VALUES
         'esES',
         'La Vigilia Nocturna',
         'La Comandante Althea Cadenegra de Oscurasiglo quiere que mates a 8 Guerreros Esqueléticos y 6 Hechiceros Esqueléticos.',
-        'Como Comandante de La Vigilancia Nocturna, es mi jurada obligación proteger a los ciudadanos de Darkshire. Stormwind ha retirado sus guardias encargados de sus puestos aquí, dejándonos a nosotros mismos.$b$bSi te sientes merecedor de la tarea, necesitamos tu ayuda! Ayuda a La Vigilancia Nocturna al aventurarte hacia los Jardines Tranquilos, justo al sur de Darkshire, y derribando 8 Guerreiros Esqueléticos y 6 Mago Esquelético. El peligro inmortal debe ser detenido!',
+        'Como Comandante de La Vigilancia Nocturna, es mi jurada obligación proteger a los ciudadanos de Darkshire. Ventormenta ha retirado sus guardias encargados de sus puestos aquí, dejándonos a nosotros mismos.$b$bSi te sientes merecedor de la tarea, necesitamos tu ayuda! Ayuda a La Vigilancia Nocturna al aventurarte hacia los Jardines Tranquilos, justo al sur de Darkshire, y derribando 8 Guerreiros Esqueléticos y 6 Mago Esquelético. El peligro inmortal debe ser detenido!',
         0
     ) AS new_vals ON DUPLICATE KEY
 UPDATE `Title` = new_vals.`Title`,
@@ -1834,7 +1834,7 @@ VALUES
         59,
         'esES',
         'Armadura de Paños y Cuero',
-        'Da a Sara Timberlain el marcador de Armadura de Stormwind.',
+        'Da a Sara Timberlain el marcador de Armadura de Ventormenta.',
         'Por tu astucia y valor, tengo un marcador aquí que sirve para una pieza de armadura. Quiero que lo lleves a Sara Timberlain en el Campamento Silvomontes Oriental. Da el marcador a ella y te hará la armadura. Y después de recibirla, $N, úsala en la defensa de Elwynn.$B$BEl campamento silvomontes oriental está más allá del puesto de Thomas Guarda al este.',
         0
     ) AS new_vals ON DUPLICATE KEY
@@ -1931,7 +1931,7 @@ VALUES
         'esES',
         'La Mina Profundaenredo',
         'Explora la Mina de Fargodeep, luego vuelve a Alfil Dughan en el Oroshirvale.',
-        'La mina de Northshire no es la única con problemas! Se han informado que también el Fargodeep Mine en Elwynn se ha convertido en un refugio para Kobolds.$B$BExplora la mina y confirma estos informes, luego vuelve a mí. La mina está casi al sur de Goldshire, entre los hogares de Stonefield y Maclure.',
+        'La mina de Northshire no es la única con problemas! Se han informado que también el Fargodeep Mine en Elwynn se ha convertido en un refugio para Kobolds.$B$BExplora la mina y confirma estos informes, luego vuelve a mí. La mina está casi al sur de Villa Dorada, entre los hogares de Stonefield y Maclure.',
         0
     ) AS new_vals ON DUPLICATE KEY
 UPDATE `Title` = new_vals.`Title`,
@@ -2155,7 +2155,7 @@ VALUES
         'esES',
         'La Leyenda de Stalvan',
         'Ve al Posada del Orgullo León para ver si alguien allí ha oído hablar del nombre Stalvan.',
-        'Oh mi! Parece ser que me lo perdí la primera vez. En el registro, justo debajo de la primera dirección para Stalvan, hay otra lista, solo parcialmente borrada. Parece que él estaba dirigido al Posada del León Dorado en Goldshire. Podrías comprobar allí, $N.',
+        'Oh mi! Parece ser que me lo perdí la primera vez. En el registro, justo debajo de la primera dirección para Stalvan, hay otra lista, solo parcialmente borrada. Parece que él estaba dirigido al Posada del León Dorado en Villa Dorada. Podrías comprobar allí, $N.',
         0
     ) AS new_vals ON DUPLICATE KEY
 UPDATE `Title` = new_vals.`Title`,
@@ -2191,7 +2191,7 @@ VALUES
         'esES',
         'La Leyenda de Stalvan',
         'Recupera la carta no entregada de Stalvan del baúl y únete a los canales en el Distrito de Temporada de Tormentas.',
-        'El nombre de Stalvan me suena familiar. Ahora lo recuerdo.$b$bHace muchos años, en una noche tormentosa, un mensajero llegó buscando refugio para la noche. Cerca del mediodía, el hombre corrió por las escaleras gritando, su rostro pálido de miedo. Aún vestido con sus camisones, desapareció en la lluvia.$b$bEn su prisa olvidó sus cartas en el cajón del alféizar de las escaleras. Nunca volvió por ellas. Uno quedó de ese Stalvan, destinado para el Distrito Canales en Stormwind. Únete a ti mismo a él.',
+        'El nombre de Stalvan me suena familiar. Ahora lo recuerdo.$b$bHace muchos años, en una noche tormentosa, un mensajero llegó buscando refugio para la noche. Cerca del mediodía, el hombre corrió por las escaleras gritando, su rostro pálido de miedo. Aún vestido con sus camisones, desapareció en la lluvia.$b$bEn su prisa olvidó sus cartas en el cajón del alféizar de las escaleras. Nunca volvió por ellas. Uno quedó de ese Stalvan, destinado para el Distrito Canales en Ventormenta. Únete a ti mismo a él.',
         0
     ) AS new_vals ON DUPLICATE KEY
 UPDATE `Title` = new_vals.`Title`,
@@ -2462,7 +2462,7 @@ VALUES
         'esES',
         'La Leyenda de Stalvan',
         'Entrega la Hoja del Diario Enfumada al Tabernero Smitts en Oscureta de Bosque Crepuscular.',
-        'Sé que alguien podría ayudarte. Cuando dirigía la Guardia de Stormwind, solíamos tomarnos unas copas en el Tabernáculo Rojo Escarlata en Darkshire. El dueño del lugar, Smitts, era un experto en la historia local. Muestrale esta página y ve qué tiene que decir sobre ello.',
+        'Sé que alguien podría ayudarte. Cuando dirigía la Guardia de Ventormenta, solíamos tomarnos unas copas en el Tabernáculo Rojo Escarlata en Darkshire. El dueño del lugar, Smitts, era un experto en la historia local. Muestrale esta página y ve qué tiene que decir sobre ello.',
         0
     ) AS new_vals ON DUPLICATE KEY
 UPDATE `Title` = new_vals.`Title`,
@@ -2835,7 +2835,7 @@ VALUES
         'esES',
         'La Puente Perpetua',
         'Trae 5 Lanzas de Hierro y 5 Tuercas de Hierro a Jefe Forjador Oslow en Lakeshire.',
-        'Durante la última invasión de orcos, tuvimos que fundir nuestra hierro para hacer balas, espadas y armaduras. Enviamos un mensaje a Stormwind pidiendo una nueva remesa de materiales, pero una banda de gnolls de Redridge secuestró el caravana y se largaron hacia las colinas detrás de Lakeshire.$b$bAhora estamos cortos de suministros para reconstruir este puente. Si puedes traerme 5 picaresas de hierro y 5 clavos de hierro, $N, te aseguro que recibirás tu recompensa. $b$b¡Ahora vamos a trabajar!',
+        'Durante la última invasión de orcos, tuvimos que fundir nuestra hierro para hacer balas, espadas y armaduras. Enviamos un mensaje a Ventormenta pidiendo una nueva remesa de materiales, pero una banda de gnolls de Redridge secuestró el caravana y se largaron hacia las colinas detrás de Lakeshire.$b$bAhora estamos cortos de suministros para reconstruir este puente. Si puedes traerme 5 picaresas de hierro y 5 clavos de hierro, $N, te aseguro que recibirás tu recompensa. $b$b¡Ahora vamos a trabajar!',
         0
     ) AS new_vals ON DUPLICATE KEY
 UPDATE `Title` = new_vals.`Title`,
@@ -2870,8 +2870,8 @@ VALUES
         90,
         'esES',
         'Asados de Lobos Experimentados',
-        'Reúne 10 filetos de lobo delgado y hierbas de hierbabuena de Stormwind y vuelve a la chef Grual en Barrio Oscuro.',
-        'Los Chascones de Lobo Cazado son un plato favorito en casa! Claro que sí, te puedo hacer algunos. Pero primero necesitaré los suministros. Traeme 10 Flancos Lobos Delgados junto con algunas Hierbas de Condimento de Stormwind. Hay tantos lobos aquí en el bosque, estoy segura de que encontrarás los flancos sin problema. Para las hierbas, busca a Felicia Gump en su tienda de flores del distrito acuático de Stormwind.',
+        'Reúne 10 filetos de lobo delgado y hierbas de hierbabuena de Ventormenta y vuelve a la chef Grual en Barrio Oscuro.',
+        'Los Chascones de Lobo Cazado son un plato favorito en casa! Claro que sí, te puedo hacer algunos. Pero primero necesitaré los suministros. Traeme 10 Flancos Lobos Delgados junto con algunas Hierbas de Condimento de Ventormenta. Hay tantos lobos aquí en el bosque, estoy segura de que encontrarás los flancos sin problema. Para las hierbas, busca a Felicia Gump en su tienda de flores del distrito acuático de Ventormenta.',
         0
     ) AS new_vals ON DUPLICATE KEY
 UPDATE `Title` = new_vals.`Title`,
@@ -2907,7 +2907,7 @@ VALUES
         'esES',
         'La Ley de Solomon',
         'Trae 10 Pendientes de Cuero Sombral a la Señalada Conacher en el Ayuntamiento del Barrio Humedo.',
-        'Un enemigo de Stormwind se ha establecido en los pies orientales del Monte Rojizo. Este malvado villano utiliza el Arcano para sembrar terror y miseria entre nuestra ciudad y nuestro pueblo. Bajo el nombre de Morganth, conduce su negocio maligno.$b$bMorganth ahora controla la Clán de las Garras Sombrías para cumplir sus órdenes. Según la Ley del Lago de Lakeshire, ayudar a un criminal del Reino es castigable con la muerte.$b$bEstos villos gnolls deben ser eliminados!$b$bEntregueme 10 Pendientes de las Garras Sombrías, y usted será recompensado.',
+        'Un enemigo de Ventormenta se ha establecido en los pies orientales del Monte Rojizo. Este malvado villano utiliza el Arcano para sembrar terror y miseria entre nuestra ciudad y nuestro pueblo. Bajo el nombre de Morganth, conduce su negocio maligno.$b$bMorganth ahora controla la Clán de las Garras Sombrías para cumplir sus órdenes. Según la Ley del Lago de Lakeshire, ayudar a un criminal del Reino es castigable con la muerte.$b$bEstos villos gnolls deben ser eliminados!$b$bEntregueme 10 Pendientes de las Garras Sombrías, y usted será recompensado.',
         0
     ) AS new_vals ON DUPLICATE KEY
 UPDATE `Title` = new_vals.`Title`,
@@ -2943,7 +2943,7 @@ VALUES
         'esES',
         'Gazpacho de Goblins de las Altas Rojizas',
         'La Sargento Breanna de Lakeshire quiere cinco pedazos de Carne de Cóndor Fuerte, cinco Narices de Gorilatras Grande y cinco raciones de Espinazo de Araña Crispo.',
-        'Nada me gustaría más que prepararte un poco de Goulash de Redridge. Pero hay un pequeño problema. Durante la reciente sublevación de los orcos, alimenté toda una brigada de tropas de Stormwind. Ahora mi armario está vacío. Pero si puedes proporcionarme los ingredientes, estaría encantado de complacerte.$b$bSolo tráeme cinco pedazos de Carne de Condor Fuerte, cinco Narices de Gran Goretusk y cinco raciones de Espinacas de Araña Crispatas.',
+        'Nada me gustaría más que prepararte un poco de Goulash de Redridge. Pero hay un pequeño problema. Durante la reciente sublevación de los orcos, alimenté toda una brigada de tropas de Ventormenta. Ahora mi armario está vacío. Pero si puedes proporcionarme los ingredientes, estaría encantado de complacerte.$b$bSolo tráeme cinco pedazos de Carne de Condor Fuerte, cinco Narices de Gran Goretusk y cinco raciones de Espinacas de Araña Crispatas.',
         0
     ) AS new_vals ON DUPLICATE KEY
 UPDATE `Title` = new_vals.`Title`,

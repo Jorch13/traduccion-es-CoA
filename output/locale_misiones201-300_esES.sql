@@ -2104,7 +2104,7 @@ VALUES
         'esES',
         'Por el Camino Escarlata',
         'Acaba con 30 devastadores no-muertos y luego vuelve junto al hermano Anton en Cumbrerrocosa.',
-        'Seré franco. Estamos en guerra contra la Plaga. Es un mal que corrompe a nuestra gente e infecta nuestra tierra. Hay que detenerlo antes de que nos desborde y arrastre nuestro mundo a la oscuridad. Quienes formamos parte de la Cruzada Escarlata hemos jurado combatir a la Plaga en cuerpo y alma.$B$BSi estás de nuestro lado, reúne tu valor y demuestra tu lealtad: acaba con los devastadores no-muertos de Desolace, al sur, en el Valle de los Huesos.$B$BHazlo y la Cruzada te acogerá.',
+        'Seré franco. Estamos en guerra contra la Plaga. Es un mal que corrompe a nuestra gente e infecta nuestra tierra. Hay que detenerlo antes de que nos desborde y arrastre nuestro mundo a la oscuridad. Quienes formamos parte de La Cruzada Escarlata hemos jurado combatir a la Plaga en cuerpo y alma.$B$BSi estás de nuestro lado, reúne tu valor y demuestra tu lealtad: acaba con los devastadores no-muertos de Desolace, al sur, en el Valle de los Huesos.$B$BHazlo y La Cruzada Escarlata te acogerá.',
         0
     ) AS new_vals ON DUPLICATE KEY
 UPDATE `Title` = new_vals.`Title`,
@@ -2118,7 +2118,7 @@ VALUES
     (
         261,
         'esES',
-        'Has demostrado tu determinación y la Cruzada Escarlata te lo reconoce.$B$BSi no te asusta el sacrificio justo, quizá tu destino esté entre nosotros...',
+        'Has demostrado tu determinación y La Cruzada Escarlata te lo reconoce.$B$BSi no te asusta el sacrificio justo, quizá tu destino esté entre nosotros...',
         0
     ) AS new_vals ON DUPLICATE KEY
 UPDATE `RewardText` = new_vals.`RewardText`,

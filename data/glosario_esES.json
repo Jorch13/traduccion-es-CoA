@@ -1,27 +1,27 @@
 [
   {
     "canonical": "Páramos de Poniente",
-    "avoid": ["Páramos de poniente", "Oeste Field", "Westfall"]
+    "avoid": ["Oeste Field", "Westfall"]
   },
   {
     "canonical": "Ventormenta",
-    "avoid": ["Stormwind", "ventormenta"]
+    "avoid": ["Stormwind"]
   },
   {
     "canonical": "El Bosque de Elwynn",
-    "avoid": ["Bosque de Elwynn", "Elwynn Forest"]
+    "avoid": ["Elwynn Forest"]
   },
   {
     "canonical": "Villa Dorada",
-    "avoid": ["Goldshire", "Villa dorada"]
+    "avoid": ["Goldshire"]
   },
   {
     "canonical": "Bosque de Argénteos",
-    "avoid": ["Silverpine Forest", "Bosque de argénteos", "Bosque Argénteos"]
+    "avoid": ["Silverpine Forest", "Bosque Argénteos"]
   },
   {
     "canonical": "Claros de Tirisfal",
-    "avoid": ["Tirisfal Glades", "Claros de tirisfal"]
+    "avoid": ["Tirisfal Glades"]
   },
   {
     "canonical": "Entrañas",
@@ -33,19 +33,19 @@
   },
   {
     "canonical": "Loch Modan",
-    "avoid": ["Loch modan"]
+    "avoid": []
   },
   {
     "canonical": "Los Humedales",
-    "avoid": ["The Wetlands", "Humedales"]
+    "avoid": ["The Wetlands"]
   },
   {
     "canonical": "Laderas de Trabalomas",
-    "avoid": ["Hillsbrad Foothills", "Laderas de trabalomas"]
+    "avoid": ["Hillsbrad Foothills"]
   },
   {
     "canonical": "Molino Tarren",
-    "avoid": ["Tarren Mill", "Molino tarren"]
+    "avoid": ["Tarren Mill"]
   },
   {
     "canonical": "Costasur",
@@ -53,11 +53,11 @@
   },
   {
     "canonical": "La Plaga",
-    "avoid": ["The Scourge", "la plaga"]
+    "avoid": ["The Scourge"]
   },
   {
     "canonical": "Los Renegados",
-    "avoid": ["The Forsaken", "los renegados"]
+    "avoid": ["The Forsaken"]
   },
   {
     "canonical": "La Cruzada Escarlata",
@@ -69,10 +69,10 @@
   },
   {
     "canonical": "Dama Oscura",
-    "avoid": ["Dark Lady", "dama oscura"]
+    "avoid": ["Dark Lady"]
   },
   {
     "canonical": "Rey Exánime",
-    "avoid": ["Lich King", "rey exánime"]
+    "avoid": ["Lich King"]
   }
 ]
