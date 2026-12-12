@@ -1,18 +1,90 @@
 {
   "coverage": {
     "source_fields": 5435,
-    "translated_fields": 2870,
-    "coverage_percent": 52.81,
-    "missing_fields": 2565
+    "translated_fields": 3078,
+    "coverage_percent": 56.63,
+    "missing_fields": 2357
   },
   "findings": [
     {
       "severity": "error",
-      "code": "sql-parse",
-      "message": "se esperaba un literal SQL entre comillas: 'NULL'",
-      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones701-800_esES.sql",
-      "quest_id": null,
-      "field": null
+      "code": "missing",
+      "message": "falta la traducción del campo original no vacío",
+      "path": "C:\\Games\\Traduccion COA\\data\\1-100.json",
+      "quest_id": 26,
+      "field": "RewardText"
+    },
+    {
+      "severity": "error",
+      "code": "missing",
+      "message": "falta la traducción del campo original no vacío",
+      "path": "C:\\Games\\Traduccion COA\\data\\1-100.json",
+      "quest_id": 27,
+      "field": "RewardText"
+    },
+    {
+      "severity": "error",
+      "code": "missing",
+      "message": "falta la traducción del campo original no vacío",
+      "path": "C:\\Games\\Traduccion COA\\data\\1-100.json",
+      "quest_id": 36,
+      "field": "RewardText"
+    },
+    {
+      "severity": "error",
+      "code": "missing",
+      "message": "falta la traducción del campo original no vacío",
+      "path": "C:\\Games\\Traduccion COA\\data\\1-100.json",
+      "quest_id": 60,
+      "field": "RewardText"
+    },
+    {
+      "severity": "error",
+      "code": "missing",
+      "message": "falta la traducción del campo original no vacío",
+      "path": "C:\\Games\\Traduccion COA\\data\\1-100.json",
+      "quest_id": 64,
+      "field": "Title"
+    },
+    {
+      "severity": "error",
+      "code": "missing",
+      "message": "falta la traducción del campo original no vacío",
+      "path": "C:\\Games\\Traduccion COA\\data\\1-100.json",
+      "quest_id": 64,
+      "field": "Objectives"
+    },
+    {
+      "severity": "error",
+      "code": "missing",
+      "message": "falta la traducción del campo original no vacío",
+      "path": "C:\\Games\\Traduccion COA\\data\\1-100.json",
+      "quest_id": 64,
+      "field": "Details"
+    },
+    {
+      "severity": "error",
+      "code": "missing",
+      "message": "falta la traducción del campo original no vacío",
+      "path": "C:\\Games\\Traduccion COA\\data\\1-100.json",
+      "quest_id": 81,
+      "field": "Title"
+    },
+    {
+      "severity": "error",
+      "code": "missing",
+      "message": "falta la traducción del campo original no vacío",
+      "path": "C:\\Games\\Traduccion COA\\data\\1-100.json",
+      "quest_id": 81,
+      "field": "Objectives"
+    },
+    {
+      "severity": "error",
+      "code": "missing",
+      "message": "falta la traducción del campo original no vacío",
+      "path": "C:\\Games\\Traduccion COA\\data\\1-100.json",
+      "quest_id": 81,
+      "field": "Details"
     },
     {
       "severity": "error",
@@ -12824,1851 +12896,443 @@
     },
     {
       "severity": "error",
-      "code": "html-tag",
-      "message": "las etiquetas HTML no coinciden con el original",
+      "code": "untranslated",
+      "message": "el texto coincide con el original",
       "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones701-800_esES.sql",
-      "quest_id": 710,
-      "field": "RewardText"
-    },
-    {
-      "severity": "error",
-      "code": "html-tag",
-      "message": "las etiquetas HTML no coinciden con el original",
-      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones701-800_esES.sql",
-      "quest_id": 714,
-      "field": "Details"
-    },
-    {
-      "severity": "error",
-      "code": "html-tag",
-      "message": "las etiquetas HTML no coinciden con el original",
-      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones701-800_esES.sql",
-      "quest_id": 714,
-      "field": "RewardText"
-    },
-    {
-      "severity": "error",
-      "code": "html-tag",
-      "message": "las etiquetas HTML no coinciden con el original",
-      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones701-800_esES.sql",
-      "quest_id": 720,
-      "field": "Details"
-    },
-    {
-      "severity": "error",
-      "code": "html-tag",
-      "message": "las etiquetas HTML no coinciden con el original",
-      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones701-800_esES.sql",
-      "quest_id": 721,
-      "field": "RewardText"
-    },
-    {
-      "severity": "error",
-      "code": "html-tag",
-      "message": "las etiquetas HTML no coinciden con el original",
-      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones701-800_esES.sql",
-      "quest_id": 722,
-      "field": "Details"
-    },
-    {
-      "severity": "error",
-      "code": "html-tag",
-      "message": "las etiquetas HTML no coinciden con el original",
-      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones701-800_esES.sql",
-      "quest_id": 722,
-      "field": "RewardText"
-    },
-    {
-      "severity": "error",
-      "code": "html-tag",
-      "message": "las etiquetas HTML no coinciden con el original",
-      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones701-800_esES.sql",
-      "quest_id": 723,
-      "field": "Details"
-    },
-    {
-      "severity": "error",
-      "code": "html-tag",
-      "message": "las etiquetas HTML no coinciden con el original",
-      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones701-800_esES.sql",
-      "quest_id": 725,
-      "field": "RewardText"
-    },
-    {
-      "severity": "error",
-      "code": "html-tag",
-      "message": "las etiquetas HTML no coinciden con el original",
-      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones701-800_esES.sql",
-      "quest_id": 726,
-      "field": "Details"
-    },
-    {
-      "severity": "error",
-      "code": "html-tag",
-      "message": "las etiquetas HTML no coinciden con el original",
-      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones701-800_esES.sql",
-      "quest_id": 734,
-      "field": "Details"
-    },
-    {
-      "severity": "error",
-      "code": "placeholder",
-      "message": "los placeholders o variables no coinciden con el original",
-      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones701-800_esES.sql",
-      "quest_id": 736,
-      "field": "Details"
-    },
-    {
-      "severity": "error",
-      "code": "html-tag",
-      "message": "las etiquetas HTML no coinciden con el original",
-      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones701-800_esES.sql",
-      "quest_id": 740,
-      "field": "Title"
-    },
-    {
-      "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
-      "quest_id": 740,
-      "field": "Details"
-    },
-    {
-      "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
-      "quest_id": 741,
-      "field": "Title"
-    },
-    {
-      "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
-      "quest_id": 741,
-      "field": "Objectives"
-    },
-    {
-      "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
-      "quest_id": 741,
-      "field": "Details"
-    },
-    {
-      "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
-      "quest_id": 741,
-      "field": "RewardText"
-    },
-    {
-      "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
-      "quest_id": 742,
-      "field": "Title"
-    },
-    {
-      "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
-      "quest_id": 742,
-      "field": "Objectives"
-    },
-    {
-      "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
-      "quest_id": 742,
-      "field": "Details"
-    },
-    {
-      "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
-      "quest_id": 742,
-      "field": "RewardText"
-    },
-    {
-      "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
-      "quest_id": 743,
-      "field": "Title"
-    },
-    {
-      "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
-      "quest_id": 743,
-      "field": "Objectives"
-    },
-    {
-      "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
-      "quest_id": 743,
-      "field": "Details"
-    },
-    {
-      "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
-      "quest_id": 743,
-      "field": "RewardText"
-    },
-    {
-      "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
-      "quest_id": 744,
-      "field": "Title"
-    },
-    {
-      "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
-      "quest_id": 744,
-      "field": "Objectives"
-    },
-    {
-      "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
-      "quest_id": 744,
-      "field": "Details"
-    },
-    {
-      "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
-      "quest_id": 744,
-      "field": "RewardText"
-    },
-    {
-      "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
-      "quest_id": 745,
-      "field": "Title"
-    },
-    {
-      "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
-      "quest_id": 745,
-      "field": "Objectives"
-    },
-    {
-      "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
-      "quest_id": 745,
-      "field": "Details"
-    },
-    {
-      "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
-      "quest_id": 745,
-      "field": "RewardText"
-    },
-    {
-      "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
-      "quest_id": 746,
-      "field": "Title"
-    },
-    {
-      "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
-      "quest_id": 746,
-      "field": "Objectives"
-    },
-    {
-      "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
-      "quest_id": 746,
-      "field": "Details"
-    },
-    {
-      "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
-      "quest_id": 746,
-      "field": "RewardText"
-    },
-    {
-      "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
-      "quest_id": 747,
-      "field": "Title"
-    },
-    {
-      "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
-      "quest_id": 747,
-      "field": "Objectives"
-    },
-    {
-      "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
-      "quest_id": 747,
-      "field": "Details"
-    },
-    {
-      "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
-      "quest_id": 747,
-      "field": "RewardText"
-    },
-    {
-      "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
-      "quest_id": 748,
-      "field": "Title"
-    },
-    {
-      "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
-      "quest_id": 748,
-      "field": "Objectives"
-    },
-    {
-      "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
-      "quest_id": 748,
-      "field": "Details"
-    },
-    {
-      "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
-      "quest_id": 748,
-      "field": "RewardText"
-    },
-    {
-      "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
-      "quest_id": 749,
-      "field": "Title"
-    },
-    {
-      "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
-      "quest_id": 749,
-      "field": "Objectives"
-    },
-    {
-      "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
-      "quest_id": 749,
-      "field": "Details"
-    },
-    {
-      "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
-      "quest_id": 749,
-      "field": "RewardText"
-    },
-    {
-      "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
-      "quest_id": 750,
-      "field": "Title"
-    },
-    {
-      "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
-      "quest_id": 750,
-      "field": "Objectives"
-    },
-    {
-      "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
-      "quest_id": 750,
-      "field": "Details"
-    },
-    {
-      "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
-      "quest_id": 750,
-      "field": "RewardText"
-    },
-    {
-      "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
-      "quest_id": 751,
-      "field": "Title"
-    },
-    {
-      "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
-      "quest_id": 751,
-      "field": "Objectives"
-    },
-    {
-      "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
-      "quest_id": 751,
-      "field": "Details"
-    },
-    {
-      "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
-      "quest_id": 751,
-      "field": "RewardText"
-    },
-    {
-      "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
-      "quest_id": 752,
-      "field": "Title"
-    },
-    {
-      "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
-      "quest_id": 752,
-      "field": "Objectives"
-    },
-    {
-      "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
-      "quest_id": 752,
-      "field": "Details"
-    },
-    {
-      "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
-      "quest_id": 752,
-      "field": "RewardText"
-    },
-    {
-      "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
-      "quest_id": 753,
-      "field": "Title"
-    },
-    {
-      "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
-      "quest_id": 753,
-      "field": "Objectives"
-    },
-    {
-      "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
-      "quest_id": 753,
-      "field": "Details"
-    },
-    {
-      "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
-      "quest_id": 753,
-      "field": "RewardText"
-    },
-    {
-      "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
-      "quest_id": 754,
-      "field": "Title"
-    },
-    {
-      "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
-      "quest_id": 754,
-      "field": "Objectives"
-    },
-    {
-      "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
-      "quest_id": 754,
-      "field": "Details"
-    },
-    {
-      "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
-      "quest_id": 754,
-      "field": "RewardText"
-    },
-    {
-      "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
-      "quest_id": 755,
-      "field": "Title"
-    },
-    {
-      "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
-      "quest_id": 755,
-      "field": "Objectives"
-    },
-    {
-      "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
-      "quest_id": 755,
-      "field": "Details"
-    },
-    {
-      "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
-      "quest_id": 755,
-      "field": "RewardText"
-    },
-    {
-      "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
-      "quest_id": 756,
-      "field": "Title"
-    },
-    {
-      "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
-      "quest_id": 756,
-      "field": "Objectives"
-    },
-    {
-      "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
-      "quest_id": 756,
-      "field": "Details"
-    },
-    {
-      "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
-      "quest_id": 756,
-      "field": "RewardText"
-    },
-    {
-      "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
-      "quest_id": 757,
-      "field": "Title"
-    },
-    {
-      "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
-      "quest_id": 757,
-      "field": "Objectives"
-    },
-    {
-      "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
-      "quest_id": 757,
-      "field": "Details"
-    },
-    {
-      "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
-      "quest_id": 757,
-      "field": "RewardText"
-    },
-    {
-      "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
-      "quest_id": 758,
-      "field": "Title"
-    },
-    {
-      "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
-      "quest_id": 758,
-      "field": "Objectives"
-    },
-    {
-      "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
-      "quest_id": 758,
-      "field": "Details"
-    },
-    {
-      "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
-      "quest_id": 758,
-      "field": "RewardText"
-    },
-    {
-      "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
-      "quest_id": 759,
-      "field": "Title"
-    },
-    {
-      "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
-      "quest_id": 759,
-      "field": "Objectives"
-    },
-    {
-      "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
-      "quest_id": 759,
-      "field": "Details"
-    },
-    {
-      "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
-      "quest_id": 759,
-      "field": "RewardText"
-    },
-    {
-      "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
-      "quest_id": 760,
-      "field": "Title"
-    },
-    {
-      "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
-      "quest_id": 760,
-      "field": "Objectives"
-    },
-    {
-      "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
-      "quest_id": 760,
-      "field": "Details"
-    },
-    {
-      "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
-      "quest_id": 760,
-      "field": "RewardText"
-    },
-    {
-      "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
-      "quest_id": 761,
-      "field": "Title"
-    },
-    {
-      "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
-      "quest_id": 761,
-      "field": "Objectives"
-    },
-    {
-      "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
-      "quest_id": 761,
-      "field": "Details"
-    },
-    {
-      "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
-      "quest_id": 761,
-      "field": "RewardText"
-    },
-    {
-      "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
-      "quest_id": 762,
-      "field": "Title"
-    },
-    {
-      "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
-      "quest_id": 762,
-      "field": "Objectives"
-    },
-    {
-      "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
-      "quest_id": 762,
-      "field": "Details"
-    },
-    {
-      "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
-      "quest_id": 762,
-      "field": "RewardText"
-    },
-    {
-      "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
-      "quest_id": 763,
-      "field": "Title"
-    },
-    {
-      "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
-      "quest_id": 763,
-      "field": "Objectives"
-    },
-    {
-      "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
-      "quest_id": 763,
-      "field": "Details"
-    },
-    {
-      "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
-      "quest_id": 763,
-      "field": "RewardText"
-    },
-    {
-      "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
-      "quest_id": 764,
-      "field": "Title"
-    },
-    {
-      "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
-      "quest_id": 764,
-      "field": "Objectives"
-    },
-    {
-      "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
-      "quest_id": 764,
-      "field": "Details"
-    },
-    {
-      "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
-      "quest_id": 764,
-      "field": "RewardText"
-    },
-    {
-      "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
-      "quest_id": 765,
-      "field": "Title"
-    },
-    {
-      "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
-      "quest_id": 765,
-      "field": "Objectives"
-    },
-    {
-      "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
-      "quest_id": 765,
-      "field": "Details"
-    },
-    {
-      "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
-      "quest_id": 765,
-      "field": "RewardText"
-    },
-    {
-      "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
-      "quest_id": 766,
-      "field": "Title"
-    },
-    {
-      "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
-      "quest_id": 766,
-      "field": "Objectives"
-    },
-    {
-      "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
-      "quest_id": 766,
-      "field": "Details"
-    },
-    {
-      "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
-      "quest_id": 766,
-      "field": "RewardText"
-    },
-    {
-      "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
-      "quest_id": 767,
-      "field": "Title"
-    },
-    {
-      "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
-      "quest_id": 767,
-      "field": "Objectives"
-    },
-    {
-      "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
-      "quest_id": 767,
-      "field": "Details"
-    },
-    {
-      "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
-      "quest_id": 767,
-      "field": "RewardText"
-    },
-    {
-      "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
-      "quest_id": 768,
-      "field": "Title"
-    },
-    {
-      "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
-      "quest_id": 768,
-      "field": "Objectives"
-    },
-    {
-      "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
-      "quest_id": 768,
-      "field": "Details"
-    },
-    {
-      "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
-      "quest_id": 768,
-      "field": "RewardText"
-    },
-    {
-      "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
-      "quest_id": 769,
-      "field": "Title"
-    },
-    {
-      "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
-      "quest_id": 769,
-      "field": "Objectives"
-    },
-    {
-      "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
-      "quest_id": 769,
-      "field": "Details"
-    },
-    {
-      "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
-      "quest_id": 769,
-      "field": "RewardText"
-    },
-    {
-      "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
-      "quest_id": 770,
-      "field": "Title"
-    },
-    {
-      "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
-      "quest_id": 770,
-      "field": "Objectives"
-    },
-    {
-      "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
-      "quest_id": 770,
-      "field": "Details"
-    },
-    {
-      "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
-      "quest_id": 770,
-      "field": "RewardText"
-    },
-    {
-      "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
-      "quest_id": 771,
-      "field": "Title"
-    },
-    {
-      "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
-      "quest_id": 771,
-      "field": "Objectives"
-    },
-    {
-      "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
-      "quest_id": 771,
-      "field": "Details"
-    },
-    {
-      "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
-      "quest_id": 771,
-      "field": "RewardText"
-    },
-    {
-      "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
-      "quest_id": 772,
-      "field": "Title"
-    },
-    {
-      "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
-      "quest_id": 772,
-      "field": "Objectives"
-    },
-    {
-      "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
-      "quest_id": 772,
-      "field": "Details"
-    },
-    {
-      "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
-      "quest_id": 772,
-      "field": "RewardText"
-    },
-    {
-      "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
-      "quest_id": 773,
-      "field": "Title"
-    },
-    {
-      "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
-      "quest_id": 773,
-      "field": "Objectives"
-    },
-    {
-      "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
-      "quest_id": 773,
-      "field": "Details"
-    },
-    {
-      "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
-      "quest_id": 773,
-      "field": "RewardText"
-    },
-    {
-      "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
-      "quest_id": 774,
-      "field": "Title"
-    },
-    {
-      "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
-      "quest_id": 775,
-      "field": "Title"
-    },
-    {
-      "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
-      "quest_id": 775,
-      "field": "Objectives"
-    },
-    {
-      "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
-      "quest_id": 775,
-      "field": "Details"
-    },
-    {
-      "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
-      "quest_id": 775,
-      "field": "RewardText"
-    },
-    {
-      "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
-      "quest_id": 776,
-      "field": "Title"
-    },
-    {
-      "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
-      "quest_id": 776,
-      "field": "Objectives"
-    },
-    {
-      "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
-      "quest_id": 776,
-      "field": "Details"
-    },
-    {
-      "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
-      "quest_id": 776,
-      "field": "RewardText"
-    },
-    {
-      "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
-      "quest_id": 777,
-      "field": "Title"
-    },
-    {
-      "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
-      "quest_id": 777,
-      "field": "Objectives"
-    },
-    {
-      "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
-      "quest_id": 777,
-      "field": "Details"
-    },
-    {
-      "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
-      "quest_id": 777,
-      "field": "RewardText"
-    },
-    {
-      "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
-      "quest_id": 778,
-      "field": "Title"
-    },
-    {
-      "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
-      "quest_id": 778,
-      "field": "Objectives"
-    },
-    {
-      "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
-      "quest_id": 778,
-      "field": "Details"
-    },
-    {
-      "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
-      "quest_id": 778,
-      "field": "RewardText"
-    },
-    {
-      "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
-      "quest_id": 779,
-      "field": "Title"
-    },
-    {
-      "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
-      "quest_id": 779,
-      "field": "RewardText"
-    },
-    {
-      "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
       "quest_id": 780,
       "field": "Title"
     },
     {
       "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
+      "code": "untranslated",
+      "message": "el texto coincide con el original",
+      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones701-800_esES.sql",
       "quest_id": 780,
       "field": "Objectives"
     },
     {
       "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
+      "code": "untranslated",
+      "message": "el texto coincide con el original",
+      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones701-800_esES.sql",
       "quest_id": 780,
       "field": "Details"
     },
     {
       "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
+      "code": "untranslated",
+      "message": "el texto coincide con el original",
+      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones701-800_esES.sql",
       "quest_id": 780,
       "field": "RewardText"
     },
     {
       "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
+      "code": "untranslated",
+      "message": "el texto coincide con el original",
+      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones701-800_esES.sql",
       "quest_id": 781,
       "field": "Title"
     },
     {
       "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
+      "code": "untranslated",
+      "message": "el texto coincide con el original",
+      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones701-800_esES.sql",
       "quest_id": 781,
       "field": "Objectives"
     },
     {
       "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
+      "code": "untranslated",
+      "message": "el texto coincide con el original",
+      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones701-800_esES.sql",
       "quest_id": 781,
       "field": "Details"
     },
     {
       "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
+      "code": "untranslated",
+      "message": "el texto coincide con el original",
+      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones701-800_esES.sql",
       "quest_id": 781,
       "field": "RewardText"
     },
     {
       "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
-      "quest_id": 782,
-      "field": "Title"
-    },
-    {
-      "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
+      "code": "untranslated",
+      "message": "el texto coincide con el original",
+      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones701-800_esES.sql",
       "quest_id": 782,
       "field": "Objectives"
     },
     {
       "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
+      "code": "untranslated",
+      "message": "el texto coincide con el original",
+      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones701-800_esES.sql",
       "quest_id": 782,
       "field": "Details"
     },
     {
       "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
+      "code": "untranslated",
+      "message": "el texto coincide con el original",
+      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones701-800_esES.sql",
       "quest_id": 782,
       "field": "RewardText"
     },
     {
       "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
+      "code": "untranslated",
+      "message": "el texto coincide con el original",
+      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones701-800_esES.sql",
       "quest_id": 783,
       "field": "Title"
     },
     {
       "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
+      "code": "untranslated",
+      "message": "el texto coincide con el original",
+      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones701-800_esES.sql",
       "quest_id": 783,
       "field": "Objectives"
     },
     {
       "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
+      "code": "untranslated",
+      "message": "el texto coincide con el original",
+      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones701-800_esES.sql",
       "quest_id": 783,
       "field": "Details"
     },
     {
       "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
+      "code": "untranslated",
+      "message": "el texto coincide con el original",
+      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones701-800_esES.sql",
       "quest_id": 783,
       "field": "RewardText"
     },
     {
       "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
+      "code": "untranslated",
+      "message": "el texto coincide con el original",
+      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones701-800_esES.sql",
       "quest_id": 784,
       "field": "Title"
     },
     {
       "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
+      "code": "untranslated",
+      "message": "el texto coincide con el original",
+      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones701-800_esES.sql",
       "quest_id": 784,
       "field": "Objectives"
     },
     {
       "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
+      "code": "untranslated",
+      "message": "el texto coincide con el original",
+      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones701-800_esES.sql",
       "quest_id": 784,
       "field": "Details"
     },
     {
       "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
+      "code": "untranslated",
+      "message": "el texto coincide con el original",
+      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones701-800_esES.sql",
       "quest_id": 784,
       "field": "RewardText"
     },
     {
       "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
-      "quest_id": 785,
-      "field": "Title"
-    },
-    {
-      "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
+      "code": "untranslated",
+      "message": "el texto coincide con el original",
+      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones701-800_esES.sql",
       "quest_id": 785,
       "field": "Objectives"
     },
     {
       "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
+      "code": "untranslated",
+      "message": "el texto coincide con el original",
+      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones701-800_esES.sql",
       "quest_id": 785,
       "field": "Details"
     },
     {
       "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
+      "code": "untranslated",
+      "message": "el texto coincide con el original",
+      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones701-800_esES.sql",
       "quest_id": 786,
       "field": "Title"
     },
     {
       "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
+      "code": "untranslated",
+      "message": "el texto coincide con el original",
+      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones701-800_esES.sql",
       "quest_id": 786,
       "field": "Objectives"
     },
     {
       "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
+      "code": "untranslated",
+      "message": "el texto coincide con el original",
+      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones701-800_esES.sql",
       "quest_id": 786,
       "field": "Details"
     },
     {
       "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
+      "code": "untranslated",
+      "message": "el texto coincide con el original",
+      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones701-800_esES.sql",
       "quest_id": 786,
       "field": "RewardText"
     },
     {
       "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
-      "quest_id": 787,
-      "field": "Title"
-    },
-    {
-      "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
+      "code": "untranslated",
+      "message": "el texto coincide con el original",
+      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones701-800_esES.sql",
       "quest_id": 787,
       "field": "Objectives"
     },
     {
       "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
+      "code": "untranslated",
+      "message": "el texto coincide con el original",
+      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones701-800_esES.sql",
       "quest_id": 787,
       "field": "Details"
     },
     {
       "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
+      "code": "untranslated",
+      "message": "el texto coincide con el original",
+      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones701-800_esES.sql",
       "quest_id": 787,
       "field": "RewardText"
     },
     {
       "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
-      "quest_id": 788,
-      "field": "Title"
-    },
-    {
-      "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
+      "code": "untranslated",
+      "message": "el texto coincide con el original",
+      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones701-800_esES.sql",
       "quest_id": 788,
       "field": "Objectives"
     },
     {
       "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
+      "code": "untranslated",
+      "message": "el texto coincide con el original",
+      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones701-800_esES.sql",
       "quest_id": 788,
       "field": "Details"
     },
     {
       "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
+      "code": "untranslated",
+      "message": "el texto coincide con el original",
+      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones701-800_esES.sql",
       "quest_id": 788,
       "field": "RewardText"
     },
     {
       "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
+      "code": "untranslated",
+      "message": "el texto coincide con el original",
+      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones701-800_esES.sql",
       "quest_id": 789,
       "field": "Title"
     },
     {
       "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
+      "code": "untranslated",
+      "message": "el texto coincide con el original",
+      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones701-800_esES.sql",
       "quest_id": 789,
       "field": "Objectives"
     },
     {
       "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
+      "code": "untranslated",
+      "message": "el texto coincide con el original",
+      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones701-800_esES.sql",
       "quest_id": 789,
       "field": "Details"
     },
     {
       "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
+      "code": "untranslated",
+      "message": "el texto coincide con el original",
+      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones701-800_esES.sql",
       "quest_id": 789,
       "field": "RewardText"
     },
     {
       "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
+      "code": "untranslated",
+      "message": "el texto coincide con el original",
+      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones701-800_esES.sql",
       "quest_id": 790,
       "field": "Title"
     },
     {
       "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
+      "code": "untranslated",
+      "message": "el texto coincide con el original",
+      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones701-800_esES.sql",
       "quest_id": 790,
       "field": "Objectives"
     },
     {
       "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
+      "code": "untranslated",
+      "message": "el texto coincide con el original",
+      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones701-800_esES.sql",
       "quest_id": 790,
       "field": "Details"
     },
     {
       "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
+      "code": "untranslated",
+      "message": "el texto coincide con el original",
+      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones701-800_esES.sql",
       "quest_id": 790,
       "field": "RewardText"
     },
     {
       "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
+      "code": "untranslated",
+      "message": "el texto coincide con el original",
+      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones701-800_esES.sql",
       "quest_id": 791,
       "field": "Title"
     },
     {
       "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
+      "code": "untranslated",
+      "message": "el texto coincide con el original",
+      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones701-800_esES.sql",
       "quest_id": 791,
       "field": "Objectives"
     },
     {
       "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
+      "code": "untranslated",
+      "message": "el texto coincide con el original",
+      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones701-800_esES.sql",
       "quest_id": 791,
       "field": "Details"
     },
     {
       "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
+      "code": "untranslated",
+      "message": "el texto coincide con el original",
+      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones701-800_esES.sql",
       "quest_id": 791,
       "field": "RewardText"
     },
     {
       "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
-      "quest_id": 792,
-      "field": "Title"
-    },
-    {
-      "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
+      "code": "untranslated",
+      "message": "el texto coincide con el original",
+      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones701-800_esES.sql",
       "quest_id": 792,
       "field": "Objectives"
     },
     {
       "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
+      "code": "untranslated",
+      "message": "el texto coincide con el original",
+      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones701-800_esES.sql",
       "quest_id": 792,
       "field": "Details"
     },
     {
       "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
+      "code": "untranslated",
+      "message": "el texto coincide con el original",
+      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones701-800_esES.sql",
       "quest_id": 792,
       "field": "RewardText"
     },
     {
       "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
-      "quest_id": 793,
-      "field": "Title"
-    },
-    {
-      "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
+      "code": "untranslated",
+      "message": "el texto coincide con el original",
+      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones701-800_esES.sql",
       "quest_id": 793,
       "field": "Objectives"
     },
     {
       "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
+      "code": "untranslated",
+      "message": "el texto coincide con el original",
+      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones701-800_esES.sql",
       "quest_id": 793,
       "field": "Details"
     },
     {
       "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
+      "code": "untranslated",
+      "message": "el texto coincide con el original",
+      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones701-800_esES.sql",
       "quest_id": 793,
       "field": "RewardText"
     },
     {
       "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
+      "code": "untranslated",
+      "message": "el texto coincide con el original",
+      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones701-800_esES.sql",
       "quest_id": 794,
       "field": "Title"
     },
     {
       "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
+      "code": "untranslated",
+      "message": "el texto coincide con el original",
+      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones701-800_esES.sql",
       "quest_id": 794,
       "field": "Objectives"
     },
     {
       "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
+      "code": "untranslated",
+      "message": "el texto coincide con el original",
+      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones701-800_esES.sql",
       "quest_id": 794,
       "field": "Details"
     },
     {
       "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
+      "code": "untranslated",
+      "message": "el texto coincide con el original",
+      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones701-800_esES.sql",
       "quest_id": 794,
       "field": "RewardText"
     },
     {
       "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
+      "code": "untranslated",
+      "message": "el texto coincide con el original",
+      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones701-800_esES.sql",
       "quest_id": 795,
       "field": "Title"
     },
     {
       "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
+      "code": "untranslated",
+      "message": "el texto coincide con el original",
+      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones701-800_esES.sql",
       "quest_id": 795,
       "field": "RewardText"
-    },
-    {
-      "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
-      "quest_id": 796,
-      "field": "Title"
-    },
-    {
-      "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
-      "quest_id": 797,
-      "field": "Title"
-    },
-    {
-      "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
-      "quest_id": 798,
-      "field": "Title"
-    },
-    {
-      "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
-      "quest_id": 799,
-      "field": "Title"
-    },
-    {
-      "severity": "error",
-      "code": "missing",
-      "message": "falta la traducción del campo original no vacío",
-      "path": "C:\\Games\\Traduccion COA\\data\\701-800.json",
-      "quest_id": 800,
-      "field": "Title"
     },
     {
       "severity": "error",

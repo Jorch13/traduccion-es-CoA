@@ -10,7 +10,7 @@ LOG_FILE = BASE_DIR / "data" / "revisar_traduccion.log"
 
 # Archivos SQL ya revisados de las misiones 1 a la 700
 SQL_FILES = [
-    BASE_DIR / "output" / "locale_misiones_esES.sql",
+    BASE_DIR / "output" / "locale_misiones1-100_esES.sql",
     BASE_DIR / "output" / "locale_misiones101-200_esES.sql",
     BASE_DIR / "output" / "locale_misiones201-300_esES.sql",
     BASE_DIR / "output" / "locale_misiones301-400_esES.sql",

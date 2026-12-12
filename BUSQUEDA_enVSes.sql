@@ -20,5 +20,5 @@ LEFT JOIN quest_offer_reward qor
     ON qt.ID = qor.ID
 LEFT JOIN quest_offer_reward_locale qorl
     ON qt.ID = qorl.ID AND qorl.locale = 'esES'
-WHERE qt.ID BETWEEN 1 AND 500
+WHERE qt.ID BETWEEN 501 AND 600
 ORDER BY qt.ID;
