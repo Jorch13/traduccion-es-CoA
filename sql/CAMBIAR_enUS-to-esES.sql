@@ -7,7 +7,7 @@ SET
     qt.`LogDescription` = qtl.`Objectives`,
     qt.`QuestDescription` = qtl.`Details`
 WHERE qtl.`locale` = 'esES'
-  AND qt.`ID` BETWEEN 1 AND 200;
+  AND qt.`ID` BETWEEN 1 AND 500;
 
 -- 2. Actualizar quest_offer_reward (RewardText)
 UPDATE `quest_offer_reward` qor
@@ -16,4 +16,4 @@ INNER JOIN `quest_offer_reward_locale` qorl
 SET
     qor.`RewardText` = qorl.`RewardText`
 WHERE qorl.`locale` = 'esES'
-  AND qor.`ID` BETWEEN 200 AND 210;
+  AND qor.`ID` BETWEEN 1 AND 500;

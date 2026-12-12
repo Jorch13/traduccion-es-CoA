@@ -1,35 +1,54 @@
 [
   {
     "canonical": "Páramos de Poniente",
-    "avoid": ["Oeste Field", "Westfall"]
+    "avoid": [
+      "Oeste Field",
+      "Westfall"
+    ]
   },
   {
     "canonical": "Ventormenta",
-    "avoid": ["Stormwind"]
+    "avoid": [
+      "Stormwind"
+    ]
   },
   {
     "canonical": "El Bosque de Elwynn",
-    "avoid": ["Elwynn Forest"]
+    "avoid": [
+      "Elwynn Forest"
+    ]
   },
   {
     "canonical": "Villa Dorada",
-    "avoid": ["Goldshire"]
+    "avoid": [
+      "Goldshire"
+    ]
   },
   {
     "canonical": "Bosque de Argénteos",
-    "avoid": ["Silverpine Forest", "Bosque Argénteos"]
+    "avoid": [
+      "Silverpine Forest",
+      "Bosque Argénteos"
+    ]
   },
   {
     "canonical": "Claros de Tirisfal",
-    "avoid": ["Tirisfal Glades"]
+    "avoid": [
+      "Tirisfal Glades"
+    ]
   },
   {
     "canonical": "Entrañas",
-    "avoid": ["Undercity", "Infraciudad"]
+    "avoid": [
+      "Undercity",
+      "Infraciudad"
+    ]
   },
   {
     "canonical": "Forjaz",
-    "avoid": ["Ironforge"]
+    "avoid": [
+      "Ironforge"
+    ]
   },
   {
     "canonical": "Loch Modan",
@@ -37,42 +56,62 @@
   },
   {
     "canonical": "Los Humedales",
-    "avoid": ["The Wetlands"]
+    "avoid": [
+      "The Wetlands"
+    ]
   },
   {
     "canonical": "Laderas de Trabalomas",
-    "avoid": ["Hillsbrad Foothills"]
+    "avoid": [
+      "Hillsbrad Foothills"
+    ]
   },
   {
     "canonical": "Molino Tarren",
-    "avoid": ["Tarren Mill"]
+    "avoid": [
+      "Tarren Mill"
+    ]
   },
   {
     "canonical": "Costasur",
-    "avoid": ["Southshore"]
+    "avoid": [
+      "Southshore"
+    ]
   },
   {
     "canonical": "La Plaga",
-    "avoid": ["The Scourge"]
+    "avoid": [
+      "The Scourge"
+    ]
   },
   {
     "canonical": "Los Renegados",
-    "avoid": ["The Forsaken"]
+    "avoid": [
+      "The Forsaken"
+    ]
   },
   {
     "canonical": "La Cruzada Escarlata",
-    "avoid": ["The Scarlet Crusade", "Cruzada escarlata"]
+    "avoid": [
+      "The Scarlet Crusade"
+    ]
   },
   {
     "canonical": "El Sindicato",
-    "avoid": ["The Syndicate"]
+    "avoid": [
+      "The Syndicate"
+    ]
   },
   {
     "canonical": "Dama Oscura",
-    "avoid": ["Dark Lady"]
+    "avoid": [
+      "Dark Lady"
+    ]
   },
   {
     "canonical": "Rey Exánime",
-    "avoid": ["Lich King"]
+    "avoid": [
+      "Lich King"
+    ]
   }
 ]

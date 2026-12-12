@@ -12818,6 +12818,14 @@
       "severity": "error",
       "code": "html-tag",
       "message": "las etiquetas HTML no coinciden con el original",
+      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones401-500_esES.sql",
+      "quest_id": 477,
+      "field": "RewardText"
+    },
+    {
+      "severity": "error",
+      "code": "html-tag",
+      "message": "las etiquetas HTML no coinciden con el original",
       "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones701-800_esES.sql",
       "quest_id": 710,
       "field": "RewardText"
@@ -20637,62 +20645,6 @@
       "path": "C:\\Games\\Traduccion COA\\data\\901-1000.json",
       "quest_id": 1000,
       "field": "RewardText"
-    },
-    {
-      "severity": "warning",
-      "code": "terminology",
-      "message": "usar «Bosque de Argénteos» en lugar de «Silverpine Forest»",
-      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones401-500_esES.sql",
-      "quest_id": 477,
-      "field": "RewardText"
-    },
-    {
-      "severity": "warning",
-      "code": "terminology",
-      "message": "usar «La Cruzada Escarlata» en lugar de «Cruzada escarlata»",
-      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones201-300_esES.sql",
-      "quest_id": 261,
-      "field": "Details"
-    },
-    {
-      "severity": "warning",
-      "code": "terminology",
-      "message": "usar «La Cruzada Escarlata» en lugar de «Cruzada escarlata»",
-      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones201-300_esES.sql",
-      "quest_id": 261,
-      "field": "RewardText"
-    },
-    {
-      "severity": "warning",
-      "code": "terminology",
-      "message": "usar «La Cruzada Escarlata» en lugar de «Cruzada escarlata»",
-      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones301-400_esES.sql",
-      "quest_id": 381,
-      "field": "Title"
-    },
-    {
-      "severity": "warning",
-      "code": "terminology",
-      "message": "usar «La Cruzada Escarlata» en lugar de «Cruzada escarlata»",
-      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones301-400_esES.sql",
-      "quest_id": 381,
-      "field": "Details"
-    },
-    {
-      "severity": "warning",
-      "code": "terminology",
-      "message": "usar «La Cruzada Escarlata» en lugar de «Cruzada escarlata»",
-      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones401-500_esES.sql",
-      "quest_id": 427,
-      "field": "Title"
-    },
-    {
-      "severity": "warning",
-      "code": "terminology",
-      "message": "usar «La Cruzada Escarlata» en lugar de «Cruzada escarlata»",
-      "path": "C:\\Games\\Traduccion COA\\output\\locale_misiones401-500_esES.sql",
-      "quest_id": 427,
-      "field": "Details"
     }
   ]
 }

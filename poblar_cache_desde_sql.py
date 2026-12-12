@@ -8,13 +8,15 @@ CACHE_FILE = BASE_DIR / "data" / "cache_traduccion_es.json"
 BACKUP_FILE = BASE_DIR / "data" / "cache_traduccion_es.bak.json"
 LOG_FILE = BASE_DIR / "data" / "revisar_traduccion.log"
 
-# Archivos SQL ya revisados de las misiones 1 a la 300
+# Archivos SQL ya revisados de las misiones 1 a la 700
 SQL_FILES = [
     BASE_DIR / "output" / "locale_misiones_esES.sql",
     BASE_DIR / "output" / "locale_misiones101-200_esES.sql",
     BASE_DIR / "output" / "locale_misiones201-300_esES.sql",
     BASE_DIR / "output" / "locale_misiones301-400_esES.sql",
     BASE_DIR / "output" / "locale_misiones401-500_esES.sql",
+    BASE_DIR / "output" / "locale_misiones501-600_esES.sql",
+    BASE_DIR / "output" / "locale_misiones601-700_esES.sql",
 ]
 
 # Patrones de traducciones dudosas o con restos raros que NO queremos meter en la caché

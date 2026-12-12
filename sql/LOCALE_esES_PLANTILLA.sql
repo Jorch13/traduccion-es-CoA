@@ -24,4 +24,4 @@ SELECT CONCAT(
 ) AS bloque_locale_sql
 FROM quest_template qt
 LEFT JOIN quest_offer_reward qor ON qt.ID = qor.ID
-WHERE qt.ID BETWEEN 401 AND 500;
+WHERE qt.ID BETWEEN 1401 AND 1500;
