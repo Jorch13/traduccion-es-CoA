@@ -6,7 +6,7 @@ from datetime import datetime
 from pathlib import Path
 
 DEFAULT_CACHE = Path("./data/cache_traduccion_es.json")
-DEFAULT_REPORT = Path("./data/reporte_auditoria_teleports.md")
+DEFAULT_REPORT = Path("./reports/reporte_auditoria.md")
 
 BAD_CALQUES_RE = re.compile(
     r"\b("
