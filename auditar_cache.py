@@ -106,7 +106,18 @@ def find_doubles(
         zm = ZONE_PREFIX_RE.match(unescape_slashes(orig).strip())
         if zm:
             zone_norm = normalize_key(zm.group(1))
-            by_zone[zone_norm][trad.strip()].append(orig)
+            trad_norm = normalize_key(trad)
+            zonas_es = [
+                "cumbre de roca negra",
+                "las minas de la muerte",
+                "la masacre",
+                "gnomeregan",
+                "maraudon",
+                "nucleo de magma",
+                "mundo abierto",
+            ]
+            detectada = next((z for z in zonas_es if z in trad_norm), trad_norm)
+            by_zone[zone_norm][normalize_key(detectada)].append(orig)
 
     for nk, keys in by_norm_key.items():
         if len(keys) <= 1:

@@ -1,9 +1,9 @@
 # Reporte de Auditoría de Caché — Teleports / NPCs
 
-- **Fecha:** 2026-12-13 02:02:18
+- **Fecha:** 2026-12-13 02:15:05
 - **Archivo de caché:** `data\cache_traduccion_es.json`
-- **Total de entradas auditadas:** 5488
-- **Entradas marcadas:** 245
+- **Total de entradas auditadas:** 5485
+- **Entradas marcadas:** 217
 - **Entradas limpiadas en esta ejecución:** 0
 
 ## Resumen por motivo
@@ -11,13 +11,12 @@
 | Motivo | Cantidad |
 | --- | ---: |
 | `identica_al_original` | 109 |
-| `termino_ingles_sin_traducir` | 47 |
-| `zona_con_multiples_traducciones` | 46 |
-| `calco_o_traduccion_rara` | 33 |
+| `termino_ingles_sin_traducir` | 62 |
 | `frase_repetida_en_cadena` | 20 |
 | `palabra_repetida_seguida` | 19 |
-| `traduccion_duplicada` | 6 |
-| `clave_duplicada_normalizada` | 4 |
+| `calco_o_traduccion_rara` | 13 |
+| `zona_con_multiples_traducciones` | 9 |
+| `vacia` | 1 |
 
 ## Duplicados con traducción distinta (revisión prioritaria)
 
@@ -25,102 +24,25 @@ No se detectaron claves duplicadas con traducciones distintas.
 
 ## Hallazgos de cosas dobles
 
-### `clave_duplicada_normalizada` (2 grupos)
+### `zona_con_multiples_traducciones` (2 grupos)
 
 **Grupo 1:**
-- `Well now. it looks like yet another druid has successfully completed the Trial of the Lake! Well done. my young friend - well done.$BAs I've said. my name is Tajarri. It is my duty and my privilege to serve as a warden for Moonglade. and specifically this shrine. Keeper Remulos guides the Cenarion Circle in preservation of nature and balance. and his shrine serves as a lasting tribute to such. By using the bauble here. it serves as a nod to the importance of this place within the Circle.` -> *Bien ahora. Parece que otro druida ha completado con ?xito la Prueba del Lago! ?Buen trabajo, jovencito m?o! - ?bien hecho!$BComo he dicho antes, mi nombre es Tajarri. Es mi deber y privilegio servir como guardi?n de Moonglade, y espec?ficamente de este santuario. El Conservador Remulos gu?a el C?rculo Cenarion en la preservaci?n de la naturaleza y el equilibrio, y su santuario sirve como un tributo permanente a ello. Al usar el adorno aqu?, se rinde homenaje a la importancia de este lugar dentro del C?rculo.*
-- `Well now. it looks like yet another druid has successfully completed the Trial of the Lake! Well done. my young friend - well done.$BAs I've said, my name is Tajarri. It is my duty and my privilege to serve as a warden for Moonglade, and specifically this shrine. Keeper Remulos guides the Cenarion Circle in preservation of nature and balance, and his shrine serves as a lasting tribute to such. By using the bauble here, it serves as a nod to the importance of this place within the Circle.` -> *Bien ahora. Parece que otro druida ha completado con ?xito la Prueba del Lago! ?Buen trabajo, jovencito m?o! - ?bien hecho!$BComo he dicho antes, mi nombre es Tajarri. Es mi deber y privilegio servir como guardi?n de Moonglade, y espec?ficamente de este santuario. El Conservador Remulos gu?a el C?rculo Cenarion en la preservaci?n de la naturaleza y el equilibrio, y su santuario sirve como un tributo permanente a ello. Al usar el adorno aqu?, se rinde homenaje a la importancia de este lugar dentro del C?rculo.*
+- `Manastorm Moltencore Baron Gedon` -> *Bar?n Geddon ? N?cleo de Magma*
+- `Manastorm moltencore Golemagg The Incinerator` -> *Golemagg el Incinerador ? N?cleo de Magma*
+- `Manastorm Moltencore Magmadar` -> *Magmadar ? N?cleo de Magma*
+- `Manastorm moltencore Shazzrah` -> *Shazzrah ? N?cleo de Magma*
+- `Manastorm Moltencore Sulfuron Harbinger` -> *Presagista Sulfuron ? N?cleo de Magma*
 
 **Grupo 2:**
-- `Well now. it looks like yet another druid has successfully completed the Trial of the Lake! Well done. my young friend - well done.$B$BAs I've said. my name is Tajarri. It is my duty and my privilege to serve as a warden for Moonglade. and specifically this shrine. Keeper Remulos guides the Cenarion Circle in preservation of nature and balance. and his shrine serves as a lasting tribute to such. By using the bauble here. it serves as a nod to the importance of this place within the Circle.` -> *Bien ahora. Parece que otro druida ha completado con ?xito la Prueba del Lago! ?Buen trabajo, jovencito m?o! - ?bien hecho!$B$BComo he dicho antes, mi nombre es Tajarri. Es mi deber y privilegio servir como guardi?n de Moonglade, y espec?ficamente de este santuario. El Conservador Remulos gu?a el C?rculo Cenarion en la preservaci?n de la naturaleza y el equilibrio, y su santuario sirve como un tributo permanente a ello. Al usar el adorno aqu?, se rinde homenaje a la importancia de este lugar dentro del C?rculo.*
-- `Well now. it looks like yet another druid has successfully completed the Trial of the Lake! Well done. my young friend - well done.$B$BAs I've said, my name is Tajarri. It is my duty and my privilege to serve as a warden for Moonglade, and specifically this shrine. Keeper Remulos guides the Cenarion Circle in preservation of nature and balance, and his shrine serves as a lasting tribute to such. By using the bauble here, it serves as a nod to the importance of this place within the Circle.` -> *Bien ahora. Parece que otro druida ha completado con ?xito la Prueba del Lago! ?Buen trabajo, jovencito m?o! - ?bien hecho!$B$BComo he dicho antes, mi nombre es Tajarri. Es mi deber y privilegio servir como guardi?n de Moonglade, y espec?ficamente de este santuario. El Conservador Remulos gu?a el C?rculo Cenarion en la preservaci?n de la naturaleza y el equilibrio, y su santuario sirve como un tributo permanente a ello. Al usar el adorno aqu?, se rinde homenaje a la importancia de este lugar dentro del C?rculo.*
-
-### `traduccion_duplicada` (3 grupos)
-
-**Grupo 1:**
-- `Well now. it looks like yet another druid has successfully completed the Trial of the Lake! Well done. my young friend - well done.$BAs I've said. my name is Tajarri. It is my duty and my privilege to serve as a warden for Moonglade. and specifically this shrine. Keeper Remulos guides the Cenarion Circle in preservation of nature and balance. and his shrine serves as a lasting tribute to such. By using the bauble here. it serves as a nod to the importance of this place within the Circle.` -> *Bien ahora. Parece que otro druida ha completado con ?xito la Prueba del Lago! ?Buen trabajo, jovencito m?o! - ?bien hecho!$BComo he dicho antes, mi nombre es Tajarri. Es mi deber y privilegio servir como guardi?n de Moonglade, y espec?ficamente de este santuario. El Conservador Remulos gu?a el C?rculo Cenarion en la preservaci?n de la naturaleza y el equilibrio, y su santuario sirve como un tributo permanente a ello. Al usar el adorno aqu?, se rinde homenaje a la importancia de este lugar dentro del C?rculo.*
-- `Well now. it looks like yet another druid has successfully completed the Trial of the Lake! Well done. my young friend - well done.$BAs I've said, my name is Tajarri. It is my duty and my privilege to serve as a warden for Moonglade, and specifically this shrine. Keeper Remulos guides the Cenarion Circle in preservation of nature and balance, and his shrine serves as a lasting tribute to such. By using the bauble here, it serves as a nod to the importance of this place within the Circle.` -> *Bien ahora. Parece que otro druida ha completado con ?xito la Prueba del Lago! ?Buen trabajo, jovencito m?o! - ?bien hecho!$BComo he dicho antes, mi nombre es Tajarri. Es mi deber y privilegio servir como guardi?n de Moonglade, y espec?ficamente de este santuario. El Conservador Remulos gu?a el C?rculo Cenarion en la preservaci?n de la naturaleza y el equilibrio, y su santuario sirve como un tributo permanente a ello. Al usar el adorno aqu?, se rinde homenaje a la importancia de este lugar dentro del C?rculo.*
-
-**Grupo 2:**
-- `Well now. it looks like yet another druid has successfully completed the Trial of the Lake! Well done. my young friend - well done.$B$BAs I've said. my name is Tajarri. It is my duty and my privilege to serve as a warden for Moonglade. and specifically this shrine. Keeper Remulos guides the Cenarion Circle in preservation of nature and balance. and his shrine serves as a lasting tribute to such. By using the bauble here. it serves as a nod to the importance of this place within the Circle.` -> *Bien ahora. Parece que otro druida ha completado con ?xito la Prueba del Lago! ?Buen trabajo, jovencito m?o! - ?bien hecho!$B$BComo he dicho antes, mi nombre es Tajarri. Es mi deber y privilegio servir como guardi?n de Moonglade, y espec?ficamente de este santuario. El Conservador Remulos gu?a el C?rculo Cenarion en la preservaci?n de la naturaleza y el equilibrio, y su santuario sirve como un tributo permanente a ello. Al usar el adorno aqu?, se rinde homenaje a la importancia de este lugar dentro del C?rculo.*
-- `Well now. it looks like yet another druid has successfully completed the Trial of the Lake! Well done. my young friend - well done.$B$BAs I've said, my name is Tajarri. It is my duty and my privilege to serve as a warden for Moonglade, and specifically this shrine. Keeper Remulos guides the Cenarion Circle in preservation of nature and balance, and his shrine serves as a lasting tribute to such. By using the bauble here, it serves as a nod to the importance of this place within the Circle.` -> *Bien ahora. Parece que otro druida ha completado con ?xito la Prueba del Lago! ?Buen trabajo, jovencito m?o! - ?bien hecho!$B$BComo he dicho antes, mi nombre es Tajarri. Es mi deber y privilegio servir como guardi?n de Moonglade, y espec?ficamente de este santuario. El Conservador Remulos gu?a el C?rculo Cenarion en la preservaci?n de la naturaleza y el equilibrio, y su santuario sirve como un tributo permanente a ello. Al usar el adorno aqu?, se rinde homenaje a la importancia de este lugar dentro del C?rculo.*
-
-**Grupo 3:**
-- `$N, I have been following your progress with much delight.  You are most assuredly developing yourself into a valued protector of nature.$B$BThe time has come for you to learn more about one of the various animal aspects that Cenarius has blessed us with the ability to change into - one that affords you command and mastery of the water.  For this, you must travel to the village of Nighthaven in Moonglade and speak with Dendrite Starblaze of the Cenarion Circle there.  He will guide you further.` -> *$N, he seguido tus progresos con gran deleite. Sin duda te estás convirtiendo en un valioso protector de la naturaleza.$B$BHa llegado el momento de que aprendas más sobre uno de los diversos aspectos animales que Cenarius nos ha bendecido con la capacidad de adoptar: uno que te otorga el dominio y la maestría del agua. Para ello, debes viajar hasta la aldea de Claro de la Luna y hablar allí con Dendrite Llamaestelar del Círculo Cenarion. Él te guiará más allá.*
-- `$N, he estado siguiendo tu progreso con gran deleite. Sin duda te estás convirtiendo en un valioso protector de la naturaleza.$B$BHa llegado el momento de que aprendas más sobre uno de los distintos aspectos animales que Cenarius nos ha bendecido con la capacidad de adoptar: uno que te otorga control y dominio sobre el agua. Para ello, debes viajar a la aldea de Refugio del Bosque en Claro de la Luna y hablar con Dendrite Starblaze del Círculo Cenarion. Él te guiará más adelante.` -> *$N, he seguido tus progresos con gran deleite. Sin duda te estás convirtiendo en un valioso protector de la naturaleza.$B$BHa llegado el momento de que aprendas más sobre uno de los diversos aspectos animales que Cenarius nos ha bendecido con la capacidad de adoptar: uno que te otorga el dominio y la maestría del agua. Para ello, debes viajar hasta la aldea de Claro de la Luna y hablar allí con Dendrite Llamaestelar del Círculo Cenarion. Él te guiará más allá.*
-
-### `zona_con_multiples_traducciones` (8 grupos)
-
-**Grupo 1:**
-- `Manastorm Blackrock Spire Spirestone Butcher` -> *Carnicabeza Spire de la Nube de Mana*
-- `Manastorm Blackrock Spire The Beast` -> *La Bestia Spire de la Nube de Mana*
-- `Manastorm Blackrock Spire War Master Voone` -> *Maestro de Guerra Voone Spire de la Nube de Mana*
-
-**Grupo 2:**
-- `Manastorm Deadmines Captain Greenskin` -> *Capitán Greenskin Mina de los Muertos*
-- `Manastorm Deadmines Cookie` -> *Galleta Mina de los Muertos*
-- `Manastorm Deadmines Edwin Van Cleef` -> *Edwin Van Clee Mina de los Muertos*
-- `Manastorm Deadmines Gilnid` -> *Gilnid Mina de los Muertos*
-- `Manastorm Deadmines Mr Smite` -> *Sr. Golpe Mina de los Muertos*
-- `Manastorm Deadmines Rhahk'Zor` -> *Rhahk'Zor Mina de los Muertos*
-- `Manastorm Deadmines Sneed Shredder` -> *Sneed Destripador Mina de los Muertos*
-
-**Grupo 3:**
-- `Manastorm Dire Maul Guard Fengus` -> *Guardia Fengus Dire Fosa de la Mordaza*
-- `Manastorm Dire Maul Guard Mol'dar` -> *Guardia Mol'dar Dire Fosa de la Mordaza*
-- `Manastorm Dire Maul Guard Slip Kik` -> *Guardia Slip Kik Dire Fosa de la Mordaza*
-- `Manastorm Dire Maul Hydrospawn` -> *Hidroprogenio Fosa de la Mordaza*
-- `Manastorm Dire Maul Illyanna Ravenoak` -> *Illyanna Pluma de Ravenoak Fosa de la Mordaza*
-- `Manastorm Dire Maul Immol'thar` -> *Immol'thar Fosa de la Mordaza*
-- `Manastorm Dire Maul King Gordok` -> *Rey Gordok Fosa de la Mordaza*
-- `Manastorm Dire Maul Lethtendiris` -> *Lethtendiris Fosa de la Mordaza*
-- `Manastorm Dire Maul Lord Hel'nurath` -> *Señor Hel'nurath Fosa de la Mordaza*
-- `Manastorm Dire Maul Magister Kalendris` -> *Maestro Kalendris Fosa de la Mordaza*
-- `Manastorm Dire Maul Zeavrim Thornhoof` -> *Zeavrim Cascospinoso Fosa de la Mordaza*
-
-**Grupo 4:**
-- `Manastorm Gnomeregan Crowd Pummeler` -> *Pululador de Multitudes Gnomerengán*
-- `Manastorm Gnomeregan Electrocutioner 6000` -> *Electrocutor 6000 Gnomerengán*
-- `Manastorm Gnomeregan Mekgineer Thermaplugg` -> *Manastorm Gnomerégeno Mekgineer Thermaplugg*
-- `Manastorm Gnomeregan Viscous Fallout` -> *Manastorm Gnomerégeno Viscoso Efluvio*
-
-**Grupo 5:**
-- `Manastorm Maraudon Celebrasthe Cursed` -> *Manastorm Maraudón Celebrael Maldito*
-- `Manastorm Maraudon Landslide` -> *Manastorm Maraudón Deslizamiento*
-- `Manastorm Maraudon Lord Vylentongue` -> *Manastorm Maraudón Señor Vylelengua*
-- `Manastorm Maraudon Meshlok The Harvester` -> *Manastorm Maraudón Meshlok El Recogedor*
-- `Manastorm Maraudon Noxxion` -> *Manastorm Maraudón Noxxión*
-- `Manastorm Maraudon Princess` -> *Manastorm Maraudón Princesa*
-- `Manastorm Maraudon Razorlash` -> *Manastorm Maraudón Cuchillada*
-- `Manastorm Maraudon Tinkerer Gizlock` -> *Manastorm Maraudón Trepiede Gizlock*
-
-**Grupo 6:**
-- `Manastorm Moltencore Baron Gedon` -> *Manastorm Core Vientre Ardiente Conde Gedon*
-- `Manastorm moltencore Golemagg The Incinerator` -> *Manastorm Core Vientre Ardiente Golemagg El Incinerador*
-- `Manastorm Moltencore Magmadar` -> *Manastorm Core Vientre Ardiente Magmadar*
-- `Manastorm moltencore Shazzrah` -> *Manastorm Core Vientre Ardiente Shazzrah*
-- `Manastorm Moltencore Sulfuron Harbinger` -> *Manastorm Core Vientre Ardiente Proclamador Sulfuron*
-
-**Grupo 7:**
-- `Manastorm Molten Core Garr` -> *Manastorm Core Vientre Ardiente Garr*
-- `Manastorm Molten Core Gehennas` -> *Manastorm Core Vientre Ardiente Gehennas*
-- `Manastorm Molten Core Lord Ragnaros` -> *Manastorm Core Vientre Ardiente Señor Ragnaros*
-- `Manastorm Molten Core Lucifron` -> *Manastorm Core Vientre Ardiente Lucifron*
-
-**Grupo 8:**
-- `Manastorm Open World Andre Firebeard` -> *Manastorm Mundo Abierto Andre Barba de Fuego*
-- `Manastorm Open World Grolthe Destroyer` -> *Manastorm Mundo Abierto Grolthe Destructor*
-- `Manastorm Open World Lady Sevine` -> *Manastorm Mundo Abierto Señora Sevine*
-- `Manastorm Open World Marisadu'Paige` -> *Manastorm Mundo Abierto Marisadu'Paige*
+- `Manastorm Molten Core Garr` -> *Garr ? N?cleo de Magma*
+- `Manastorm Molten Core Gehennas` -> *Gehennas ? N?cleo de Magma*
+- `Manastorm Molten Core Lord Ragnaros` -> *Lord Ragnaros ? N?cleo de Magma*
+- `Manastorm Molten Core Lucifron` -> *Lucifron ? N?cleo de Magma*
 
 ## Detalle de entradas marcadas
 
 - **The Blackrock orcs have travelled from the Burning Steppes and claimed Stonewatch Keep to the north.  From there they maraud the areas north of Lakeshire and keep its citizens in town, penned like cattle.$BHelp rid Lakeshire of this menace.  Kill these Blackrock orcs and bring me ten of their Battleworn Axes as proof.$BAnd although Blackrocks threaten us from the north, we've received reports of more in the southeastern pocket of Redridge.  If you find any there, then they too should be hunted.** (`termino_ingles_sin_traducir`)
   - Traducción actual: `Los orcos de Blackrock han viajado desde las Estepas Ardientes y han reclamado la Torre de Piedra al norte. Desde allí, saquean las áreas al norte de Lakeshire y mantienen a sus ciudadanos en el pueblo, encerrados como ganado.$BAyúdame a liberar Lakeshire de esta amenaza. Mata a estos orcos de Blackrock y tráeme diez de sus Hachas Usadas en el Combate como prueba.$BY aunque los Blackrock nos amenazan desde el norte, hemos recibido informes de más orcos en el bolsillo sureste de Redridge. Si encuentras alguno allí, también deben ser cazados.`
-- **Well now. it looks like yet another druid has successfully completed the Trial of the Lake! Well done. my young friend - well done.$BAs I've said. my name is Tajarri. It is my duty and my privilege to serve as a warden for Moonglade. and specifically this shrine. Keeper Remulos guides the Cenarion Circle in preservation of nature and balance. and his shrine serves as a lasting tribute to such. By using the bauble here. it serves as a nod to the importance of this place within the Circle.** (`clave_duplicada_normalizada`, `traduccion_duplicada`)
-  - Traducción actual: `Bien ahora. Parece que otro druida ha completado con ?xito la Prueba del Lago! ?Buen trabajo, jovencito m?o! - ?bien hecho!$BComo he dicho antes, mi nombre es Tajarri. Es mi deber y privilegio servir como guardi?n de Moonglade, y espec?ficamente de este santuario. El Conservador Remulos gu?a el C?rculo Cenarion en la preservaci?n de la naturaleza y el equilibrio, y su santuario sirve como un tributo permanente a ello. Al usar el adorno aqu?, se rinde homenaje a la importancia de este lugar dentro del C?rculo.`
-- **Well now. it looks like yet another druid has successfully completed the Trial of the Lake! Well done. my young friend - well done.$BAs I've said, my name is Tajarri. It is my duty and my privilege to serve as a warden for Moonglade, and specifically this shrine. Keeper Remulos guides the Cenarion Circle in preservation of nature and balance, and his shrine serves as a lasting tribute to such. By using the bauble here, it serves as a nod to the importance of this place within the Circle.** (`clave_duplicada_normalizada`, `traduccion_duplicada`)
-  - Traducción actual: `Bien ahora. Parece que otro druida ha completado con ?xito la Prueba del Lago! ?Buen trabajo, jovencito m?o! - ?bien hecho!$BComo he dicho antes, mi nombre es Tajarri. Es mi deber y privilegio servir como guardi?n de Moonglade, y espec?ficamente de este santuario. El Conservador Remulos gu?a el C?rculo Cenarion en la preservaci?n de la naturaleza y el equilibrio, y su santuario sirve como un tributo permanente a ello. Al usar el adorno aqu?, se rinde homenaje a la importancia de este lugar dentro del C?rculo.`
 - **Hiccup! Ho Ho!** (`palabra_repetida_seguida`)
   - Traducción actual: `¡Ayayay! Hu hu!`
 - **Hiccup! Ho ho!** (`palabra_repetida_seguida`)
@@ -161,10 +83,8 @@ $BGath'Ilzogg es extremadamente peligroso. Se dice que se encuentra oculto en la
   - Traducción actual: `Perdí mi collar y creo que ese bribón Billy Maclure se lo llevó! Normalmente anda zumbando como una ratona por los viñedos Maclure a este este de aquí. $B$BDevuélveme mi collar, y calentará el corazón de una vieja viuda.`
 - **Take shard. Take shard and give life.$B$BGive life and understand. Understand water is life... corruption stops life.$B$BYou protect and give life with water's power.** (`frase_repetida_en_cadena`)
   - Traducción actual: `Recoge la fragmento. Recoge la fragmento y da vida.$B$BDa vida y entiende. Entiende que el agua es vida... la corrupción detiene la vida.$B$BTe proteges y das vida con el poder del agua.`
-- **Well now. it looks like yet another druid has successfully completed the Trial of the Lake! Well done. my young friend - well done.$B$BAs I've said. my name is Tajarri. It is my duty and my privilege to serve as a warden for Moonglade. and specifically this shrine. Keeper Remulos guides the Cenarion Circle in preservation of nature and balance. and his shrine serves as a lasting tribute to such. By using the bauble here. it serves as a nod to the importance of this place within the Circle.** (`clave_duplicada_normalizada`, `traduccion_duplicada`)
-  - Traducción actual: `Bien ahora. Parece que otro druida ha completado con ?xito la Prueba del Lago! ?Buen trabajo, jovencito m?o! - ?bien hecho!$B$BComo he dicho antes, mi nombre es Tajarri. Es mi deber y privilegio servir como guardi?n de Moonglade, y espec?ficamente de este santuario. El Conservador Remulos gu?a el C?rculo Cenarion en la preservaci?n de la naturaleza y el equilibrio, y su santuario sirve como un tributo permanente a ello. Al usar el adorno aqu?, se rinde homenaje a la importancia de este lugar dentro del C?rculo.`
-- **Well now. it looks like yet another druid has successfully completed the Trial of the Lake! Well done. my young friend - well done.$B$BAs I've said, my name is Tajarri. It is my duty and my privilege to serve as a warden for Moonglade, and specifically this shrine. Keeper Remulos guides the Cenarion Circle in preservation of nature and balance, and his shrine serves as a lasting tribute to such. By using the bauble here, it serves as a nod to the importance of this place within the Circle.** (`clave_duplicada_normalizada`, `traduccion_duplicada`)
-  - Traducción actual: `Bien ahora. Parece que otro druida ha completado con ?xito la Prueba del Lago! ?Buen trabajo, jovencito m?o! - ?bien hecho!$B$BComo he dicho antes, mi nombre es Tajarri. Es mi deber y privilegio servir como guardi?n de Moonglade, y espec?ficamente de este santuario. El Conservador Remulos gu?a el C?rculo Cenarion en la preservaci?n de la naturaleza y el equilibrio, y su santuario sirve como un tributo permanente a ello. Al usar el adorno aqu?, se rinde homenaje a la importancia de este lugar dentro del C?rculo.`
+- **El Conservador Remulos gu?a el C?rculo Cenarion en la preservaci?n de la naturaleza y el equilibrio, y su santuario sirve como un tributo permanente a ello. Al usar el adorno aqu?, se rinde homenaje a la importancia de este lugar dentro del C?rculo.** (`vacia`)
+  - Traducción actual: ``
 - **Take this note to Ello Ebonlocke, the Mayor of Darkshire.$B$BHe and I are old friends...and when he reads it and discovers what you did for me...I'm sure he'll be just as happy as I am!  Hahahaha!** (`termino_ingles_sin_traducir`)
   - Traducción actual: `Entrégale este mensaje a lord Ebonlocke, el alcalde de Villa Oscura.$B$BÉl y yo somos viejos conocidos... y cuando lea esto y sepa lo que has hecho por mí... ¡estoy seguro de que se pondrá tan contento como yo! ¡Jajajaja!`
 - **We were deep in a vast mine in Westfall, hidden beneath a barn in Moonbrook. No clue where these stinkin' thieving types came from. Anyway, the mine tunnel collapsed on us. I got out but the others... well... the others haven't been heard from.$b$bYou look like you might have better luck in there. If you could look for my brother, I'd be thankful.  He always carried his Explorers' League Badge. If you can't find him, that badge would at least give me some peace of mind.** (`palabra_repetida_seguida`)
@@ -195,8 +115,6 @@ $BGath'Ilzogg es extremadamente peligroso. Se dice que se encuentra oculto en la
   - Traducción actual: `Es bueno verte,$N. He oído que Lord Gregor Lescovar fue encontrado muerto hace poco.$b$bParece que has sido exitoso en tu misión. Tengo gratitud hacia ti por haberme salvado a mí y a muchos otros de la venganza de VanCleef.`
 - **I hear Lord Wishock enjoyed his beverage.  $b$bYou have served us well, $N.  The Warlocks of Stormwind will be able to practice our ways without disturbance, thanks to you.  For your efforts, I have prepared a special gift for you.  Speak with my servant, Zggi, and claim your reward.** (`termino_ingles_sin_traducir`)
   - Traducción actual: `Oigo que Lord Wishock disfrutó de su bebida.$b$bHas servido bien,$N. Los Warlocks de Ventormenta podrán practicar nuestras artes sin molestias gracias a ti. Como recompensa por tus esfuerzos, he preparado un regalo especial para ti. Habla con mi sirviente, Zggi, y reclama tu recompensa.`
-- **$N, I have been following your progress with much delight.  You are most assuredly developing yourself into a valued protector of nature.$B$BThe time has come for you to learn more about one of the various animal aspects that Cenarius has blessed us with the ability to change into - one that affords you command and mastery of the water.  For this, you must travel to the village of Nighthaven in Moonglade and speak with Dendrite Starblaze of the Cenarion Circle there.  He will guide you further.** (`traduccion_duplicada`)
-  - Traducción actual: `$N, he seguido tus progresos con gran deleite. Sin duda te estás convirtiendo en un valioso protector de la naturaleza.$B$BHa llegado el momento de que aprendas más sobre uno de los diversos aspectos animales que Cenarius nos ha bendecido con la capacidad de adoptar: uno que te otorga el dominio y la maestría del agua. Para ello, debes viajar hasta la aldea de Claro de la Luna y hablar allí con Dendrite Llamaestelar del Círculo Cenarion. Él te guiará más allá.`
 - **I never thought the day would come when I'd leave the farm.  But the fields are overrun with thieves and it's far too dangerous for us here now.  As soon as Farmer Furlbrow gets the wagon fixed, we'll be on our way.  $b $bMaybe you could do me a favor?  Let me scribble down my recipe for Westfall stew.  Please take it to Salma Saldean over on the farm yonder.  The Saldean's farm is just beyond the fork in the road.** (`frase_repetida_en_cadena`)
   - Traducción actual: `Nunca pensé que llegaría el día en que abandonaría la granja. Pero los campos están plagados de ladrones y ahora es demasiado peligroso para nosotros quedarnos aquí. Tan pronto como el granjero Furlbrow arregle la carreta, nos pondremos en marcha. $b$b¿Quizás puedas hacerme un favor? Déjame anotar mi receta de estofado de los Páramos de Poniente. Por favor, llévasela a Salma Saldean, allá por la granja. La granja de los Saldean está justo más allá del cruce del camino.`
 - **Hello, $ggood sir:my lady;!  Do you have a moment?$B$BMy brother and I run an apothecary in Stormwind, and I'm here to gather large candles for their wax.  Can you help me?$B$BYou can get large candles from kobolds, and I hear rumors that kobolds are infesting the Elwynn mines ... the Fargodeep mine to the south and Jasperlode Mine to the east.  I suggest looking for candles in one of those places.** (`termino_ingles_sin_traducir`)
@@ -223,8 +141,6 @@ $BGath'Ilzogg es extremadamente peligroso. Se dice que se encuentra oculto en la
   - Traducción actual: `Jajaja! Bien hecho en efecto.$b$b¿Quién habría podido adivinar que yo, Zenn Follinudo, tendría un$Rpara hacer mis voluntades? ¡Seguramente no yo misma! Pero así son las cosas... este mundo amado nuestro está lleno de sorpresas.$b$b¡Bravo por los ingenuos y crédulos!`
 - **Me and some other warriors were sent by the Warchief to retrieve an object from Durnholde and to investigate this so-called Syndicate.$b$bWe went to Durnholde to take a look around, but we were taken by surprise by a large number of the humans. We fought bravely, but their sheer numbers were enough to defeat us. They took a few of us captive, but I was able to escape.$b$bDurnholde is just southeast of here, across the river. Drull and Tog'thar are being held there, you must go and rescue them.** (`termino_ingles_sin_traducir`)
   - Traducción actual: `Yo y algunos otros guerreros fuimos enviados por el Warchief para recuperar un objeto de Durnholde y investigar a esta supuesta Syndicate.$b$bNos dirigimos a Durnholde con la intención de echar un vistazo, pero nos sorprendieron por sorpresa por parte de una gran cantidad de humanos. Luchamos valientemente, pero sus números eran demasiado para nosotros. Capturaron a algunos de nosotros, pero logré escapar.$b$bDurnholde está justo sureste de aquí, al otro lado del río. Drull y Tog'thar están siendo retenidos allí, debes ir a rescatarlos.`
-- **$N, he estado siguiendo tu progreso con gran deleite. Sin duda te estás convirtiendo en un valioso protector de la naturaleza.$B$BHa llegado el momento de que aprendas más sobre uno de los distintos aspectos animales que Cenarius nos ha bendecido con la capacidad de adoptar: uno que te otorga control y dominio sobre el agua. Para ello, debes viajar a la aldea de Refugio del Bosque en Claro de la Luna y hablar con Dendrite Starblaze del Círculo Cenarion. Él te guiará más adelante.** (`traduccion_duplicada`)
-  - Traducción actual: `$N, he seguido tus progresos con gran deleite. Sin duda te estás convirtiendo en un valioso protector de la naturaleza.$B$BHa llegado el momento de que aprendas más sobre uno de los diversos aspectos animales que Cenarius nos ha bendecido con la capacidad de adoptar: uno que te otorga el dominio y la maestría del agua. Para ello, debes viajar hasta la aldea de Claro de la Luna y hablar allí con Dendrite Llamaestelar del Círculo Cenarion. Él te guiará más allá.`
 - **Ah, nothing like the smell of fresh blood in the foothills!$b$bNow we'll mix in a touch of this and a little of that and let the real fun begin!  What I have created with this blood, I like to call an Elixir of Pain.  If my calculations are correct this concoction could be the start of something very beautiful for Lady Sylvanas.  But what we need is a test.$b$bTake this elixir out to the northern farm in Hillsbrad Fields to the southwest.  Let's see how Farmer Ray's little dog Stanley likes this "treat."** (`termino_ingles_sin_traducir`)
   - Traducción actual: `Ah, nada como el olor del fresco rocío en los pies de las colinas!$b$bAhora mezclaremos un poco de esto y un poquito de aquello y veremos cómo empieza la verdadera diversión! Lo que he creado con esta sangre lo llamo Elixir de Dolor. Si mis cálculos son correctos, esta preparación podría ser el comienzo de algo muy hermoso para Lady Sylvanas. Pero lo que necesitamos es un test.$b$bLlévate este brebaje al granero del norte en los Campos de Hilversud, hacia el suroeste. Vamos a ver cómo le gusta a la pequeña perro Stanley, el "regalo" de Farmer Ray.`
 - **Thank you, $N. I led the expedition from Durotar under the Warchief's orders, but as you can see, our plans went somewhat awry. They have held me captive here in this town, forcing me to work, hauling burdens, digging...$b$bWhat I have suffered is unimportant, however. There is important information you must deliver to whomever is leading our group now.** (`termino_ingles_sin_traducir`)
@@ -361,104 +277,58 @@ $BGath'Ilzogg es extremadamente peligroso. Se dice que se encuentra oculto en la
   - Traducción actual: `Kaldros PVE`
 - **Malaka Jin** (`identica_al_original`)
   - Traducción actual: `Malaka Jin`
-- **Manastorm Blackrock Spire Spirestone Butcher** (`calco_o_traduccion_rara`, `zona_con_multiples_traducciones`)
-  - Traducción actual: `Carnicabeza Spire de la Nube de Mana`
-- **Manastorm Blackrock Spire The Beast** (`calco_o_traduccion_rara`, `zona_con_multiples_traducciones`)
-  - Traducción actual: `La Bestia Spire de la Nube de Mana`
 - **Manastorm Black Rock Spire Warchief Rend Blackhand** (`calco_o_traduccion_rara`)
   - Traducción actual: `Cacique Rend Cuchillablack Spire de la Nube de Mana`
-- **Manastorm Blackrock Spire War Master Voone** (`calco_o_traduccion_rara`, `zona_con_multiples_traducciones`)
-  - Traducción actual: `Maestro de Guerra Voone Spire de la Nube de Mana`
-- **Manastorm Deadmines Captain Greenskin** (`zona_con_multiples_traducciones`)
-  - Traducción actual: `Capitán Greenskin Mina de los Muertos`
-- **Manastorm Deadmines Cookie** (`zona_con_multiples_traducciones`)
-  - Traducción actual: `Galleta Mina de los Muertos`
-- **Manastorm Deadmines Edwin Van Cleef** (`zona_con_multiples_traducciones`)
-  - Traducción actual: `Edwin Van Clee Mina de los Muertos`
-- **Manastorm Deadmines Gilnid** (`zona_con_multiples_traducciones`)
-  - Traducción actual: `Gilnid Mina de los Muertos`
-- **Manastorm Deadmines Mr Smite** (`zona_con_multiples_traducciones`)
-  - Traducción actual: `Sr. Golpe Mina de los Muertos`
-- **Manastorm Deadmines Rhahk'Zor** (`zona_con_multiples_traducciones`)
-  - Traducción actual: `Rhahk'Zor Mina de los Muertos`
-- **Manastorm Deadmines Sneed Shredder** (`zona_con_multiples_traducciones`)
-  - Traducción actual: `Sneed Destripador Mina de los Muertos`
 - **Manastorm Diremaul Captain Krom Crush** (`calco_o_traduccion_rara`)
   - Traducción actual: `Capitán Krom Destroza Dire Fosa de la Mordaza`
-- **Manastorm Dire Maul Guard Fengus** (`calco_o_traduccion_rara`, `zona_con_multiples_traducciones`)
-  - Traducción actual: `Guardia Fengus Dire Fosa de la Mordaza`
-- **Manastorm Dire Maul Guard Mol'dar** (`calco_o_traduccion_rara`, `zona_con_multiples_traducciones`)
-  - Traducción actual: `Guardia Mol'dar Dire Fosa de la Mordaza`
-- **Manastorm Dire Maul Guard Slip Kik** (`calco_o_traduccion_rara`, `zona_con_multiples_traducciones`)
-  - Traducción actual: `Guardia Slip Kik Dire Fosa de la Mordaza`
-- **Manastorm Dire Maul Hydrospawn** (`zona_con_multiples_traducciones`)
-  - Traducción actual: `Hidroprogenio Fosa de la Mordaza`
-- **Manastorm Dire Maul Illyanna Ravenoak** (`zona_con_multiples_traducciones`)
-  - Traducción actual: `Illyanna Pluma de Ravenoak Fosa de la Mordaza`
-- **Manastorm Dire Maul Immol'thar** (`zona_con_multiples_traducciones`)
-  - Traducción actual: `Immol'thar Fosa de la Mordaza`
-- **Manastorm Dire Maul King Gordok** (`zona_con_multiples_traducciones`)
-  - Traducción actual: `Rey Gordok Fosa de la Mordaza`
-- **Manastorm Dire Maul Lethtendiris** (`zona_con_multiples_traducciones`)
-  - Traducción actual: `Lethtendiris Fosa de la Mordaza`
-- **Manastorm Dire Maul Lord Hel'nurath** (`zona_con_multiples_traducciones`)
-  - Traducción actual: `Señor Hel'nurath Fosa de la Mordaza`
-- **Manastorm Dire Maul Magister Kalendris** (`zona_con_multiples_traducciones`)
-  - Traducción actual: `Maestro Kalendris Fosa de la Mordaza`
-- **Manastorm Dire Maul Zeavrim Thornhoof** (`calco_o_traduccion_rara`, `zona_con_multiples_traducciones`)
-  - Traducción actual: `Zeavrim Cascospinoso Fosa de la Mordaza`
-- **Manastorm Gnomeregan Crowd Pummeler** (`calco_o_traduccion_rara`, `zona_con_multiples_traducciones`)
-  - Traducción actual: `Pululador de Multitudes Gnomerengán`
-- **Manastorm Gnomeregan Electrocutioner 6000** (`calco_o_traduccion_rara`, `zona_con_multiples_traducciones`)
-  - Traducción actual: `Electrocutor 6000 Gnomerengán`
-- **Manastorm Gnomeregan Mekgineer Thermaplugg** (`calco_o_traduccion_rara`, `zona_con_multiples_traducciones`)
-  - Traducción actual: `Manastorm Gnomerégeno Mekgineer Thermaplugg`
-- **Manastorm Gnomeregan Viscous Fallout** (`calco_o_traduccion_rara`, `zona_con_multiples_traducciones`)
-  - Traducción actual: `Manastorm Gnomerégeno Viscoso Efluvio`
-- **Manastorm Maraudon Celebrasthe Cursed** (`calco_o_traduccion_rara`, `zona_con_multiples_traducciones`)
-  - Traducción actual: `Manastorm Maraudón Celebrael Maldito`
-- **Manastorm Maraudon Landslide** (`calco_o_traduccion_rara`, `zona_con_multiples_traducciones`)
-  - Traducción actual: `Manastorm Maraudón Deslizamiento`
-- **Manastorm Maraudon Lord Vylentongue** (`calco_o_traduccion_rara`, `zona_con_multiples_traducciones`)
-  - Traducción actual: `Manastorm Maraudón Señor Vylelengua`
-- **Manastorm Maraudon Meshlok The Harvester** (`calco_o_traduccion_rara`, `zona_con_multiples_traducciones`)
-  - Traducción actual: `Manastorm Maraudón Meshlok El Recogedor`
-- **Manastorm Maraudon Noxxion** (`calco_o_traduccion_rara`, `zona_con_multiples_traducciones`)
-  - Traducción actual: `Manastorm Maraudón Noxxión`
-- **Manastorm Maraudon Princess** (`calco_o_traduccion_rara`, `zona_con_multiples_traducciones`)
-  - Traducción actual: `Manastorm Maraudón Princesa`
-- **Manastorm Maraudon Razorlash** (`calco_o_traduccion_rara`, `zona_con_multiples_traducciones`)
-  - Traducción actual: `Manastorm Maraudón Cuchillada`
-- **Manastorm Maraudon Tinkerer Gizlock** (`calco_o_traduccion_rara`, `zona_con_multiples_traducciones`)
-  - Traducción actual: `Manastorm Maraudón Trepiede Gizlock`
-- **Manastorm Moltencore Baron Gedon** (`calco_o_traduccion_rara`, `zona_con_multiples_traducciones`)
-  - Traducción actual: `Manastorm Core Vientre Ardiente Conde Gedon`
-- **Manastorm Molten Core Garr** (`calco_o_traduccion_rara`, `zona_con_multiples_traducciones`)
-  - Traducción actual: `Manastorm Core Vientre Ardiente Garr`
-- **Manastorm Molten Core Gehennas** (`calco_o_traduccion_rara`, `zona_con_multiples_traducciones`)
-  - Traducción actual: `Manastorm Core Vientre Ardiente Gehennas`
-- **Manastorm moltencore Golemagg The Incinerator** (`calco_o_traduccion_rara`, `zona_con_multiples_traducciones`)
-  - Traducción actual: `Manastorm Core Vientre Ardiente Golemagg El Incinerador`
-- **Manastorm Molten Core Lord Ragnaros** (`calco_o_traduccion_rara`, `zona_con_multiples_traducciones`)
-  - Traducción actual: `Manastorm Core Vientre Ardiente Señor Ragnaros`
-- **Manastorm Molten Core Lucifron** (`calco_o_traduccion_rara`, `zona_con_multiples_traducciones`)
-  - Traducción actual: `Manastorm Core Vientre Ardiente Lucifron`
-- **Manastorm Moltencore Magmadar** (`calco_o_traduccion_rara`, `zona_con_multiples_traducciones`)
-  - Traducción actual: `Manastorm Core Vientre Ardiente Magmadar`
-- **Manastorm moltencore Shazzrah** (`calco_o_traduccion_rara`, `zona_con_multiples_traducciones`)
-  - Traducción actual: `Manastorm Core Vientre Ardiente Shazzrah`
-- **Manastorm Moltencore Sulfuron Harbinger** (`calco_o_traduccion_rara`, `zona_con_multiples_traducciones`)
-  - Traducción actual: `Manastorm Core Vientre Ardiente Proclamador Sulfuron`
+- **Manastorm Dire Maul Lord Hel'nurath** (`termino_ingles_sin_traducir`)
+  - Traducción actual: `Lord Hel'nurath ? La Masacre`
+- **Manastorm Gnomeregan Crowd Pummeler** (`termino_ingles_sin_traducir`)
+  - Traducción actual: `Aporreador de Multitudes ? Gnomeregan`
+- **Manastorm Gnomeregan Electrocutioner 6000** (`termino_ingles_sin_traducir`)
+  - Traducción actual: `Electrocutor 6000 ? Gnomeregan`
+- **Manastorm Gnomeregan Mekgineer Thermaplugg** (`termino_ingles_sin_traducir`)
+  - Traducción actual: `Mekgineer Thermaplugg ? Gnomeregan`
+- **Manastorm Gnomeregan Viscous Fallout** (`termino_ingles_sin_traducir`)
+  - Traducción actual: `Radiaci?n Viscosa ? Gnomeregan`
+- **Manastorm Maraudon Celebrasthe Cursed** (`calco_o_traduccion_rara`, `termino_ingles_sin_traducir`)
+  - Traducción actual: `Celebr?s el Maldito ? Maraudon`
+- **Manastorm Maraudon Landslide** (`calco_o_traduccion_rara`, `termino_ingles_sin_traducir`)
+  - Traducción actual: `Derrumbamiento ? Maraudon`
+- **Manastorm Maraudon Lord Vylentongue** (`calco_o_traduccion_rara`, `termino_ingles_sin_traducir`)
+  - Traducción actual: `Lord Lenguavil ? Maraudon`
+- **Manastorm Maraudon Meshlok The Harvester** (`calco_o_traduccion_rara`, `termino_ingles_sin_traducir`)
+  - Traducción actual: `Meshlok el Cosechador ? Maraudon`
+- **Manastorm Maraudon Noxxion** (`calco_o_traduccion_rara`, `termino_ingles_sin_traducir`)
+  - Traducción actual: `Noxxion ? Maraudon`
+- **Manastorm Maraudon Princess** (`calco_o_traduccion_rara`, `termino_ingles_sin_traducir`)
+  - Traducción actual: `Princesa Theradras ? Maraudon`
+- **Manastorm Maraudon Razorlash** (`calco_o_traduccion_rara`, `termino_ingles_sin_traducir`)
+  - Traducción actual: `Azotadora ? Maraudon`
+- **Manastorm Maraudon Tinkerer Gizlock** (`calco_o_traduccion_rara`, `termino_ingles_sin_traducir`)
+  - Traducción actual: `Manitas Gizlock ? Maraudon`
+- **Manastorm Moltencore Baron Gedon** (`zona_con_multiples_traducciones`)
+  - Traducción actual: `Bar?n Geddon ? N?cleo de Magma`
+- **Manastorm Molten Core Garr** (`zona_con_multiples_traducciones`)
+  - Traducción actual: `Garr ? N?cleo de Magma`
+- **Manastorm Molten Core Gehennas** (`zona_con_multiples_traducciones`)
+  - Traducción actual: `Gehennas ? N?cleo de Magma`
+- **Manastorm moltencore Golemagg The Incinerator** (`zona_con_multiples_traducciones`)
+  - Traducción actual: `Golemagg el Incinerador ? N?cleo de Magma`
+- **Manastorm Molten Core Lord Ragnaros** (`termino_ingles_sin_traducir`, `zona_con_multiples_traducciones`)
+  - Traducción actual: `Lord Ragnaros ? N?cleo de Magma`
+- **Manastorm Molten Core Lucifron** (`zona_con_multiples_traducciones`)
+  - Traducción actual: `Lucifron ? N?cleo de Magma`
+- **Manastorm Moltencore Magmadar** (`zona_con_multiples_traducciones`)
+  - Traducción actual: `Magmadar ? N?cleo de Magma`
+- **Manastorm moltencore Shazzrah** (`zona_con_multiples_traducciones`)
+  - Traducción actual: `Shazzrah ? N?cleo de Magma`
+- **Manastorm Moltencore Sulfuron Harbinger** (`zona_con_multiples_traducciones`)
+  - Traducción actual: `Presagista Sulfuron ? N?cleo de Magma`
 - **Manastorm onyxia Lair Onyxia** (`termino_ingles_sin_traducir`, `palabra_repetida_seguida`)
   - Traducción actual: `Manastorm Morada de Onyxia Onyxia`
-- **Manastorm Open World Andre Firebeard** (`zona_con_multiples_traducciones`)
-  - Traducción actual: `Manastorm Mundo Abierto Andre Barba de Fuego`
-- **Manastorm Open World Grolthe Destroyer** (`zona_con_multiples_traducciones`)
-  - Traducción actual: `Manastorm Mundo Abierto Grolthe Destructor`
-- **Manastorm Open World Lady Sevine** (`zona_con_multiples_traducciones`)
-  - Traducción actual: `Manastorm Mundo Abierto Señora Sevine`
-- **Manastorm Open World Marisadu'Paige** (`zona_con_multiples_traducciones`)
-  - Traducción actual: `Manastorm Mundo Abierto Marisadu'Paige`
+- **Manastorm Open World Lady Sevine** (`termino_ingles_sin_traducir`)
+  - Traducción actual: `Lady Sevine ? Mundo Abierto`
 - **Manastorm uldaman Grimlok** (`identica_al_original`)
   - Traducción actual: `Manastorm Uldaman Grimlok`
 - **Maraudon** (`calco_o_traduccion_rara`, `termino_ingles_sin_traducir`)
