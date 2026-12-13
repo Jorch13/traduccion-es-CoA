@@ -1,22 +1,21 @@
 # Reporte de Auditoría de Caché — Teleports / NPCs
 
-- **Fecha:** 2026-12-13 02:15:05
+- **Fecha:** 2026-12-13 02:28:50
 - **Archivo de caché:** `data\cache_traduccion_es.json`
 - **Total de entradas auditadas:** 5485
-- **Entradas marcadas:** 217
+- **Entradas marcadas:** 183
 - **Entradas limpiadas en esta ejecución:** 0
 
 ## Resumen por motivo
 
 | Motivo | Cantidad |
 | --- | ---: |
-| `identica_al_original` | 109 |
-| `termino_ingles_sin_traducir` | 62 |
+| `identica_al_original` | 86 |
+| `termino_ingles_sin_traducir` | 54 |
 | `frase_repetida_en_cadena` | 20 |
-| `palabra_repetida_seguida` | 19 |
+| `palabra_repetida_seguida` | 17 |
 | `calco_o_traduccion_rara` | 13 |
 | `zona_con_multiples_traducciones` | 9 |
-| `vacia` | 1 |
 
 ## Duplicados con traducción distinta (revisión prioritaria)
 
@@ -24,67 +23,51 @@ No se detectaron claves duplicadas con traducciones distintas.
 
 ## Hallazgos de cosas dobles
 
-### `zona_con_multiples_traducciones` (2 grupos)
+### `zona_con_multiples_traducciones` (1 grupos)
 
 **Grupo 1:**
-- `Manastorm Moltencore Baron Gedon` -> *Bar?n Geddon ? N?cleo de Magma*
-- `Manastorm moltencore Golemagg The Incinerator` -> *Golemagg el Incinerador ? N?cleo de Magma*
-- `Manastorm Moltencore Magmadar` -> *Magmadar ? N?cleo de Magma*
-- `Manastorm moltencore Shazzrah` -> *Shazzrah ? N?cleo de Magma*
-- `Manastorm Moltencore Sulfuron Harbinger` -> *Presagista Sulfuron ? N?cleo de Magma*
-
-**Grupo 2:**
-- `Manastorm Molten Core Garr` -> *Garr ? N?cleo de Magma*
-- `Manastorm Molten Core Gehennas` -> *Gehennas ? N?cleo de Magma*
-- `Manastorm Molten Core Lord Ragnaros` -> *Lord Ragnaros ? N?cleo de Magma*
-- `Manastorm Molten Core Lucifron` -> *Lucifron ? N?cleo de Magma*
+- `Manastorm Moltencore Baron Gedon` -> *Barón Geddon - Núcleo de Magma*
+- `Manastorm Molten Core Garr` -> *Garr - Núcleo de Magma*
+- `Manastorm Molten Core Gehennas` -> *Gehennas - Núcleo de Magma*
+- `Manastorm moltencore Golemagg The Incinerator` -> *Golemagg el Incinerador - Núcleo de Magma*
+- `Manastorm Molten Core Lord Ragnaros` -> *Lord Ragnaros - Núcleo de Magma*
+- `Manastorm Molten Core Lucifron` -> *Lucifron - Núcleo de Magma*
+- `Manastorm Moltencore Magmadar` -> *Magmadar - Núcleo de Magma*
+- `Manastorm moltencore Shazzrah` -> *Shazzrah - Núcleo de Magma*
+- `Manastorm Moltencore Sulfuron Harbinger` -> *Presagista Sulfuron - Núcleo de Magma*
 
 ## Detalle de entradas marcadas
 
-- **The Blackrock orcs have travelled from the Burning Steppes and claimed Stonewatch Keep to the north.  From there they maraud the areas north of Lakeshire and keep its citizens in town, penned like cattle.$BHelp rid Lakeshire of this menace.  Kill these Blackrock orcs and bring me ten of their Battleworn Axes as proof.$BAnd although Blackrocks threaten us from the north, we've received reports of more in the southeastern pocket of Redridge.  If you find any there, then they too should be hunted.** (`termino_ingles_sin_traducir`)
-  - Traducción actual: `Los orcos de Blackrock han viajado desde las Estepas Ardientes y han reclamado la Torre de Piedra al norte. Desde allí, saquean las áreas al norte de Lakeshire y mantienen a sus ciudadanos en el pueblo, encerrados como ganado.$BAyúdame a liberar Lakeshire de esta amenaza. Mata a estos orcos de Blackrock y tráeme diez de sus Hachas Usadas en el Combate como prueba.$BY aunque los Blackrock nos amenazan desde el norte, hemos recibido informes de más orcos en el bolsillo sureste de Redridge. Si encuentras alguno allí, también deben ser cazados.`
 - **Hiccup! Ho Ho!** (`palabra_repetida_seguida`)
-  - Traducción actual: `¡Ayayay! Hu hu!`
+  - Traducción actual: `?Hic! ?Jo, jo!`
 - **Hiccup! Ho ho!** (`palabra_repetida_seguida`)
-  - Traducción actual: `¡Ayayay! Hu hu!`
+  - Traducción actual: `?Hic! ?Jo, jo!`
 - **It was horrible!  Verna woke me when she heard a ruckus in the fields.  The fields were full of hooligans.  We left in a rush and I forgot to pack my pocket watch.  Verna's pa gave me that watch on our wedding day and I feel just sick knowing those thieves have it.  I left the pocket watch in the wardrobe at the farmhouse.  Look for the field of pumpkins to the West -- you can't miss it.  If you bring it back to me, I'd sure be grateful!** (`frase_repetida_en_cadena`)
-  - Traducción actual: `Fue horroroso! Verna me despertó cuando escuchó un alboroto en los campos. Los campos estaban llenos de malhechores. Salimos a toda prisa y olvidé llevarme mi reloj de bolsillo. Mi padre le dio ese reloj a Verna el día del matrimonio, y me siento tan enfermo sabiendo que esos ladrones lo tienen. Dejaré el reloj en la armario de la granja. Busca el campo de calabazas hacia el oeste —no puedes perdértelo—. Si me traes de vuelta ese reloj, estaría muy agradecido!`
-- **I lost my necklace, and think that guttersnipe Billy Maclure took it!  He's usually scuttling like a rat around the Maclure vineyards east of here. $BGet my necklace back for me, and you'll warm an old widow's heart.** (`palabra_repetida_seguida`)
-  - Traducción actual: `Perdí mi collar y creo que ese bribón Billy Maclure se lo llevó! Normalmente anda zumbando como una ratona por los viñedos Maclure a este este de aquí. $BDevuélveme mi collar, y calentará el corazón de una vieja viuda.`
+  - Traducción actual: `?Fue horrible! Verna me despert? cuando oy? un alboroto en los campos. Los campos estaban llenos de gamberros. Salimos a toda prisa y olvid? meter en el equipaje mi reloj de bolsillo. El padre de Verna me dio ese reloj el d?a de nuestra boda y me revuelve el est?mago saber que lo tienen esos ladrones. Dej? el reloj de bolsillo en el armario de la granja. Busca el campo de calabazas al oeste; no tiene p?rdida. Si me lo traes de vuelta, te lo agradecer?a much?simo.`
 - **Take shard. Take shard and give life.$BGive life and understand. Understand water is life... corruption stops life.$BYou protect and give life with water's power.** (`frase_repetida_en_cadena`)
-  - Traducción actual: `Recoge la fragmento. Recoge la fragmento y da vida.$BDa vida y entiende. Entiende que el agua es vida... la corrupción detiene la vida.$BTe proteges y das vida con el poder del agua.`
+  - Traducción actual: `Toma el fragmento. Toma el fragmento y da vida.$BDa vida y comprende. Comprende que el agua es vida... la corrupci?n detiene la vida.$BProteges y das vida con el poder del agua.`
 - **The clue to the treasure reads: Good work, matey!  Now ye need to head due east.  East up the bluffs, east to the road.  Look for the ol' chimney ruins near the side of the road.  There you'll find an old barrel with your next clue.** (`frase_repetida_en_cadena`)
-  - Traducción actual: `La pista del tesoro dice: Buen trabajo, mozalbete! Ahora necesitas dirigirte al este. Al este por las rocas, al este hasta el camino. Busca los viejos restos de chimenea junto al lado del camino. Allí encontrarás un barril viejo con tu próxima pista.`
+  - Traducción actual: `La pista del tesoro dice: ?Buen trabajo, grumete! Ahora tienes que poner rumbo al este. Al este subiendo los riscos, hasta el camino. Busca las ruinas de la vieja chimenea junto al camino. All? encontrar?s un barril viejo con tu siguiente pista.`
 - **Magistrate Solomon wants you to take a letter to Lord Ebonlocke in Darkshire.** (`termino_ingles_sin_traducir`)
-  - Traducción actual: `El magistrado Solomon quiere que le entregues una carta a lord Ebonlocke en Villa Oscura.`
+  - Traducción actual: `El magistrado Solomon quiere que lleves una carta a lord Ebonlocke en Villa Oscura.`
 - **I require your assistance once again.  I have written to Lord Ebonlocke, requesting that he sends his trained guards, the Night Watch, to help with Lakeshire's defense.  It is imperative this message makes it to him swiftly.  You must exercise extreme caution.  Ebonlocke is the mayor of Darkshire, in the heart of Duskwood.  Do not stray from the roads.** (`termino_ingles_sin_traducir`)
-  - Traducción actual: `Necesito tu ayuda una vez más. He escrito a Lord Ebonlocke pidiéndole que envíe sus guardias entrenados, la Noche de Vigilancia, para ayudar con la defensa de Lakeshire. Es imperativo que esta mensaje llegue hasta él lo antes posible. Debes ejercer extremada cautela. Ebonlocke es el alcalde de Darkshire, en el corazón de Duskwood. No te apartes de las carreteras.`
-- **Take this note to Ello Ebonlocke, the Mayor of Darkshire.$BHe and I are old friends...and when he reads it and discovers what you did for me...I'm sure he'll be just as happy as I am!  Hahahaha!** (`termino_ingles_sin_traducir`)
-  - Traducción actual: `Entrégale este mensaje a lord Ebonlocke, el alcalde de Villa Oscura.$BÉl y yo somos viejos conocidos... y cuando lea esto y sepa lo que has hecho por mí... ¡estoy seguro de que se pondrá tan contento como yo! ¡Jajajaja!`
+  - Traducción actual: `Necesito tu ayuda una vez m?s. He escrito a lord Ebonlocke pidi?ndole que env?e a sus guardias entrenados, la Guardia Nocturna, para ayudar con la defensa de Lakeshire. Es fundamental que este mensaje llegue hasta ?l cuanto antes. Debes tener much?simo cuidado. Ebonlocke es el alcalde de Villa Oscura, en el coraz?n del Bosque del Ocaso. No te apartes de los caminos.`
 - **$N, your bravery is remarkable. The People's Militia thanks you for your service to the people of Westfall. With VanCleef dead, this marks the beginning of the end for the Defias Brotherhood. Hopefully some day soon peace will once again grace the plains of this fair land.$BI salute you, $gLord:Lady;!** (`termino_ingles_sin_traducir`)
-  - Traducción actual: `$N, tu valentía es conocida por todos. La Milicia del Pueblo te agradece lo que has hecho por los Páramos de Poniente. Con VanCleef muerto, esto marca el principio del fin para la Hermandad Defias. Espero que la paz vuelva pronto a embellecer los campos de esta hermosa tierra.$B¡Te doy las gracias, $gLord:Lady;!`
-- **Wanted! Gath'Ilzogg, Leader of the Blackrock attacks on Stonewatch Keep and raids against the township of Lakeshire. $BGath'Ilzogg is extremely dangerous.  He is reportedly holed up in the recently conquered keep plotting the Blackrock clan's further crimes against humanity.  The orc infestation must be quelled at all costs.  A gracious reward will be given to whatever brave soul can deliver the head of Gath'Ilzogg to Magistrate Solomon.** (`termino_ingles_sin_traducir`)
-  - Traducción actual: `¡Querido! Gath'Ilzogg, líder de los ataques de Blackrock a la Torre del Roca y las incursiones contra el asentamiento de Lakeshire.
-
-$BGath'Ilzogg es extremadamente peligroso. Se dice que se encuentra oculto en la recientemente conquistada torre, planeando más crímenes del clan Blackrock contra la humanidad. La infestación orcal debe ser erradicada a toda costa. Un generoso premio será otorgado a quienquiera que sea el valiente que entregue la cabeza de Gath'Ilzogg al Magistrado Solomon.`
+  - Traducción actual: `$N, tu valent?a es admirable. La Milicia del Pueblo te agradece tus servicios a los habitantes de los P?ramos de Poniente. Con VanCleef muerto, esto marca el principio del fin para la Hermandad Defias. Ojal? alg?n d?a pronto la paz vuelva a reinar en las llanuras de esta tierra.$B?Te saludo, $gLord:Lady;!`
 - **Zug zug! My name is Grunth, and I guess you're looking after me? You're an adventurer, like my mom and dad were. My matron says that they died with honor in battle. I'm happy to meet you.$BI hope we'll do plenty of things together. I have some things I'd like to do, and the matron says you'll be like a big brother to me during this week. I'd like that a whole bunch.** (`palabra_repetida_seguida`)
-  - Traducción actual: `¡Zug zug! Me llamo Grunth, y supongo que estás encargado de mí, ¿no? Tú eres un aventurero, como mis padres lo fueron. Mi matrona dice que murieron con honor en batalla. Mucho gusto tenerte aquí.$B Espero que podamos hacer muchas cosas juntos. Me gustaría hacer algunas cosas y mi matrona dice que serás como un hermano mayor para mí durante esta semana. Eso me encantaría mucho.`
+  - Traducción actual: `?Zug zug! Me llamo Grunth, y supongo que t? me vas a cuidar, ?no? Eres un aventurero, como lo fueron mi mam? y mi pap?. Mi matrona dice que murieron con honor en batalla. Me alegra conocerte.$BEspero que hagamos un mont?n de cosas juntos. Tengo cosas que quiero hacer y la matrona dice que ser?s como un hermano mayor para m? esta semana. Me gustar?a much?simo.`
 - **Ho ho!! We have ourselves a true raptor slayer!  Nicely done, $g old chap : fair lady;!** (`palabra_repetida_seguida`)
-  - Traducción actual: `¡Jo, jo! ¡Tenemos ante nosotros a un verdadero cazador de raptores! Bien hecho, $g viejo amigo : bella dama;.`
+  - Traducción actual: `?Jo, jo! ?Tenemos aqu? a un aut?ntico cazador de raptores! Bien hecho, $g viejo amigo : bella dama;.`
 - **Ah, good work, good work! Ugh, though you could have done a better job cleaning off the-- Well, no matter, no matter! My thanks to you, $N, our operation will no doubt see increased output and productivity thanks to your help! Good good, now, onto other matters...** (`palabra_repetida_seguida`, `frase_repetida_en_cadena`)
-  - Traducción actual: `Ah, buen trabajo, buen trabajo! Ugh, aunque podrías haber hecho un mejor trabajo limpiando el-- Bueno, ya está, ya está! Gracias a ti,$N, gracias a tu ayuda nuestras operaciones seguramente verán una mayor producción y eficiencia! Bien bien, ahora, a otras cuestiones...`
+  - Traducción actual: `Ah, buen trabajo, buen trabajo. ?Puaj!, aunque podr?as haber limpiado mejor el... Bueno, da igual, da igual. Gracias, $N; gracias a tu ayuda nuestras operaciones sin duda ganar?n rendimiento y productividad. Bien, bien, pasemos a otros asuntos...`
 - **Morgan Ladimore** (`identica_al_original`)
   - Traducción actual: `Morgan Ladimore`
 - **Bring the Translated Letter to Lord Ello Ebonlocke** (`termino_ingles_sin_traducir`)
-  - Traducción actual: `Llévale la carta traducida a lord Ello Cepelludo.`
-- **The Blackrock orcs have travelled from the Burning Steppes and claimed Stonewatch Keep to the north.  From there they maraud the areas north of Lakeshire and keep its citizens in town, penned like cattle.$B$BHelp rid Lakeshire of this menace.  Kill these Blackrock orcs and bring me ten of their Battleworn Axes as proof.$B$BAnd although Blackrocks threaten us from the north, we've received reports of more in the southeastern pocket of Redridge.  If you find any there, then they too should be hunted.** (`termino_ingles_sin_traducir`)
-  - Traducción actual: `Los orcos de Blackrock han viajado desde las Estepas Ardientes y han reclamado la Torre de Piedra al norte. Desde allí, saquean las áreas al norte de Lakeshire y mantienen a sus ciudadanos en el pueblo, encerrados como ganado.$B$BAyúdame a liberar Lakeshire de esta amenaza. Mata a estos orcos de Blackrock y tráeme diez de sus Hachas Usadas en el Combate como prueba.$B$BY aunque los Blackrock nos amenazan desde el norte, hemos recibido informes de más orcos en el bolsillo sureste de Redridge. Si encuentras alguno allí, también deben ser cazados.`
-- **I lost my necklace, and think that guttersnipe Billy Maclure took it!  He's usually scuttling like a rat around the Maclure vineyards east of here. $B$BGet my necklace back for me, and you'll warm an old widow's heart.** (`palabra_repetida_seguida`)
-  - Traducción actual: `Perdí mi collar y creo que ese bribón Billy Maclure se lo llevó! Normalmente anda zumbando como una ratona por los viñedos Maclure a este este de aquí. $B$BDevuélveme mi collar, y calentará el corazón de una vieja viuda.`
+  - Traducción actual: `Lleva la carta traducida a lord Ello Ebonlocke`
 - **Take shard. Take shard and give life.$B$BGive life and understand. Understand water is life... corruption stops life.$B$BYou protect and give life with water's power.** (`frase_repetida_en_cadena`)
-  - Traducción actual: `Recoge la fragmento. Recoge la fragmento y da vida.$B$BDa vida y entiende. Entiende que el agua es vida... la corrupción detiene la vida.$B$BTe proteges y das vida con el poder del agua.`
-- **El Conservador Remulos gu?a el C?rculo Cenarion en la preservaci?n de la naturaleza y el equilibrio, y su santuario sirve como un tributo permanente a ello. Al usar el adorno aqu?, se rinde homenaje a la importancia de este lugar dentro del C?rculo.** (`vacia`)
-  - Traducción actual: ``
+  - Traducción actual: `Toma el fragmento. Toma el fragmento y da vida.$B$BDa vida y comprende. Comprende que el agua es vida... la corrupci?n detiene la vida.$B$BProteges y das vida con el poder del agua.`
+- **El Conservador Remulos gu?a el C?rculo Cenarion en la preservaci?n de la naturaleza y el equilibrio, y su santuario sirve como un tributo permanente a ello. Al usar el adorno aqu?, se rinde homenaje a la importancia de este lugar dentro del C?rculo.** (`identica_al_original`)
+  - Traducción actual: `El Conservador Remulos gu?a el C?rculo Cenarion en la preservaci?n de la naturaleza y el equilibrio, y su santuario sirve como un tributo permanente a ello. Al usar el adorno aqu?, se rinde homenaje a la importancia de este lugar dentro del C?rculo.`
 - **Take this note to Ello Ebonlocke, the Mayor of Darkshire.$B$BHe and I are old friends...and when he reads it and discovers what you did for me...I'm sure he'll be just as happy as I am!  Hahahaha!** (`termino_ingles_sin_traducir`)
   - Traducción actual: `Entrégale este mensaje a lord Ebonlocke, el alcalde de Villa Oscura.$B$BÉl y yo somos viejos conocidos... y cuando lea esto y sepa lo que has hecho por mí... ¡estoy seguro de que se pondrá tan contento como yo! ¡Jajajaja!`
 - **We were deep in a vast mine in Westfall, hidden beneath a barn in Moonbrook. No clue where these stinkin' thieving types came from. Anyway, the mine tunnel collapsed on us. I got out but the others... well... the others haven't been heard from.$b$bYou look like you might have better luck in there. If you could look for my brother, I'd be thankful.  He always carried his Explorers' League Badge. If you can't find him, that badge would at least give me some peace of mind.** (`palabra_repetida_seguida`)
@@ -201,8 +184,6 @@ $BGath'Ilzogg es extremadamente peligroso. Se dice que se encuentra oculto en la
   - Traducción actual: `Agama Gor`
 - **Agol Watha** (`identica_al_original`)
   - Traducción actual: `Agol Watha`
-- **AHeros Welcome** (`identica_al_original`)
-  - Traducción actual: `AHeros Welcome`
 - **Ala Taclar** (`identica_al_original`)
   - Traducción actual: `Ala Taclar`
 - **Ameth Aran** (`identica_al_original`)
@@ -255,20 +236,12 @@ $BGath'Ilzogg es extremadamente peligroso. Se dice que se encuentra oculto en la
   - Traducción actual: `Feralas 1764`
 - **Feralas PVE** (`identica_al_original`)
   - Traducción actual: `Feralas PVE`
-- **Frostgiantn PVE** (`identica_al_original`)
-  - Traducción actual: `Frostgiantn PVE`
-- **Gnomeregan** (`termino_ingles_sin_traducir`)
-  - Traducción actual: `Gnomeregan`
 - **Heb Drakkar** (`identica_al_original`)
   - Traducción actual: `Heb Drakkar`
 - **Heb Valok** (`identica_al_original`)
   - Traducción actual: `Heb Valok`
 - **Hiri Watha** (`identica_al_original`)
   - Traducción actual: `Hiri Watha`
-- **Instance 4820** (`identica_al_original`)
-  - Traducción actual: `Instance 4820`
-- **Instance 4987** (`identica_al_original`)
-  - Traducción actual: `Instance 4987`
 - **Jintha Alor** (`identica_al_original`)
   - Traducción actual: `Jintha Alor`
 - **K 3** (`identica_al_original`)
@@ -282,53 +255,51 @@ $BGath'Ilzogg es extremadamente peligroso. Se dice que se encuentra oculto en la
 - **Manastorm Diremaul Captain Krom Crush** (`calco_o_traduccion_rara`)
   - Traducción actual: `Capitán Krom Destroza Dire Fosa de la Mordaza`
 - **Manastorm Dire Maul Lord Hel'nurath** (`termino_ingles_sin_traducir`)
-  - Traducción actual: `Lord Hel'nurath ? La Masacre`
+  - Traducción actual: `Lord Hel'nurath - La Masacre`
 - **Manastorm Gnomeregan Crowd Pummeler** (`termino_ingles_sin_traducir`)
-  - Traducción actual: `Aporreador de Multitudes ? Gnomeregan`
-- **Manastorm Gnomeregan Electrocutioner 6000** (`termino_ingles_sin_traducir`)
-  - Traducción actual: `Electrocutor 6000 ? Gnomeregan`
+  - Traducción actual: `Aporreador de Multitudes - Gnomeregan`
 - **Manastorm Gnomeregan Mekgineer Thermaplugg** (`termino_ingles_sin_traducir`)
-  - Traducción actual: `Mekgineer Thermaplugg ? Gnomeregan`
+  - Traducción actual: `Mekgineer Thermaplugg - Gnomeregan`
 - **Manastorm Gnomeregan Viscous Fallout** (`termino_ingles_sin_traducir`)
-  - Traducción actual: `Radiaci?n Viscosa ? Gnomeregan`
+  - Traducción actual: `Radiación Viscosa - Gnomeregan`
 - **Manastorm Maraudon Celebrasthe Cursed** (`calco_o_traduccion_rara`, `termino_ingles_sin_traducir`)
-  - Traducción actual: `Celebr?s el Maldito ? Maraudon`
+  - Traducción actual: `Celebrás el Maldito - Maraudon`
 - **Manastorm Maraudon Landslide** (`calco_o_traduccion_rara`, `termino_ingles_sin_traducir`)
-  - Traducción actual: `Derrumbamiento ? Maraudon`
+  - Traducción actual: `Derrumbamiento - Maraudon`
 - **Manastorm Maraudon Lord Vylentongue** (`calco_o_traduccion_rara`, `termino_ingles_sin_traducir`)
-  - Traducción actual: `Lord Lenguavil ? Maraudon`
+  - Traducción actual: `Lord Lenguavil - Maraudon`
 - **Manastorm Maraudon Meshlok The Harvester** (`calco_o_traduccion_rara`, `termino_ingles_sin_traducir`)
-  - Traducción actual: `Meshlok el Cosechador ? Maraudon`
+  - Traducción actual: `Meshlok el Cosechador - Maraudon`
 - **Manastorm Maraudon Noxxion** (`calco_o_traduccion_rara`, `termino_ingles_sin_traducir`)
-  - Traducción actual: `Noxxion ? Maraudon`
+  - Traducción actual: `Noxxion - Maraudon`
 - **Manastorm Maraudon Princess** (`calco_o_traduccion_rara`, `termino_ingles_sin_traducir`)
-  - Traducción actual: `Princesa Theradras ? Maraudon`
+  - Traducción actual: `Princesa Theradras - Maraudon`
 - **Manastorm Maraudon Razorlash** (`calco_o_traduccion_rara`, `termino_ingles_sin_traducir`)
-  - Traducción actual: `Azotadora ? Maraudon`
+  - Traducción actual: `Azotadora - Maraudon`
 - **Manastorm Maraudon Tinkerer Gizlock** (`calco_o_traduccion_rara`, `termino_ingles_sin_traducir`)
-  - Traducción actual: `Manitas Gizlock ? Maraudon`
+  - Traducción actual: `Manitas Gizlock - Maraudon`
 - **Manastorm Moltencore Baron Gedon** (`zona_con_multiples_traducciones`)
-  - Traducción actual: `Bar?n Geddon ? N?cleo de Magma`
+  - Traducción actual: `Barón Geddon - Núcleo de Magma`
 - **Manastorm Molten Core Garr** (`zona_con_multiples_traducciones`)
-  - Traducción actual: `Garr ? N?cleo de Magma`
+  - Traducción actual: `Garr - Núcleo de Magma`
 - **Manastorm Molten Core Gehennas** (`zona_con_multiples_traducciones`)
-  - Traducción actual: `Gehennas ? N?cleo de Magma`
+  - Traducción actual: `Gehennas - Núcleo de Magma`
 - **Manastorm moltencore Golemagg The Incinerator** (`zona_con_multiples_traducciones`)
-  - Traducción actual: `Golemagg el Incinerador ? N?cleo de Magma`
+  - Traducción actual: `Golemagg el Incinerador - Núcleo de Magma`
 - **Manastorm Molten Core Lord Ragnaros** (`termino_ingles_sin_traducir`, `zona_con_multiples_traducciones`)
-  - Traducción actual: `Lord Ragnaros ? N?cleo de Magma`
+  - Traducción actual: `Lord Ragnaros - Núcleo de Magma`
 - **Manastorm Molten Core Lucifron** (`zona_con_multiples_traducciones`)
-  - Traducción actual: `Lucifron ? N?cleo de Magma`
+  - Traducción actual: `Lucifron - Núcleo de Magma`
 - **Manastorm Moltencore Magmadar** (`zona_con_multiples_traducciones`)
-  - Traducción actual: `Magmadar ? N?cleo de Magma`
+  - Traducción actual: `Magmadar - Núcleo de Magma`
 - **Manastorm moltencore Shazzrah** (`zona_con_multiples_traducciones`)
-  - Traducción actual: `Shazzrah ? N?cleo de Magma`
+  - Traducción actual: `Shazzrah - Núcleo de Magma`
 - **Manastorm Moltencore Sulfuron Harbinger** (`zona_con_multiples_traducciones`)
-  - Traducción actual: `Presagista Sulfuron ? N?cleo de Magma`
+  - Traducción actual: `Presagista Sulfuron - Núcleo de Magma`
 - **Manastorm onyxia Lair Onyxia** (`termino_ingles_sin_traducir`, `palabra_repetida_seguida`)
   - Traducción actual: `Manastorm Morada de Onyxia Onyxia`
 - **Manastorm Open World Lady Sevine** (`termino_ingles_sin_traducir`)
-  - Traducción actual: `Lady Sevine ? Mundo Abierto`
+  - Traducción actual: `Lady Sevine - Mundo Abierto`
 - **Manastorm uldaman Grimlok** (`identica_al_original`)
   - Traducción actual: `Manastorm Uldaman Grimlok`
 - **Maraudon** (`calco_o_traduccion_rara`, `termino_ingles_sin_traducir`)
@@ -336,63 +307,23 @@ $BGath'Ilzogg es extremadamente peligroso. Se dice que se encuentra oculto en la
 - **Maraudon Orange** (`calco_o_traduccion_rara`, `termino_ingles_sin_traducir`)
   - Traducción actual: `Maraudon Naranja`
 - **Maraudon Purple** (`calco_o_traduccion_rara`, `termino_ingles_sin_traducir`)
-  - Traducción actual: `Maraudon Violeta`
+  - Traducción actual: `Maraudon P?rpura`
 - **Mazra Alor** (`identica_al_original`)
   - Traducción actual: `Mazra Alor`
-- **Menethil Bay** (`identica_al_original`)
-  - Traducción actual: `Menethil Bay`
-- **Menethil Harbor** (`identica_al_original`)
-  - Traducción actual: `Menethil Harbor`
-- **Midrealm Post** (`identica_al_original`)
-  - Traducción actual: `Midrealm Post`
-- **Midwall Lift** (`identica_al_original`)
-  - Traducción actual: `Midwall Lift`
-- **Mightstone Quarry** (`identica_al_original`)
-  - Traducción actual: `Mightstone Quarry`
-- **Mine K** (`identica_al_original`)
-  - Traducción actual: `Mine K`
-- **Mirage Flats** (`identica_al_original`)
-  - Traducción actual: `Mirage Flats`
-- **Mirage Raceway** (`identica_al_original`)
-  - Traducción actual: `Mirage Raceway`
-- **Mirkfallon Lake** (`identica_al_original`)
-  - Traducción actual: `Mirkfallon Lake`
-- **Mirror Lake** (`identica_al_original`)
-  - Traducción actual: `Mirror Lake`
-- **Mistcoast Beach** (`identica_al_original`)
-  - Traducción actual: `Mistcoast Beach`
-- **Mistridge Coast** (`identica_al_original`)
-  - Traducción actual: `Mistridge Coast`
-- **Mists Edge** (`identica_al_original`)
-  - Traducción actual: `Mists Edge`
-- **Mistvale Valley** (`identica_al_original`)
-  - Traducción actual: `Mistvale Valley`
-- **Misty Shore** (`identica_al_original`)
-  - Traducción actual: `Misty Shore`
-- **Misty Valley** (`identica_al_original`)
-  - Traducción actual: `Misty Valley`
-- **Mizjah Ruins** (`identica_al_original`)
-  - Traducción actual: `Mizjah Ruins`
-- **Mogrosh Stronghold** (`identica_al_original`)
-  - Traducción actual: `Mogrosh Stronghold`
 - **Morlos Aran** (`identica_al_original`)
   - Traducción actual: `Morlos Aran`
 - **Murder Eow** (`identica_al_original`)
   - Traducción actual: `Murder Eow`
 - **Naxxramas 535** (`identica_al_original`)
   - Traducción actual: `Naxxramas 535`
-- **Nethander Stead** (`identica_al_original`)
-  - Traducción actual: `Nethander Stead`
 - **Newnerub 910** (`identica_al_original`)
   - Traducción actual: `Newnerub 910`
 - **Olsens Farthing** (`identica_al_original`)
   - Traducción actual: `Olsens Farthing`
-- **Onyxia** (`termino_ingles_sin_traducir`)
-  - Traducción actual: `Onyxia`
 - **Onyxias Lair** (`termino_ingles_sin_traducir`)
-  - Traducción actual: `Antro de Onyxia`
+  - Traducción actual: `Guarida de Onyxia`
 - **Onyxias Lair Instance** (`termino_ingles_sin_traducir`)
-  - Traducción actual: `Instancia: Antro de Onyxia`
+  - Traducción actual: `Instancia: Guarida de Onyxia`
 - **Quel Thalas** (`identica_al_original`)
   - Traducción actual: `Quel Thalas`
 - **Scott Test** (`identica_al_original`)
@@ -419,8 +350,6 @@ $BGath'Ilzogg es extremadamente peligroso. Se dice que se encuentra oculto en la
   - Traducción actual: `Tor Watha`
 - **Ulduar 1758** (`identica_al_original`)
   - Traducción actual: `Ulduar 1758`
-- **UWES DEADMINES RHAK'zor A** (`termino_ingles_sin_traducir`)
-  - Traducción actual: `DEADMINES de Rhak'zor A`
 - **Valkyrion 1758** (`identica_al_original`)
   - Traducción actual: `Valkyrion 1758`
 - **Veil Lashh** (`identica_al_original`)
@@ -439,8 +368,6 @@ $BGath'Ilzogg es extremadamente peligroso. Se dice que se encuentra oculto en la
   - Traducción actual: `Veil Skith`
 - **Veil Vekh** (`identica_al_original`)
   - Traducción actual: `Veil Vekh`
-- **Vekhaar Stand** (`identica_al_original`)
-  - Traducción actual: `Vekhaar Stand`
 - **Westfall 1769** (`identica_al_original`)
   - Traducción actual: `Westfall 1769`
 - **Wonka Wonka** (`identica_al_original`, `palabra_repetida_seguida`)

@@ -38,6 +38,41 @@ ZONE_PREFIX_RE = re.compile(
     re.IGNORECASE,
 )
 
+PROPER_NOUN_EXACT = {
+    "aeris landing", "agama gor", "agol watha", "ala taclar", "ameth aran",
+    "an daroth", "an owyn", "an telas", "aq 20", "aq 40", "atalzul pve",
+    "azerothdev bb", "bael modan", "bashal aran", "caer darrow", "drak agal",
+    "drak mabwa", "drak sotra", "druk thar", "dubra jin", "dun algaz",
+    "dun argol", "dun garok", "dun mandarr", "dun modr", "dun niffelem",
+    "ethel rethor", "feralas 1764", "feralas pve", "gnomeregan", "heb drakkar",
+    "heb valok", "hiri watha", "jintha alor", "k 3", "kaldros pve",
+    "malaka jin", "mazra alor", "morlos aran", "murder eow", "naxxramas 535",
+    "nethander stead", "newnerub 910", "olsens farthing", "onyxia",
+    "quel thalas", "scott test", "seradane 887", "setis pve", "shadra alor",
+    "shaol watha", "sty la", "tanaris 1767", "test ffa", "tethris aran",
+    "thor modan", "tor watha", "ulduar 1758", "valkyrion 1758", "veil lashh",
+    "veil lithic", "veil rhaze", "veil ruuan", "veil shalas", "veil shienor",
+    "veil skith", "veil vekh", "westfall 1769", "wonka wonka", "zeb halak",
+    "zeb nowa", "zeb sora", "zeb tela", "zeb watha", "zeth gor", "zim abwa",
+    "zim rhuk", "zim torga", "zin nzothi", "zol heb", "zul aman", "zul drak",
+    "zul farrak", "zul gurub", "zun watha",
+}
+
+
+def is_protected_proper_noun(text: str) -> bool:
+    t = " ".join(text.strip().lower().split())
+    if t in PROPER_NOUN_EXACT:
+        return True
+    if re.match(r"^(?:instance|aq|k)\s+\d+$", t):
+        return True
+    if re.match(r"^[a-zà-öø-ÿ'\-]+(?:\s+[a-zà-öø-ÿ'\-]+)*\s+\d{3,4}$", t):
+        return True
+    if re.match(r"^(?:veil|zeb|zim|zul|zun|zol|zin)\s+[a-zà-öø-ÿ'\-]+$", t):
+        return True
+    if re.search(r"\b(?:pve|ffa|bb)\b", t):
+        return True
+    return False
+
 
 def unescape_slashes(text: str) -> str:
     return text.replace(r"\'", "'").replace(r'\"', '"')
@@ -94,6 +129,16 @@ def find_doubles(
         lambda: collections.defaultdict(list)
     )
 
+    zonas_es = [
+        "cumbre de roca negra",
+        "las minas de la muerte",
+        "la masacre",
+        "gnomeregan",
+        "maraudon",
+        "núcleo de magma",
+        "mundo abierto",
+    ]
+
     for orig, trad in cache.items():
         nk = normalize_key(orig)
         if nk:
@@ -105,17 +150,8 @@ def find_doubles(
 
         zm = ZONE_PREFIX_RE.match(unescape_slashes(orig).strip())
         if zm:
-            zone_norm = normalize_key(zm.group(1))
+            zone_norm = normalize_key(zm.group(1)).replace("moltencore", "molten core")
             trad_norm = normalize_key(trad)
-            zonas_es = [
-                "cumbre de roca negra",
-                "las minas de la muerte",
-                "la masacre",
-                "gnomeregan",
-                "maraudon",
-                "nucleo de magma",
-                "mundo abierto",
-            ]
             detectada = next((z for z in zonas_es if z in trad_norm), trad_norm)
             by_zone[zone_norm][normalize_key(detectada)].append(orig)
 
@@ -131,7 +167,6 @@ def find_doubles(
 
     for nt, keys in by_norm_trad.items():
         if len(keys) > 1:
-            # Solo reportar traducción duplicada si las claves originales no son meras variantes cortas alineadas
             if include_aligned_short or any(len(normalize_key(k).split()) > 6 for k in keys):
                 doubles["traduccion_duplicada"].append(keys)
 
@@ -179,23 +214,31 @@ def audit_entries(
     for orig, trad in filtered_cache.items():
         orig_u = unescape_slashes(orig).strip()
         trad_u = unescape_slashes(trad).strip()
+        protected = is_protected_proper_noun(orig_u)
         reasons: list[str] = []
 
         if not trad_u:
             reasons.append("vacia")
         if CJK_RE.search(trad_u):
             reasons.append("caracteres_cjk")
-        if trad_u.casefold() == orig_u.casefold() and len(orig_u.split()) >= 2:
+        if (
+            trad_u.casefold() == orig_u.casefold()
+            and len(orig_u.split()) >= 2
+            and not protected
+        ):
             reasons.append("identica_al_original")
         if BAD_CALQUES_RE.search(trad_u):
             reasons.append("calco_o_traduccion_rara")
-        if UNTRANSLATED_TERMS_RE.search(trad_u):
+        if UNTRANSLATED_TERMS_RE.search(trad_u) and not protected:
             reasons.append("termino_ingles_sin_traducir")
         if GLUED_WORDS_RE.search(orig_u) or GLUED_WORDS_RE.search(trad_u):
             reasons.append("palabras_pegadas")
         if DOUBLE_SPACE_RE.search(trad_u):
             reasons.append("doble_espacio")
-        if ADJACENT_WORD_RE.search(trad_u) or ADJACENT_WORD_RE.search(orig_u):
+        if (
+            (ADJACENT_WORD_RE.search(trad_u) or ADJACENT_WORD_RE.search(orig_u))
+            and not protected
+        ):
             reasons.append("palabra_repetida_seguida")
         if has_repeated_phrase(trad_u):
             reasons.append("frase_repetida_en_cadena")
