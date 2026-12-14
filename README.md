@@ -1,152 +1,250 @@
+<div align="center">
+
 # Traducción al español de CoA
 
-Herramientas para traducir al español de España (`esES`) textos de misiones de **World of Warcraft**. El proyecto usa un modelo local de [Ollama](https://ollama.com/), conserva variables y etiquetas del juego y prepara SQL para las tablas de localización.
+**Herramientas y recursos para localizar contenido de World of Warcraft al español de España (`esES`).**
 
-La traducción y validación se ejecutan localmente. **Los scripts no se conectan ni modifican la base de datos del juego.** Revisa los textos y el SQL antes de aplicarlos, y prueba siempre en un entorno de desarrollo.
+[![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
+[![Ollama](https://img.shields.io/badge/LLM-Ollama-black?logo=ollama&logoColor=white)](https://ollama.com/)
+[![Locale](https://img.shields.io/badge/locale-esES-orange)](https://github.com/Jorch13/traduccion-es-CoA)
+[![Issues](https://img.shields.io/badge/soporte-GitHub%20Issues-blue?logo=github)](https://github.com/Jorch13/traduccion-es-CoA/issues)
 
-## Funcionalidades
+[Características](#-características) · [Instalación](#-instalación) · [Uso](#-uso) · [Contribuir](#-contribuir) · [Licencia](#-licencia)
 
-- Traducción de títulos, objetivos, detalles y textos de recompensa.
-- Caché local reutilizable para evitar traducir de nuevo textos ya procesados.
-- Conservación y validación de variables de WoW, etiquetas HTML y comandos de formato.
-- Comprobación de cobertura, campos faltantes o duplicados y consistencia terminológica mediante un glosario.
-- Herramientas para auditar traducciones y recuperar traducciones revisadas desde SQL.
-- Script para listar, agrupar y filtrar los errores/avisos (y que además te deja extraer directamente las misiones afectadas o ver qué códigos de error quedan) para automatizar la escritura de bloques al revisar o atacar fallos.
+</div>
+
+> [!IMPORTANT]
+> El flujo de traducción de misiones genera archivos SQL locales; **no los aplica automáticamente a una base de datos**. Revisa el contenido y pruébalo en un entorno de desarrollo antes de usarlo. Los scripts opcionales de habilidades sí se conectan a una base de datos: consulta [Integración opcional de habilidades](#integración-opcional-de-habilidades) antes de ejecutarlos.
+
+## 📖 Índice
+
+- [Descripción](#descripción)
+- [Características](#-características)
+- [Requisitos](#requisitos)
+- [Instalación](#-instalación)
+- [Uso](#-uso)
+  - [Traducir un rango de misiones](#traducir-un-rango-de-misiones)
+  - [Validar el SQL traducido](#validar-el-sql-traducido)
+  - [Revisar hallazgos](#revisar-hallazgos)
+  - [Auditar la caché](#auditar-la-caché)
+  - [Integración opcional de habilidades](#integración-opcional-de-habilidades)
+- [Estructura del proyecto](#estructura-del-proyecto)
+- [Contribuir](#-contribuir)
+- [Licencia](#-licencia)
+- [Ayuda y contacto](#-ayuda-y-contacto)
+
+## Descripción
+
+Este repositorio reúne datos, glosarios y utilidades para traducir y revisar textos de misiones de **World of Warcraft**. El traductor de misiones usa un modelo local servido por [Ollama](https://ollama.com/), reutiliza una caché para evitar trabajo repetido y prepara sentencias SQL para las tablas de localización.
+
+El proyecto también incluye herramientas de validación, auditoría y revisión de traducciones. La meta es mantener un español de España coherente y preservar variables, etiquetas y formatos especiales del juego.
+
+## ✨ Características
+
+| | Funcionalidad | Beneficio |
+|---|---|---|
+| 🌍 | Traducción de títulos, objetivos, detalles y recompensas | Genera localizaciones `esES` desde los datos de origen. |
+| ⚡ | Caché de traducciones | Reutiliza resultados entre ejecuciones. |
+| 🛡️ | Protección de variables y etiquetas | Ayuda a conservar marcadores de WoW, comandos y etiquetas HTML. |
+| 📊 | Validación de cobertura e integridad | Detecta campos ausentes, duplicados, texto sin traducir y cambios en marcadores. |
+| 📚 | Glosario terminológico | Señala variantes que conviene revisar para mantener la coherencia. |
+| 🔎 | Auditoría y filtros de hallazgos | Facilita encontrar problemas concretos en los reportes y la caché. |
+| 🧙 | Herramientas opcionales para habilidades | Incluye scripts de traducción con integración a una base de datos MySQL compatible. |
 
 ## Requisitos
 
-- Python 3.10 o posterior.
+- Python **3.10 o posterior**.
 - [Ollama](https://ollama.com/download) y el modelo `qwen2.5:7b` para traducir.
-- El paquete Python `requests` (el resto de dependencias de Python son de la biblioteca estándar).
+- Paquete `requests` para el traductor de misiones.
+- Para los scripts opcionales de habilidades: paquete `PyMySQL` y una base de datos compatible configurada en el código.
 
-## Instalación
+La validación, auditoría y pruebas usan la biblioteca estándar de Python y no necesitan Ollama.
 
-Clona el repositorio y prepara el entorno:
+## 🚀 Instalación
 
-```bash
-git clone https://github.com/Jorch13/traduccion-es-CoA.git
-cd traduccion-es-CoA
-python -m venv .venv
-```
+1. Clona el repositorio y crea un entorno virtual:
 
-Activa el entorno virtual y luego instala la dependencia:
+   ```bash
+   git clone https://github.com/Jorch13/traduccion-es-CoA.git
+   cd traduccion-es-CoA
+   python -m venv .venv
+   ```
 
-```bash
-# Linux o macOS
-source .venv/bin/activate
+2. Activa el entorno virtual:
 
-# Windows PowerShell: .venv\Scripts\Activate.ps1
-python -m pip install requests
-```
+   ```bash
+   # Linux o macOS
+   source .venv/bin/activate
 
-Instala Ollama si aún no está disponible y descarga el modelo:
+   # Windows PowerShell
+   .venv\Scripts\Activate.ps1
+   ```
 
-```bash
-ollama pull qwen2.5:7b
-```
+3. Instala la dependencia del traductor de misiones:
 
-El traductor usa `http://localhost:11434`. Si el servicio no está iniciado, intenta ejecutar `ollama serve` automáticamente.
+   ```bash
+   python -m pip install requests
+   ```
 
-## Uso
+4. Instala Ollama siguiendo su [guía oficial](https://ollama.com/download) y descarga el modelo:
+
+   ```bash
+   ollama pull qwen2.5:7b
+   ```
+
+El traductor espera Ollama en `http://localhost:11434`. Si Ollama no está iniciado, el script intenta arrancar `ollama serve`; también puedes iniciarlo manualmente en otra terminal.
+
+> [!NOTE]
+> Si solo vas a validar, auditar o ejecutar las pruebas, basta con Python. No necesitas instalar `requests`, Ollama ni el modelo.
+
+## 🧭 Uso
+
+Ejecuta los comandos desde la raíz del repositorio y con el entorno virtual activado cuando uses el traductor.
 
 ### Traducir un rango de misiones
 
-Desde la raíz del repositorio:
+El script usa por defecto `data/701-800.json` como entrada y escribe `locale_misiones701-800_esES.sql` y un archivo parcial en la raíz. Para iniciar la traducción:
+
 ```bash
 python traducir_json.py
 ```
 
-Para indicar el fichero a traducir y los ficheros de salida en **traducir_json.py**
-```python
-INPUT_JSON = Path("./data/701-800.json")
-OUTPUT_SQL = Path("locale_misiones701-800_esES.sql")
-PARTIAL_SQL = Path("locale_misiones701-800_esES_parcial.sql")
-CACHE_FILE = Path("./data/cache_traduccion_es.json")
-```
+Para procesar otro rango, cambia las constantes `INPUT_JSON`, `OUTPUT_SQL`, `PARTIAL_SQL` y, si corresponde, `CACHE_FILE` al comienzo de [`traducir_json.py`](traducir_json.py). La entrada JSON debe incluir una lista `rows`; cada fila traducible puede contener un bloque en `bloque_locale_sql`.
 
-La entrada debe contener una lista `rows`; cada fila puede incluir un bloque SQL en `bloque_locale_sql`. El script procesa sentencias de `quest_template_locale` y `quest_offer_reward_locale`. Para traducir otro rango, cambia las constantes `INPUT_JSON`, `OUTPUT_SQL` y `PARTIAL_SQL` al inicio de [`traducir_json.py`](traducir_json.py). El archivo parcial se elimina al terminar correctamente; la caché se conserva entre ejecuciones.
+El script guarda la caché durante el proceso. Al finalizar correctamente elimina el archivo SQL parcial y conserva el resultado final. Revisa lingüísticamente el SQL generado antes de usarlo.
 
-### Validar las traducciones
+### Validar el SQL traducido
 
-El validador compara los JSON de data/ con los archivos SQL de output/. Copia allí el SQL recién generado si quieres incluirlo en esa comprobación:
+El validador compara los JSON de `data/` con los archivos SQL de `output/`. Copia primero el resultado que quieras comprobar a ese directorio:
 
 ```bash
 cp locale_misiones701-800_esES.sql output/
 python validar_traduccion.py --report output/reporte_cobertura-local.json
 ```
-El comando muestra la cobertura y las incidencias. Devuelve un código distinto de cero cuando encuentra errores; los avisos terminológicos deben revisarse, aunque no fallen por sí solos. El informe JSON es opcional. Para indicar otras ubicaciones, usa --sources, --outputs o --glossary; por ejemplo:
+
+También puedes indicar otras rutas:
 
 ```bash
-python validar_traduccion.py --sources data --outputs output --glossary data/glosario_esES.json
+python validar_traduccion.py \
+  --sources data \
+  --outputs output \
+  --glossary data/glosario_esES.json \
+  --report output/reporte_cobertura-local.json
 ```
-Para resumir o filtrar los resultados guardados en el reporte sin abrir el JSON a mano, usa revisar_hallazgos.py:
+
+El resumen muestra la cobertura y los hallazgos. El proceso termina con código `1` si encuentra errores, `2` si no puede procesar los datos y `0` si no encuentra errores. Los avisos terminológicos deben revisarse, aunque por sí solos no hacen fallar la validación.
+
+### Revisar hallazgos
+
+Una vez generado un reporte JSON, puedes resumirlo o filtrar sus incidencias:
 
 ```bash
-python -X utf8 revisar_hallazgos.py --report output/reporte_cobertura-local.json --resumen
-python -X utf8 revisar_hallazgos.py --report output/reporte_cobertura-local.json --severidad error --codigo untranslated --limite 0
+# Resumen general
+python revisar_hallazgos.py \
+  --reporte output/reporte_cobertura-local.json \
+  --resumen
+
+# Errores de marcadores, sin límite de resultados
+python revisar_hallazgos.py \
+  --reporte output/reporte_cobertura-local.json \
+  --severidad error \
+  --codigo placeholder \
+  --limite 0
+
+# Mostrar solo los IDs únicos de misiones con campos sin traducir
+python revisar_hallazgos.py \
+  --reporte output/reporte_cobertura-local.json \
+  --severidad error \
+  --codigo untranslated \
+  --ids
 ```
 
-Listar todos los hallazgos de un código concreto (por ejemplo, untranslated o placeholder) o de un archivo SQL:
+Entre los filtros disponibles están `--severidad` (`error` o `warning`), `--codigo`, `--archivo`, `--limite` y `--ids`. Consulta todas las opciones con:
+
 ```bash
-python -X utf8 revisar_hallazgos.py --severidad error --codigo untranslated --limite 0
-python -X utf8 revisar_hallazgos.py --severidad error --codigo placeholder --limite 0
-python -X utf8 revisar_hallazgos.py --severidad error --archivo output/ --limite 0
+python revisar_hallazgos.py --help
 ```
 
-Opciones principales de revisar_hallazgos.py:
-| Opción | Uso |
-| ---- | --- |
-| --reporte  | Ruta al archivo JSON del reporte (por defecto output/reporte_cobertura.json). |
-| --severidad | Filtra por error o warning. |
-| --codigo | filtra por código de hallazgo (missing, untranslated, placeholder o terminology). |
-| --archivo | filtra por subcadena en la ruta del archivo afectado. |
-| --limite | número máximo de resultados a mostrar (0 muestra todos; por defecto 50). |
-| --ids | muestra únicamente los IDs de misión únicos si el reporte los incluye. |
-| --resumen | muestra solo el resumen general sin el desglose de hallazgos. |
+### Auditar la caché
 
-### Auditar y mantener la caché
-
-Audita la caché y el SQL de rango configurado en [`auditar_traduccion.py`](auditar_traduccion.py):
+El auditor revisa entradas sospechosas de la caché y un archivo SQL definido mediante constantes en el script:
 
 ```bash
 python auditar_traduccion.py
 ```
 
-La opción `--limpiar` elimina de la caché las entradas que la auditoría considera sospechosas y guarda una copia de seguridad antes de modificarlas:
+Para eliminar de la caché las entradas señaladas, crea primero una copia de seguridad `.bak.json` y luego modifica la caché:
 
 ```bash
 python auditar_traduccion.py --limpiar
 ```
 
-[`poblar_cache_desde_sql.py`](poblar_cache_desde_sql.py) incorpora a la caché traducciones de una lista de SQL revisados definida en el propio script. Antes de ejecutarlo, comprueba que esa lista corresponde a los archivos que quieres importar; el script también crea una copia de seguridad.
+Revisa el informe antes de limpiar datos. Para auditar la caché y generar un reporte Markdown, también está disponible `auditar_cache.py`; sus rutas y filtros se consultan con `python auditar_cache.py --help`.
+
+### Integración opcional de habilidades
+
+`CoA_Habilidades/traducir_spells.py` y `CoA_Habilidades/traducir_spells_dbc.py` son herramientas separadas del flujo de misiones. Necesitan `PyMySQL`, Ollama y acceso a una base de datos compatible. Sus parámetros de conexión están definidos actualmente dentro de los scripts.
+
+> [!CAUTION]
+> **No ejecutes estos scripts sin revisar y actualizar primero la configuración de la base de datos.** Comprueba el host, puerto, usuario, contraseña, esquema y las operaciones SQL; no publiques credenciales ni las guardes en commits. Haz una copia de seguridad y prueba en una base de datos desechable o de desarrollo. La configuración de conexión no está externalizada mediante variables de entorno.
 
 ### Ejecutar las pruebas
+
+Desde la raíz del repositorio:
 
 ```bash
 python -m unittest discover -s tests -v
 ```
 
-## Estructura del proyecto
+## 🗂️ Estructura del proyecto
 
 | Ruta | Contenido |
-| --- | --- |
-| [`data/`](data/) | JSON de origen, caché de traducciones, glosario y registros de revisión. |
-| [`output/`](output/) | SQL de salida y reportes de cobertura existentes. |
+|---|---|
+| [`data/`](data/) | JSON de origen, caché de traducciones y glosario `esES`. |
+| [`output/`](output/) | SQL de localización y reportes existentes. |
 | [`sql/`](sql/) | Consultas y plantillas SQL de apoyo. |
+| [`CoA_Habilidades/`](CoA_Habilidades/) | Scripts y glosarios de traducción de habilidades. |
 | [`tests/`](tests/) | Pruebas unitarias del validador. |
-| [`archive/`](archive/) | SQL antiguo conservado como referencia; no lo ejecutes sin revisar su contenido. |
-| [`traducir_json.py`](traducir_json.py) | Traduce bloques SQL usando Ollama. |
-| [`validar_traduccion.py`](validar_traduccion.py) | Valida cobertura e integridad de las traducciones. |
-| [`auditar_traduccion.py`](auditar_traduccion.py) | Busca problemas sospechosos en la caché y en un SQL. |
-| [`poblar_cache_desde_sql.py`](poblar_cache_desde_sql.py) | Importa traducciones revisadas desde SQL a la caché. |
-| [`revisar_hallazgos.py`](revisar_hallazgos.py) | Extraer directamente las misiones afectadas o ver qué códigos de error quedan. |
+| [`archive/`](archive/) | SQL antiguo conservado como referencia; no lo ejecutes sin revisarlo. |
+| [`traducir_json.py`](traducir_json.py) | Traduce bloques SQL de misiones mediante Ollama. |
+| [`validar_traduccion.py`](validar_traduccion.py) | Valida cobertura, formato y coherencia de las traducciones. |
+| [`revisar_hallazgos.py`](revisar_hallazgos.py) | Resume y filtra hallazgos de un reporte JSON. |
+| [`auditar_traduccion.py`](auditar_traduccion.py) | Audita la caché y un SQL seleccionado en el script. |
+| [`poblar_cache_desde_sql.py`](poblar_cache_desde_sql.py) | Importa a la caché traducciones de SQL revisados; verifica las rutas configuradas antes de usarlo. |
 
-## Ayuda y contribuciones
+## 🤝 Contribuir
 
-Para reportar un problema o proponer una mejora, abre un [issue](https://github.com/Jorch13/traduccion-es-CoA/issues). El mantenedor del proyecto es [Jorch13](https://github.com/Jorch13).
+¡Las contribuciones son bienvenidas! Para proponer un cambio:
 
-Las contribuciones son bienvenidas mediante pull requests. Explica el cambio, ejecuta las pruebas y, si afecta a las traducciones, valida también la cobertura y la conservación de variables y etiquetas de WoW. No hay una guía de contribución separada en el repositorio; mantén los cambios acotados y revisa el SQL generado antes de proponerlo.
+1. Abre un [issue](https://github.com/Jorch13/traduccion-es-CoA/issues) para describir errores o discutir cambios importantes.
+2. Crea una rama a partir de `main` y mantén el cambio enfocado.
+3. Sigue el estilo existente y evita incluir credenciales, archivos temporales o cambios de traducción no relacionados.
+4. Ejecuta las pruebas y las validaciones pertinentes:
 
-## Antes de aplicar el SQL
+   ```bash
+   python -m unittest discover -s tests -v
+   python validar_traduccion.py
+   ```
 
-Los archivos SQL son resultados para tablas de localización y **no se aplican automáticamente**. Comprueba que coincidan con el esquema y la versión de tu base de datos, revisa lingüísticamente los textos y conserva una copia de seguridad. Prueba primero en una base de datos de desarrollo, nunca directamente en producción.
+   La validación puede informar errores si faltan traducciones en el checkout; comprueba que el resultado corresponda a los archivos que modificaste.
+
+5. Si el cambio afecta a traducciones, revisa el español, la terminología y la conservación de variables de WoW, etiquetas y formato.
+6. Abre un pull request hacia `main` con el propósito del cambio, un resumen de lo probado y cualquier impacto en los datos o SQL.
+
+No hay una guía de contribución independiente en el repositorio. Si cambia el comportamiento de un comando o formato de datos, actualiza también esta documentación.
+
+## 📄 Licencia
+
+Este repositorio **no incluye actualmente un archivo de licencia**. Por tanto, no hay términos de licencia de código abierto especificados en el proyecto; no asumas que el contenido puede reutilizarse, distribuirse o modificarse libremente. Si deseas reutilizarlo, solicita autorización al mantenedor o consulta al titular de los derechos. Para aclarar los términos de uso, el proyecto debería incorporar un archivo `LICENSE`.
+
+## 💬 Ayuda y contacto
+
+- 🐛 [Informar de un problema o solicitar una mejora](https://github.com/Jorch13/traduccion-es-CoA/issues).
+- 👤 [Perfil del mantenedor: Jorch13](https://github.com/Jorch13).
+- 📦 [Repositorio en GitHub](https://github.com/Jorch13/traduccion-es-CoA).
+
+<div align="center">
+
+**¿Te resulta útil?** Comparte errores, sugerencias o mejoras mediante un issue o un pull request.
+
+</div>
