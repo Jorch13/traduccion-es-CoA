@@ -1,21 +1,21 @@
 # Reporte de Auditoría de Caché — Teleports / NPCs
 
-- **Fecha:** 2026-12-13 02:28:50
+- **Fecha:** 2026-12-13 02:37:17
 - **Archivo de caché:** `data\cache_traduccion_es.json`
 - **Total de entradas auditadas:** 5485
-- **Entradas marcadas:** 183
+- **Entradas marcadas:** 95
 - **Entradas limpiadas en esta ejecución:** 0
 
 ## Resumen por motivo
 
 | Motivo | Cantidad |
 | --- | ---: |
-| `identica_al_original` | 86 |
-| `termino_ingles_sin_traducir` | 54 |
-| `frase_repetida_en_cadena` | 20 |
-| `palabra_repetida_seguida` | 17 |
-| `calco_o_traduccion_rara` | 13 |
+| `termino_ingles_sin_traducir` | 53 |
+| `frase_repetida_en_cadena` | 19 |
+| `palabra_repetida_seguida` | 14 |
+| `calco_o_traduccion_rara` | 11 |
 | `zona_con_multiples_traducciones` | 9 |
+| `identica_al_original` | 3 |
 
 ## Duplicados con traducción distinta (revisión prioritaria)
 
@@ -30,11 +30,11 @@ No se detectaron claves duplicadas con traducciones distintas.
 - `Manastorm Molten Core Garr` -> *Garr - Núcleo de Magma*
 - `Manastorm Molten Core Gehennas` -> *Gehennas - Núcleo de Magma*
 - `Manastorm moltencore Golemagg The Incinerator` -> *Golemagg el Incinerador - Núcleo de Magma*
-- `Manastorm Molten Core Lord Ragnaros` -> *Lord Ragnaros - Núcleo de Magma*
 - `Manastorm Molten Core Lucifron` -> *Lucifron - Núcleo de Magma*
 - `Manastorm Moltencore Magmadar` -> *Magmadar - Núcleo de Magma*
 - `Manastorm moltencore Shazzrah` -> *Shazzrah - Núcleo de Magma*
 - `Manastorm Moltencore Sulfuron Harbinger` -> *Presagista Sulfuron - Núcleo de Magma*
+- `Manastorm Molten Core Lord Ragnaros` -> *Lord Ragnaros - N?cleo de Magma*
 
 ## Detalle de entradas marcadas
 
@@ -43,7 +43,7 @@ No se detectaron claves duplicadas con traducciones distintas.
 - **Hiccup! Ho ho!** (`palabra_repetida_seguida`)
   - Traducción actual: `?Hic! ?Jo, jo!`
 - **It was horrible!  Verna woke me when she heard a ruckus in the fields.  The fields were full of hooligans.  We left in a rush and I forgot to pack my pocket watch.  Verna's pa gave me that watch on our wedding day and I feel just sick knowing those thieves have it.  I left the pocket watch in the wardrobe at the farmhouse.  Look for the field of pumpkins to the West -- you can't miss it.  If you bring it back to me, I'd sure be grateful!** (`frase_repetida_en_cadena`)
-  - Traducción actual: `?Fue horrible! Verna me despert? cuando oy? un alboroto en los campos. Los campos estaban llenos de gamberros. Salimos a toda prisa y olvid? meter en el equipaje mi reloj de bolsillo. El padre de Verna me dio ese reloj el d?a de nuestra boda y me revuelve el est?mago saber que lo tienen esos ladrones. Dej? el reloj de bolsillo en el armario de la granja. Busca el campo de calabazas al oeste; no tiene p?rdida. Si me lo traes de vuelta, te lo agradecer?a much?simo.`
+  - Traducción actual: `¡Fue horrible! Verna me despertó cuando oyó un alboroto en los campos. Los campos estaban llenos de gamberros. Salimos a toda prisa y olvidé meter en el equipaje mi reloj de bolsillo. El padre de Verna me dio ese reloj el día de nuestra boda y me revuelve el estómago saber que lo tienen esos ladrones. Dejé el reloj de bolsillo en el armario de la granja. Busca el campo de calabazas al oeste; no tiene pérdida. Si me lo traes de vuelta, te lo agradecería muchísimo.`
 - **Take shard. Take shard and give life.$BGive life and understand. Understand water is life... corruption stops life.$BYou protect and give life with water's power.** (`frase_repetida_en_cadena`)
   - Traducción actual: `Toma el fragmento. Toma el fragmento y da vida.$BDa vida y comprende. Comprende que el agua es vida... la corrupci?n detiene la vida.$BProteges y das vida con el poder del agua.`
 - **The clue to the treasure reads: Good work, matey!  Now ye need to head due east.  East up the bluffs, east to the road.  Look for the ol' chimney ruins near the side of the road.  There you'll find an old barrel with your next clue.** (`frase_repetida_en_cadena`)
@@ -68,26 +68,22 @@ No se detectaron claves duplicadas con traducciones distintas.
   - Traducción actual: `Toma el fragmento. Toma el fragmento y da vida.$B$BDa vida y comprende. Comprende que el agua es vida... la corrupci?n detiene la vida.$B$BProteges y das vida con el poder del agua.`
 - **El Conservador Remulos gu?a el C?rculo Cenarion en la preservaci?n de la naturaleza y el equilibrio, y su santuario sirve como un tributo permanente a ello. Al usar el adorno aqu?, se rinde homenaje a la importancia de este lugar dentro del C?rculo.** (`identica_al_original`)
   - Traducción actual: `El Conservador Remulos gu?a el C?rculo Cenarion en la preservaci?n de la naturaleza y el equilibrio, y su santuario sirve como un tributo permanente a ello. Al usar el adorno aqu?, se rinde homenaje a la importancia de este lugar dentro del C?rculo.`
-- **Take this note to Ello Ebonlocke, the Mayor of Darkshire.$B$BHe and I are old friends...and when he reads it and discovers what you did for me...I'm sure he'll be just as happy as I am!  Hahahaha!** (`termino_ingles_sin_traducir`)
-  - Traducción actual: `Entrégale este mensaje a lord Ebonlocke, el alcalde de Villa Oscura.$B$BÉl y yo somos viejos conocidos... y cuando lea esto y sepa lo que has hecho por mí... ¡estoy seguro de que se pondrá tan contento como yo! ¡Jajajaja!`
-- **We were deep in a vast mine in Westfall, hidden beneath a barn in Moonbrook. No clue where these stinkin' thieving types came from. Anyway, the mine tunnel collapsed on us. I got out but the others... well... the others haven't been heard from.$b$bYou look like you might have better luck in there. If you could look for my brother, I'd be thankful.  He always carried his Explorers' League Badge. If you can't find him, that badge would at least give me some peace of mind.** (`palabra_repetida_seguida`)
-  - Traducción actual: `Estábamos en una mina enorme de los Páramos de Poniente, oculta bajo un granero en Villarrobre. Ni idea de de dónde habían salido esos bandidos. Total, que el túnel de la mina se nos vino encima. Yo logré salir, pero... bueno... los demás... no han vuelto a aparecer.$b$bMe da que podrías tener más suerte por allí. Si puedes buscar a mi hermano, te lo agradecería muchísimo. Siempre llevaba encima el sello de la Liga de Expedicionarios. Si no lo encuentras, al menos ese sello me daría algo de consuelo.`
 - **$N, your bravery is remarkable. The People's Militia thanks you for your service to the people of Westfall. With VanCleef dead, this marks the beginning of the end for the Defias Brotherhood. Hopefully some day soon peace will once again grace the plains of this fair land.$B$BI salute you, $gLord:Lady;!** (`termino_ingles_sin_traducir`)
-  - Traducción actual: `$N, tu valentía es conocida por todos. La Milicia del Pueblo te agradece lo que has hecho por los Páramos de Poniente. Con VanCleef muerto, esto marca el principio del fin para la Hermandad Defias. Espero que la paz vuelva pronto a embellecer los campos de esta hermosa tierra.$B$B¡Te doy las gracias, $gLord:Lady;!`
+  - Traducción actual: `$N, tu valent?a es admirable. La Milicia del Pueblo te agradece tus servicios a los habitantes de los P?ramos de Poniente. Con VanCleef muerto, esto marca el principio del fin para la Hermandad Defias. Ojal? alg?n d?a pronto la paz vuelva a reinar en las llanuras de esta tierra.$B$B?Te saludo, $gLord:Lady;!`
 - **I'm on a quest, a quest to make the perfect stout.  I know I can do it -- brewing's in my blood.  I just need to find the right recipe...$B$BThe Frostmane trolls grow a plant, shimmerweed, high up in the hills to the east.  They use it in their strange, tribal rituals.  We dwarves haven't found much use for it, but it has a unique taste...and I want to experiment with it in my brews!$B$BGet me some shimmerweed from Frostmane seers, or swipe it from the trolls' shimmerweed baskets.** (`frase_repetida_en_cadena`)
-  - Traducción actual: `Estoy en una misión, una misión para crear la perfecta stout. Sé que puedo hacerlo —la cerveza está en mi sangre. Solo necesito encontrar la receta adecuada...$B$BLos trolls de Cabelletrastrada crecen un planta llamada hierbabrillante en las altas colinas al este. La usan en sus extraños rituales tribales. Los dwarves no hemos encontrado mucho uso para ella, pero tiene un sabor único...y quiero experimentar con ella en mis brebajes!$B$BConsígeme hierbabrillante de los videntes de Cabelletrastrada o roba una de las cestas de hierbabrillante de los trolls.`
+  - Traducción actual: `Estoy en una misi?n, una misi?n para elaborar la cerveza negra perfecta. S? que puedo lograrlo ?elaborar cerveza est? en mi sangre?. Solo necesito encontrar la receta adecuada...$B$BLos trolls Peloescarcha cultivan una planta, la hierbabrillante, en lo alto de las colinas al este. La usan en sus extra?os rituales tribales. Los enanos no le hemos encontrado mucho uso, pero tiene un sabor ?nico... ?y quiero experimentar con ella en mis cervezas!$B$BTr?eme algo de hierbabrillante de los videntes Peloescarcha o r?bala de las cestas de hierbabrillante de los trolls.`
 - **Lord Wishock is causing quite a stir amongst the House of Nobles.  He was made aware of our little "establishment" down here and is lobbying for a full investigation.  I have a plan to keep Wishock "preoccupied," but I'll need your help. $b$bThere is a flower growing in the Garden of Stalvan on the outskirts of Darkshire.  This small white flower is known as the Tear of Tilloa.  I will also need a Musquash Root, found only at the very base of the falls far beneath the Stonewrought Dam in the Wetlands.** (`termino_ingles_sin_traducir`)
-  - Traducción actual: `Lord Wishock está causando bastante revuelo entre la Casa de Nobles. Él se enteró de nuestro pequeño "establecimiento" por aquí y está pidiendo una investigación completa. Tengo un plan para mantener a Wishock "ocupado," pero necesitaré tu ayuda.$b$bHay una flor creciendo en el Jardín de Stalvan, al borde de Villadorada. Esta pequeña flor blanca se conoce como la Lágrima de Tilloa. También necesitaré un Raíz de Musquash, que solo se encuentra en la base más profunda del salto muy abajo del Presa de Hormigón en los Pantanos.`
+  - Traducción actual: `Lord Wishock est? causando bastante revuelo en la Casa de los Nobles. Se ha enterado de nuestro peque?o "establecimiento" aqu? abajo y est? presionando para que se abra una investigaci?n a fondo. Tengo un plan para mantener a Wishock "ocupado", pero necesitar? tu ayuda.$b$bHay una flor creciendo en el Jard?n de Stalvan, a las afueras de Villa Oscura. Esta peque?a flor blanca se conoce como la L?grima de Tilloa. Tambi?n necesitar? una Ra?z de Almizclera, que solo se encuentra en la base de las cataratas, muy por debajo de la Presa de Piedra Labrada en los Humedales.`
 - **Take the Black Claw Stout to Lord Wishock in the Hall of Petitioners.** (`termino_ingles_sin_traducir`)
-  - Traducción actual: `Llévate la Cumbre Negra Firme a lord Wishock en el Salón de los Súplicios.`
+  - Traducción actual: `Ll?vale la cerveza negra Garra Negra a lord Wishock en el Sal?n de los Peticionarios.`
 - **Lord Wishock, like all men, has his weaknesses.  His happens to be a fondness for liquor.  The hypocrisy is astounding.  The trite fool spends his days trying to shut down our little "tavern" while his nights are spent upstairs, running up a bill he never pays.  Well, let's see how Wishock likes this special brew I have prepared for him:  Black Claw stout.  It's got quite a kick, $n.$b$bTake it to him and see how he likes it.  Most likely the old fool is milling about the Hall of Petitioners.** (`termino_ingles_sin_traducir`)
-  - Traducción actual: `Lord Wishock, como todos los hombres, tiene sus debilidades. Su caso en particular es una afición por el lúpulo. La hipocresía es asombrosa. El tonto corriente pasa sus días intentando cerrar nuestro pequeño "tabernario" mientras que las noches las gasta arriba, acumulando facturas que nunca paga. Bueno, veamos cómo le gusta a Wishock esta cerveza especial que he preparado para él: Black Claw stout. Tiene un sabor muy potente,$n.$b$bÚsalo y ve a ver cómo le va. Probablemente el viejo tonto anda por los Almacenes de Súplica.`
+  - Traducción actual: `Lord Wishock, como todos los hombres, tiene sus debilidades. La suya es la afici?n a la bebida. La hipocres?a es asombrosa. El necio presuntuoso se pasa el d?a intentando cerrar nuestra peque?a "taberna" mientras pasa las noches arriba acumulando una cuenta que jam?s paga. Bueno, veamos qu? le parece a Wishock esta cerveza especial que he preparado para ?l: cerveza negra Garra Negra. Tiene bastante fuerza, $n.$b$bLl?vasela y mira a ver qu? tal le sienta. Lo m?s seguro es que el viejo necio ande rondando por el Sal?n de los Peticionarios.`
 - **Chapter III was my favorite.  It tells of Sir Erlgadin and Lady Rouack's first kill with a dwarven rifle.  And the end of Chapter III, why, such a cliffhanger!  $b$bLooks to me as though we still need pages 18, 20, 21 and 24 to finish the chapter.  Those pages are out there somewhere. . .** (`termino_ingles_sin_traducir`)
-  - Traducción actual: `Capítulo III fue mi favorito. Contaba la primera caza de Sir Erlgadin y Lady Rouack con un rifle enano. Y al final del Capítulo III, ¡qué cliffhanger!$b$bMe parece que aún necesitamos las páginas 18, 20, 21 y 24 para terminar el capítulo. Ese material está por ahí...`
+  - Traducción actual: `El Cap?tulo III era mi favorito. Cuenta la primera presa de Sir Erlgadin y Lady Rouack con un rifle enano. ?Y el final del Cap?tulo III, madre m?a, qu? intriga!$b$bMe parece que a?n necesitamos las p?ginas 18, 20, 21 y 24 para terminar el cap?tulo. Esas p?ginas andan por ah?...`
 - **Sick...so...very s-s-sick....$b$b...have contracted Stranglethorn Fever...deadly v-v-virus...$b$b...only cure...is...is...to eat the heart of M-m-m-m-mokk the Savage...elusive white beast...$b$b...Witch doctor Unbagwa...only one who can s-s-summon....$b$b...seek Unbagwa in hidden cave on southern cape...$b$b...hurry...dying...dying....** (`frase_repetida_en_cadena`)
-  - Traducción actual: `Sick...so...very s-s-sick....$b$b...ha contraído la fiebre de Stranglethorn...virus v-v-v mortal...$b$b...la única cura...es...es...ingerir el corazón de M-m-m-m-mokk el Feroz...bestia blanca esquiva...$b$b...el brujo adivino Unbagwa...sólo él puede llamar...$b$b...busca a Unbagwa en la cueva oculta del cabo sur...$b$b...apúrate...estoy muriendo...muriendo....`
+  - Traducción actual: `Enfermo... tan... muy e-e-enfermo...$b$b... he contra?do la fiebre de Tuercespina... un v-v-virus mortal...$b$b... la ?nica cura... es... es... comerse el coraz?n de M-m-m-m-Mokk el Salvaje... la esquiva bestia blanca...$b$b... el m?dico brujo Unbagwa... el ?nico que puede i-i-invocarlo...$b$b... busca a Unbagwa en la cueva oculta del cabo sur...$b$b... date prisa... me muero... me muero...`
 - **Oh...my poor Thurman! I begged him to leave Agamand Mills with me and my father, but his family loyalty was too strong! And I knew it! I just knew it that Brand meant him harm!! Oh, curse this Plague, and the Scourge!$B$B<Yvette's face then smoothes and grows cold.>$B$BBut regrets are for the weak. As a Forsaken, I have new goals and love is not one of them. I would thank you for delivering this letter, for I had wondered what happened to my past love.$B$BBut that life is over. Forever.** (`frase_repetida_en_cadena`)
-  - Traducción actual: `Oh...mi pobre Thurman! Le supliqué que se marchara con Agamand Mills y mi padre, pero su lealtad familiar era demasiado fuerte! Y lo sabía! Lo sabía perfectamente que Brand significabale daño!! Oh, maldita sea esta Peste y la Horda!$B$B<Entonces el rostro de Yvette se suaviza y se vuelve frío.>$B$BPero los remordimientos son para los débiles. Como Forsaken, tengo nuevos objetivos y el amor no es uno de ellos. Te agradecería que hayas entregado esta carta, ya que me preguntaba qué había sido de mi antigua pasión.$B$BPero esa vida está terminada. Para siempre.`
+  - Traducción actual: `?Oh... mi pobre Thurman! Le rogu? que dejara los Molinos de Agamand conmigo y con mi padre, ?pero su lealtad familiar era demasiado fuerte! ?Y lo sab?a! ?Sab?a perfectamente que Brand le har?a da?o! ?Oh, maldita sea esta Plaga y el Azote!$B$B<El rostro de Yvette se suaviza y se vuelve fr?o.>$B$BPerolamentarse es de d?biles. Como Renegada, tengo nuevos objetivos y el amor no es uno de ellos. Te agradezco que hayas entregado esta carta, pues me preguntaba qu? habr?a sido de mi antiguo amor.$B$BPero esa vida se acab?. Para siempre.`
 - **Another of the walking dead, hm? Must have been quite a shock, waking up in the crypt with only the cold and Mordo to greet you...$b$bI see the confusion on your face. Let me try to explain our... situation... to you.$b$bWe have been freed from the control of the Lich King by our new leader, Lady Sylvanas. The Dark Lady guides us in our war against the hated Scourge and the holdouts of humanity who dog our every step.** (`termino_ingles_sin_traducir`)
   - Traducción actual: `Otro de los muertos vivientes, hm? Debió ser un gran shock despertar en la cripta con solo el frío y Mordo para saludarte...$b$bVeo la confusión en tu cara. Permíteme intentar explicarte nuestra... situación... a ti.$b$bNos hemos liberado del control del Rey Hielo gracias a nuestro nuevo líder, Lady Sylvanas. La Señora Oscura nos guía en nuestra guerra contra el Odio y los últimos humanos que nos persiguen en cada paso.`
 - **Lady Sylvanas has called upon the Royal Apothecary Society. The Dark Lady believes our knowledge coupled with the newfound magic will provide the key to Arthas's demise.  She has challenged us to concoct a new plague, a plague deadlier than any ailment on Azeroth. This new disease will bring Arthas's Scourge Army to ruin.$b$bMy studies show that the blood of beasts might prove to be the key. Bring to me 5 vials of darkhound blood so I can test my theory. ** (`termino_ingles_sin_traducir`)
@@ -173,97 +169,19 @@ No se detectaron claves duplicadas con traducciones distintas.
 - **<Hammertoe holds his wounds and takes a moment to regain his composure before speaking again.>$B$BFind Ryedol, $N. Bring 'im me amulet. <cough cough> He'll... <cough> figure out what to do. He knows I was seeking the origins of our people, and he... <cough>... knows it was also my mission to stop the Shadowforge clan. They must not be allowed to find the scrolls... <cough>** (`palabra_repetida_seguida`)
   - Traducción actual: `<Tumbalete sostiene sus heridas y se toma un momento para recuperar la compostura antes de hablar nuevamente.>$B$BEncuentra Ryedol,$N. Ñóteselo y tráemelo mi amuleto. <tos tos> Él... <tos> lo hará. Sabe que buscaba las origenes de nuestro pueblo, y él... <tos>... también sabe que era mi misión detener a la clan Forja sombra. No deben encontrar los rollos... <tos>`
 - **You traveled all this way just to help an old woman? My my, aren't you a keeper?** (`palabra_repetida_seguida`)
-  - Traducción actual: `¿Has viajado todo este camino solo para ayudar a una anciana? Vaya vaya, ¿no eres un tesoro?`
-- **Defeat the Fam'retor Guardian and bring Lotwil's Shackles of Elemental Binding back to Lotwil Veriatus.** (`frase_repetida_en_cadena`)
-  - Traducción actual: `Derrota al Custodio Fam'retor y devuelve las Catenas que Fian Elementalmente a Lotwil a Lotwil Veriatus.`
+  - Traducción actual: `?Has viajado todo este camino solo para ayudar a una anciana? ?Vaya, vaya! ?No eres un tesoro?`
 - **Lo primero es endurecer un poco esa espalda de novato. Podría mandarte a Los Baldíos a cazar kodos, pero siendo honestos, nos sirves más vivo para seguir palmando pasta que muerto en una cuneta.$B$BLos jabalíes moteados que hay al norte de aquí deberían estar a tu altura... más o menos.** (`identica_al_original`)
   - Traducción actual: `Lo primero es endurecer un poco esa espalda de novato. Podría mandarte a los Baldíos a cazar kodos, pero siendo honestos, nos sirves más vivo para seguir palmando pasta que muerto en una cuneta.$B$BLos jabalíes moteados que hay al norte de aquí deberían estar a tu altura... más o menos.`
-- **Aeris Landing** (`identica_al_original`)
-  - Traducción actual: `Aeris Landing`
-- **Agama Gor** (`identica_al_original`)
-  - Traducción actual: `Agama Gor`
-- **Agol Watha** (`identica_al_original`)
-  - Traducción actual: `Agol Watha`
-- **Ala Taclar** (`identica_al_original`)
-  - Traducción actual: `Ala Taclar`
-- **Ameth Aran** (`identica_al_original`)
-  - Traducción actual: `Ameth Aran`
-- **An Daroth** (`identica_al_original`)
-  - Traducción actual: `An Daroth`
-- **An Owyn** (`identica_al_original`)
-  - Traducción actual: `An Owyn`
-- **An Telas** (`identica_al_original`)
-  - Traducción actual: `An Telas`
-- **AQ 20** (`identica_al_original`)
-  - Traducción actual: `AQ 20`
-- **AQ 40** (`identica_al_original`)
-  - Traducción actual: `AQ 40`
-- **Atalzul PVE** (`identica_al_original`)
-  - Traducción actual: `Atalzul PVE`
-- **Azerothdev Bb** (`identica_al_original`)
-  - Traducción actual: `Azerothdev Bb`
-- **Bael Modan** (`identica_al_original`)
-  - Traducción actual: `Bael Modan`
-- **Bashal Aran** (`identica_al_original`)
-  - Traducción actual: `Bashal Aran`
-- **Caer Darrow** (`identica_al_original`)
-  - Traducción actual: `Caer Darrow`
-- **Drak Agal** (`identica_al_original`)
-  - Traducción actual: `Drak Agal`
-- **Drak Mabwa** (`identica_al_original`)
-  - Traducción actual: `Drak Mabwa`
-- **Drak Sotra** (`identica_al_original`)
-  - Traducción actual: `Drak Sotra`
-- **Druk Thar** (`identica_al_original`)
-  - Traducción actual: `Druk Thar`
-- **Dubra Jin** (`identica_al_original`)
-  - Traducción actual: `Dubra Jin`
-- **Dun Algaz** (`identica_al_original`)
-  - Traducción actual: `Dun Algaz`
-- **Dun Argol** (`identica_al_original`)
-  - Traducción actual: `Dun Argol`
-- **Dun Garok** (`identica_al_original`)
-  - Traducción actual: `Dun Garok`
-- **Dun Mandarr** (`identica_al_original`)
-  - Traducción actual: `Dun Mandarr`
-- **Dun Modr** (`identica_al_original`)
-  - Traducción actual: `Dun Modr`
-- **Dun Niffelem** (`identica_al_original`)
-  - Traducción actual: `Dun Niffelem`
-- **Ethel Rethor** (`identica_al_original`)
-  - Traducción actual: `Ethel Rethor`
-- **Feralas 1764** (`identica_al_original`)
-  - Traducción actual: `Feralas 1764`
-- **Feralas PVE** (`identica_al_original`)
-  - Traducción actual: `Feralas PVE`
-- **Heb Drakkar** (`identica_al_original`)
-  - Traducción actual: `Heb Drakkar`
-- **Heb Valok** (`identica_al_original`)
-  - Traducción actual: `Heb Valok`
-- **Hiri Watha** (`identica_al_original`)
-  - Traducción actual: `Hiri Watha`
-- **Jintha Alor** (`identica_al_original`)
-  - Traducción actual: `Jintha Alor`
-- **K 3** (`identica_al_original`)
-  - Traducción actual: `K 3`
-- **Kaldros PVE** (`identica_al_original`)
-  - Traducción actual: `Kaldros PVE`
-- **Malaka Jin** (`identica_al_original`)
-  - Traducción actual: `Malaka Jin`
-- **Manastorm Black Rock Spire Warchief Rend Blackhand** (`calco_o_traduccion_rara`)
-  - Traducción actual: `Cacique Rend Cuchillablack Spire de la Nube de Mana`
-- **Manastorm Diremaul Captain Krom Crush** (`calco_o_traduccion_rara`)
-  - Traducción actual: `Capitán Krom Destroza Dire Fosa de la Mordaza`
 - **Manastorm Dire Maul Lord Hel'nurath** (`termino_ingles_sin_traducir`)
   - Traducción actual: `Lord Hel'nurath - La Masacre`
 - **Manastorm Gnomeregan Crowd Pummeler** (`termino_ingles_sin_traducir`)
   - Traducción actual: `Aporreador de Multitudes - Gnomeregan`
 - **Manastorm Gnomeregan Mekgineer Thermaplugg** (`termino_ingles_sin_traducir`)
-  - Traducción actual: `Mekgineer Thermaplugg - Gnomeregan`
+  - Traducción actual: `Mekigeniero Termochufe - Gnomeregan`
 - **Manastorm Gnomeregan Viscous Fallout** (`termino_ingles_sin_traducir`)
-  - Traducción actual: `Radiación Viscosa - Gnomeregan`
+  - Traducción actual: `Radiaci?n Viscosa - Gnomeregan`
 - **Manastorm Maraudon Celebrasthe Cursed** (`calco_o_traduccion_rara`, `termino_ingles_sin_traducir`)
-  - Traducción actual: `Celebrás el Maldito - Maraudon`
+  - Traducción actual: `Celebr?s el Maldito - Maraudon`
 - **Manastorm Maraudon Landslide** (`calco_o_traduccion_rara`, `termino_ingles_sin_traducir`)
   - Traducción actual: `Derrumbamiento - Maraudon`
 - **Manastorm Maraudon Lord Vylentongue** (`calco_o_traduccion_rara`, `termino_ingles_sin_traducir`)
@@ -287,7 +205,7 @@ No se detectaron claves duplicadas con traducciones distintas.
 - **Manastorm moltencore Golemagg The Incinerator** (`zona_con_multiples_traducciones`)
   - Traducción actual: `Golemagg el Incinerador - Núcleo de Magma`
 - **Manastorm Molten Core Lord Ragnaros** (`termino_ingles_sin_traducir`, `zona_con_multiples_traducciones`)
-  - Traducción actual: `Lord Ragnaros - Núcleo de Magma`
+  - Traducción actual: `Lord Ragnaros - N?cleo de Magma`
 - **Manastorm Molten Core Lucifron** (`zona_con_multiples_traducciones`)
   - Traducción actual: `Lucifron - Núcleo de Magma`
 - **Manastorm Moltencore Magmadar** (`zona_con_multiples_traducciones`)
@@ -296,111 +214,17 @@ No se detectaron claves duplicadas con traducciones distintas.
   - Traducción actual: `Shazzrah - Núcleo de Magma`
 - **Manastorm Moltencore Sulfuron Harbinger** (`zona_con_multiples_traducciones`)
   - Traducción actual: `Presagista Sulfuron - Núcleo de Magma`
-- **Manastorm onyxia Lair Onyxia** (`termino_ingles_sin_traducir`, `palabra_repetida_seguida`)
-  - Traducción actual: `Manastorm Morada de Onyxia Onyxia`
+- **Manastorm onyxia Lair Onyxia** (`termino_ingles_sin_traducir`)
+  - Traducción actual: `Onyxia - Guarida de Onyxia`
 - **Manastorm Open World Lady Sevine** (`termino_ingles_sin_traducir`)
   - Traducción actual: `Lady Sevine - Mundo Abierto`
-- **Manastorm uldaman Grimlok** (`identica_al_original`)
-  - Traducción actual: `Manastorm Uldaman Grimlok`
 - **Maraudon** (`calco_o_traduccion_rara`, `termino_ingles_sin_traducir`)
   - Traducción actual: `Maraudon`
 - **Maraudon Orange** (`calco_o_traduccion_rara`, `termino_ingles_sin_traducir`)
   - Traducción actual: `Maraudon Naranja`
 - **Maraudon Purple** (`calco_o_traduccion_rara`, `termino_ingles_sin_traducir`)
   - Traducción actual: `Maraudon P?rpura`
-- **Mazra Alor** (`identica_al_original`)
-  - Traducción actual: `Mazra Alor`
-- **Morlos Aran** (`identica_al_original`)
-  - Traducción actual: `Morlos Aran`
-- **Murder Eow** (`identica_al_original`)
-  - Traducción actual: `Murder Eow`
-- **Naxxramas 535** (`identica_al_original`)
-  - Traducción actual: `Naxxramas 535`
-- **Newnerub 910** (`identica_al_original`)
-  - Traducción actual: `Newnerub 910`
-- **Olsens Farthing** (`identica_al_original`)
-  - Traducción actual: `Olsens Farthing`
 - **Onyxias Lair** (`termino_ingles_sin_traducir`)
   - Traducción actual: `Guarida de Onyxia`
 - **Onyxias Lair Instance** (`termino_ingles_sin_traducir`)
   - Traducción actual: `Instancia: Guarida de Onyxia`
-- **Quel Thalas** (`identica_al_original`)
-  - Traducción actual: `Quel Thalas`
-- **Scott Test** (`identica_al_original`)
-  - Traducción actual: `Scott Test`
-- **Seradane 887** (`identica_al_original`)
-  - Traducción actual: `Seradane 887`
-- **Setis PVE** (`identica_al_original`)
-  - Traducción actual: `Setis PVE`
-- **Shadra Alor** (`identica_al_original`)
-  - Traducción actual: `Shadra Alor`
-- **Shaol Watha** (`identica_al_original`)
-  - Traducción actual: `Shaol Watha`
-- **Sty La** (`identica_al_original`)
-  - Traducción actual: `Sty La`
-- **Tanaris 1767** (`identica_al_original`)
-  - Traducción actual: `Tanaris 1767`
-- **Test FFa** (`identica_al_original`)
-  - Traducción actual: `Test FFa`
-- **Tethris Aran** (`identica_al_original`)
-  - Traducción actual: `Tethris Aran`
-- **Thor Modan** (`identica_al_original`)
-  - Traducción actual: `Thor Modan`
-- **Tor Watha** (`identica_al_original`)
-  - Traducción actual: `Tor Watha`
-- **Ulduar 1758** (`identica_al_original`)
-  - Traducción actual: `Ulduar 1758`
-- **Valkyrion 1758** (`identica_al_original`)
-  - Traducción actual: `Valkyrion 1758`
-- **Veil Lashh** (`identica_al_original`)
-  - Traducción actual: `Veil Lashh`
-- **Veil Lithic** (`identica_al_original`)
-  - Traducción actual: `Veil Lithic`
-- **Veil Rhaze** (`identica_al_original`)
-  - Traducción actual: `Veil Rhaze`
-- **Veil Ruuan** (`identica_al_original`)
-  - Traducción actual: `Veil Ruuan`
-- **Veil Shalas** (`identica_al_original`)
-  - Traducción actual: `Veil Shalas`
-- **Veil Shienor** (`identica_al_original`)
-  - Traducción actual: `Veil Shienor`
-- **Veil Skith** (`identica_al_original`)
-  - Traducción actual: `Veil Skith`
-- **Veil Vekh** (`identica_al_original`)
-  - Traducción actual: `Veil Vekh`
-- **Westfall 1769** (`identica_al_original`)
-  - Traducción actual: `Westfall 1769`
-- **Wonka Wonka** (`identica_al_original`, `palabra_repetida_seguida`)
-  - Traducción actual: `Wonka Wonka`
-- **Zeb Halak** (`identica_al_original`)
-  - Traducción actual: `Zeb Halak`
-- **Zeb Nowa** (`identica_al_original`)
-  - Traducción actual: `Zeb Nowa`
-- **Zeb Sora** (`identica_al_original`)
-  - Traducción actual: `Zeb Sora`
-- **Zeb Tela** (`identica_al_original`)
-  - Traducción actual: `Zeb Tela`
-- **Zeb Watha** (`identica_al_original`)
-  - Traducción actual: `Zeb Watha`
-- **Zeth Gor** (`identica_al_original`)
-  - Traducción actual: `Zeth Gor`
-- **Zim Abwa** (`identica_al_original`)
-  - Traducción actual: `Zim Abwa`
-- **Zim Rhuk** (`identica_al_original`)
-  - Traducción actual: `Zim Rhuk`
-- **Zim Torga** (`identica_al_original`)
-  - Traducción actual: `Zim Torga`
-- **Zin NZothi** (`identica_al_original`)
-  - Traducción actual: `Zin NZothi`
-- **Zol Heb** (`identica_al_original`)
-  - Traducción actual: `Zol Heb`
-- **Zul Aman** (`identica_al_original`)
-  - Traducción actual: `Zul Aman`
-- **Zul Drak** (`identica_al_original`)
-  - Traducción actual: `Zul Drak`
-- **Zul Farrak** (`identica_al_original`)
-  - Traducción actual: `Zul Farrak`
-- **Zul Gurub** (`identica_al_original`)
-  - Traducción actual: `Zul Gurub`
-- **Zun Watha** (`identica_al_original`)
-  - Traducción actual: `Zun Watha`
