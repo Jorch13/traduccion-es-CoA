@@ -8,11 +8,15 @@ CACHE_FILE = BASE_DIR / "data" / "cache_traduccion_es.json"
 BACKUP_FILE = BASE_DIR / "data" / "cache_traduccion_es.bak.json"
 LOG_FILE = BASE_DIR / "data" / "revisar_traduccion.log"
 
-# Archivos SQL ya revisados de las misiones 1 a la 300
+# Archivos SQL ya revisados de las misiones 1 a la 700
 SQL_FILES = [
-    BASE_DIR / "output" / "locale_misiones_esES.sql",
+    BASE_DIR / "output" / "locale_misiones1-100_esES.sql",
     BASE_DIR / "output" / "locale_misiones101-200_esES.sql",
     BASE_DIR / "output" / "locale_misiones201-300_esES.sql",
+    BASE_DIR / "output" / "locale_misiones301-400_esES.sql",
+    BASE_DIR / "output" / "locale_misiones401-500_esES.sql",
+    BASE_DIR / "output" / "locale_misiones501-600_esES.sql",
+    BASE_DIR / "output" / "locale_misiones601-700_esES.sql",
 ]
 
 # Patrones de traducciones dudosas o con restos raros que NO queremos meter en la caché
@@ -68,25 +72,34 @@ def extraer_campos_sql_por_id(sql_text: str) -> dict[tuple[int, str], str]:
 
 
 def cargar_json_originales() -> dict[tuple[int, str], str]:
-    """Extrae textos originales en inglés desde bloque_locale_sql de los JSON en ./data/."""
-    originales: dict[tuple[int, str], str] = {}
-    for json_path in sorted((BASE_DIR / "data").glob("*.json")):
-        if "cache" in json_path.name.lower() or json_path.name.endswith(".bak.json"):
-            continue
-        try:
-            payload = json.loads(json_path.read_text(encoding="utf-8"))
-        except Exception as exc:
-            print(f"Aviso: no se pudo leer {json_path.name}: {exc}")
-            continue
+  """Extrae textos originales en inglés desde bloque_locale_sql de los JSON en ./data/."""
+  originales: dict[tuple[int, str], str] = {}
+  for json_path in sorted((BASE_DIR / "data").glob("*.json")):
+    if "cache" in json_path.name.lower() or json_path.name.endswith(".bak.json"):
+      continue
+    try:
+      payload = json.loads(json_path.read_text(encoding="utf-8"))
+    except Exception as exc:
+      print(f"Aviso: no se pudo leer {json_path.name}: {exc}")
+      continue
 
-        rows = payload.get("rows", payload if isinstance(payload, list) else [])
-        for row in rows:
-            if not isinstance(row, dict):
-                continue
-            bloque = row.get("bloque_locale_sql")
-            if isinstance(bloque, str) and bloque.strip():
-                originales.update(extraer_campos_sql_por_id(bloque))
-    return originales
+    if isinstance(payload, list):
+      rows = payload
+    elif isinstance(payload, dict):
+      rows = payload.get("rows", [])
+    else:
+      rows = []
+
+    if not isinstance(rows, list):
+      continue
+
+    for row in rows:
+      if not isinstance(row, dict):
+        continue
+      bloque = row.get("bloque_locale_sql")
+      if isinstance(bloque, str) and bloque.strip():
+        originales.update(extraer_campos_sql_por_id(bloque))
+  return originales
 
 
 def main() -> None:

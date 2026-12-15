@@ -64,7 +64,7 @@ VALUES
     (
         102,
         'esES',
-        'Bien hecho, $N. Con valientes aventureros como tú luchando a favor de la Milicia del Pueblo, el Oeste Field podría volver a ser el próspero huerto que alguna vez fue. Por favor acepta esto en reconocimiento de tus esfuerzos.',
+        'Bien hecho, $N. Con valientes aventureros como tú luchando a favor de la Milicia del Pueblo, el Páramos de Poniente podría volver a ser el próspero huerto que alguna vez fue. Por favor acepta esto en reconocimiento de tus esfuerzos.',
         0
     ) AS new_vals ON DUPLICATE KEY
 UPDATE `RewardText` = new_vals.`RewardText`,
@@ -261,7 +261,14 @@ INSERT INTO
         `VerifiedBuild`
     )
 VALUES
-    (108, 'esES', 'Recompensa misteriosa', '', '', 0) AS new_vals ON DUPLICATE KEY
+    (
+        108,
+        'esES',
+        '<TXT> Recompensa misteriosa',
+        '',
+        '',
+        0
+    ) AS new_vals ON DUPLICATE KEY
 UPDATE `Title` = new_vals.`Title`,
 `Objectives` = new_vals.`Objectives`,
 `Details` = new_vals.`Details`,
@@ -319,7 +326,7 @@ VALUES
         'esES',
         'Análisis de partes de insecto',
         'Consulta en Gadgetzan al alquimista Pestlezugg sobre su análisis de las partes de insecto.',
-        'Voy a dedicar un tiempo a examinar el equipo de topografía de Scrimshank... así como a ordenar sus efectos personales. Tengo el extraño presentimiento de que este no será nuestro último encontronazo con esos insectos.$B$BMe gustaría que comprobaras con el alquimista Pestlezugg si ya ha tenido ocasión de analizar las partes de insecto que le enviamos. Si están listas, $g chico : chica;, tráemelas.',
+        'Voy a dedicar un tiempo a revisar el equipo topográfico de Scrimshank... y también a poner en orden sus pertenencias personales. Me da en la nariz que esta no será la última baja que suframos contra estos bichos.$B$BMe gustaría que comprobaras con el alquimista Pestlezugg si ha tenido oportunidad de procesar las partes de insecto que le enviamos. Si están listas, tráemelas.',
         0
     ) AS new_vals ON DUPLICATE KEY
 UPDATE `Title` = new_vals.`Title`,
@@ -571,7 +578,7 @@ VALUES
         'esES',
         'Cerveza Trueno',
         'Lleva a Grimbooze Trueno 5 unidades de lúpulo para completar su brebaje especial.',
-        '¡Date prisa, amigo mío, muévete con ligereza!$b$bPara que nuestra buena cerveza sepa$b$bmás a cerveza y menos a potaje,$b$bhay que añadirle lúpulo para hacer la bebida.',
+        'Date prisa, amigo mío, muévete con ligereza $bPara que nuestra cerveza oscura sepa $bMás a cerveza y menos a estofado, $bHace falta lúpulo para hacer la bebida.',
         0
     ) AS new_vals ON DUPLICATE KEY
 UPDATE `Title` = new_vals.`Title`,
@@ -585,7 +592,7 @@ VALUES
     (
         117,
         'esES',
-        '¡Lúpulo y malta, levadura y cebada!$b$bEl paladar siente una auténtica maravilla,$b$bno hace falta ruego ni súplica,$b$b¡porque la cerveza Trueno llega en un barril!',
+        'Lúpulo y cebada, levadura y malta $bLas papilas gustativas sienten un asalto sin falta, $bNo hace falta rogar ni suplicar $b¡Porque la cerveza Trueno llega en un barril!',
         0
     ) AS new_vals ON DUPLICATE KEY
 UPDATE `RewardText` = new_vals.`RewardText`,
@@ -1193,7 +1200,7 @@ VALUES
     (
         134,
         'esES',
-        '¡Gracias... bueno, gracias a ti, $N! Te has ganado con creces tu recompensa.$B¡Ah, qué noches tan felices nos esperan!',
+        'Gracias a los No... bueno, ¡gracias a TI, $N! Te has ganado tu recompensa con creces.$B$B¡Ajá! ¡Felices! ¡Felices noches nos esperan!',
         0
     ) AS new_vals ON DUPLICATE KEY
 UPDATE `RewardText` = new_vals.`RewardText`,
@@ -1285,7 +1292,7 @@ VALUES
     (
         137,
         'esES',
-        'Compensación de Ventormenta',
+        '<NYI> <TXT> Condecoración de Ventormenta',
         'El general Marcus Jonathan, en Ventormenta, aceptará una condecoración del bosque de Elwynn. Entregarle ese documento te recompensará con un escudo o una armadura a elegir.',
         'Si consigues una distinción de uno de nuestros mariscales, tráemela. Te servirá para conseguir unos guantes con el emblema del león.',
         0
@@ -1322,12 +1329,7 @@ UPDATE `Title` = new_vals.`Title`,
 INSERT INTO
     `quest_offer_reward_locale` (`ID`, `locale`, `RewardText`, `VerifiedBuild`)
 VALUES
-    (
-        138,
-        'esES',
-        '¡Buen trabajo, cazatesoros!',
-        0
-    ) AS new_vals ON DUPLICATE KEY
+    (138, 'esES', '¡Buen trabajo, cazatesoros!', 0) AS new_vals ON DUPLICATE KEY
 UPDATE `RewardText` = new_vals.`RewardText`,
 `VerifiedBuild` = new_vals.`VerifiedBuild`;
 
@@ -1887,7 +1889,7 @@ VALUES
         'esES',
         'Devuelve el peine',
         'Devuelve el peine de pelo espectral a Madame Eva en Villa Oscura.',
-        '¡NO!$B¡Toma, llévate este peine y lárgate de aquí!$B¡Soy un monstruo y nadie volverá a verme guapa nunca más!$B',
+        '¡NO!$B$B¡Llévatelo, quítame este peine de delante!$B$B¡Soy un monstruo y nadie volverá a verme hermosa nunca más!',
         0
     ) AS new_vals ON DUPLICATE KEY
 UPDATE `Title` = new_vals.`Title`,
@@ -1923,7 +1925,7 @@ VALUES
         'esES',
         'La Hermandad Defias',
         'Sirve de escolta al traidor Defias hasta la guarida secreta de la Hermandad Defias. Cuando el traidor Defias te indique dónde se esconden VanCleef y los suyos, vuelve junto a Gryan Stoutmantle con la información.',
-        '¿Conque Gryan Stoutmantle manda a un enclenque $r como tú a protegerme? Ya veremos si das la talla. Mejor tráete también a unos amigos.$b¿Sabes cómo va esto, no? Tú me cubres las espaldas y yo te llevo a la guarida Defias. Pero no te separes de mí. La Hermandad Defias quiere mi cabeza ahora mismo. Si me ven contigo, intentarán matarme.$bAvísame cuando tú y los que quieras reunir estéis listos para partir.$b',
+        '¿Conque Stoutmantle envía a un $r enclenque como tú a protegerme? Supongo que tendrá que servir. Será mejor que traigas también a unos amigos.$b$bSabes cuál es el trato, ¿no? Tú me cubres las espaldas y yo te llevo a la guarida de los Defias. Pero procura quedarte bien cerca de mí. La banda de los Defias quiere mi cabeza ahora mismo. Si me ven contigo, intentarán matarme.$b$bAvísame cuando tú y los amigos que puedas reunir estéis listos para salir.',
         0
     ) AS new_vals ON DUPLICATE KEY
 UPDATE `Title` = new_vals.`Title`,
@@ -2117,7 +2119,7 @@ VALUES
     (
         160,
         'esES',
-        'Ebonlocke examina la carta...$B¿Qué idioma es este? Parece antiguo... No puedo leerlo.$B',
+        '<Ello looks at the letter...>$B$B¿Qué idioma es este? Parece antiguo... No puedo leerlo.',
         0
     ) AS new_vals ON DUPLICATE KEY
 UPDATE `RewardText` = new_vals.`RewardText`,
@@ -2463,7 +2465,7 @@ VALUES
         'esES',
         'Una nueva amenaza',
         'Balir Martillo Frío quiere que mates a 6 troggs Piel Tosca y a 6 troggs Brutotes Piel Tosca.',
-        'Espero que estés aquí para echarnos una mano, $c. Tras el último ataque de los troggs, nos vendría de perlas toda la ayuda posible.$b$bHe oído que esos bichos han salido por todas partes, y parece que el Valle de Frío no es excepción. Los han visto por todas las colinas del sureste y cerca del lago helado.$b$bY por si fuera poco, hace apenas unas noches atacaron y tomaron nuestro campamento del oeste.$b$bAndamos algo escasos de gente por aquí, $gmuchacho:muchacha;, y necesitamos brazos fuertes para echar a los troggs.',
+        'Espero que estés aquí para echarnos una mano, $c. Tras el último ataque de los troggs, nos vendría de perlas toda la ayuda posible.$b$bHe oído que esos bichos han salido por todas partes, y parece que el Valle de Frío no es excepción. Los han visto por todas las colinas del sureste y cerca del lago helado.$b$bY por si fuera poco, hace apenas unas noches atacaron y tomaron nuestro campamento del oeste. $b$bAndamos algo escasos de gente por aquí, $g lad : lass;, y necesitamos brazos fuertes para ayudar a echar a los troggs.',
         0
     ) AS new_vals ON DUPLICATE KEY
 UPDATE `Title` = new_vals.`Title`,
@@ -2499,7 +2501,7 @@ VALUES
         'esES',
         'El secreto de la torre',
         'Busca los documentos en lo alto de la torre al norte de Ventormenta y entrégaselos a Khelden Bremen.',
-        'Hay unos documentos importantes en lo alto de la torre al norte de Ventormenta, en el Valle de los Héroes. Necesito que te hagas con ellos. Están vigilados por guardias peligrosos, así que no será fácil. Si logras traerme esos documentos, te enseñaré un truco.',
+        'Has sido muy amable conmigo, $N. Nunca soñé que me fuera a divertir tanto durante la Semana de los Niños. Gracias. No quiero estar triste por lo que me ha pasado ni nada de eso; mis padres siempre me dijeron que me sobrepusiera a cualquier cosa mala que ocurra. ¿Sabes?, cuando sea mayor quiero ser un héroe... justo como tú.$B$BMe da pena decirlo, pero ya es hora de volver a casa. ¡Vamos y le diré a la matrona qué persona tan increíble eres!',
         0
     ) AS new_vals ON DUPLICATE KEY
 UPDATE `Title` = new_vals.`Title`,
@@ -2513,7 +2515,7 @@ VALUES
     (
         171,
         'esES',
-        'Excelente... Muy bien hecho, $N. Aquí tienes tu recompensa.',
+        'Que los cielos te bendigan, $N. Has hecho por Randis más de lo que la mayoría jamás pensaría hacer por él. Gracias; eres una estrella brillante en los cielos de la Alianza.$b$bPor favor, si puedes sacar un rato, vuelve a visitarnos. Sé que a Randis le gustaría, y a mí también.',
         0
     ) AS new_vals ON DUPLICATE KEY
 UPDATE `RewardText` = new_vals.`RewardText`,
@@ -2535,7 +2537,7 @@ VALUES
         'esES',
         'La maldición de Sven',
         'Reúne 6 astillas de hueso de necrófago y llévaselas a Sven.',
-        '¿De veras? ¿De verdad harías eso por mí, $c? Entonces quizá al final no sea tan mal tipo.$b$bMira, necesito que reúnas astillas de hueso de los necrófagos de por aquí. Si me traes 6, podré empezar a preparar un brebaje para intentar romper la maldición que pesa sobre mí. No te preocupes por la paga: algo encontraremos.',
+        '¿Estás dispuesto a ayudarnos aquí en el orfanato? Que te bendigan, amigo; tu ayuda durante la Semana de los Niños será incalculable.$B$BToma este silbato. Solo podrás usarlo durante un breve periodo de tiempo, por lo general no más allá de la propia Semana de los Niños. Cuando lo uses, podrás hablar con el niño o niña que hayas aceptado cuidar. Si lo usas de nuevo, despedirás al pequeño.$B$B¡Sin falta, $N: usa el silbato y conoce a tu pupilo! Estoy seguro de que estará deseando conocerte.',
         0
     ) AS new_vals ON DUPLICATE KEY
 UPDATE `Title` = new_vals.`Title`,
@@ -2549,7 +2551,7 @@ VALUES
     (
         172,
         'esES',
-        'Gracias por traerme estas astillas de hueso, $c. Con ellas podré dar el primer paso para intentar romper esta maldición.',
+        '¡Zug zug! Me llamo Grunth, y supongo que vas a cuidarme. Eres un aventurero, como lo fueron mi mamá y mi papá. Mi matrona dice que murieron con honor en batalla. Me alegra conocerte.$B$BEspero que hagamos un montón de cosas juntos. Tengo algunas cosas que me gustaría hacer, y la matrona dice que serás como un hermano mayor para mí durante esta semana. Eso me gustaría muchísimo.',
         0
     ) AS new_vals ON DUPLICATE KEY
 UPDATE `RewardText` = new_vals.`RewardText`,
@@ -2571,7 +2573,7 @@ VALUES
         'esES',
         'El elixir del dolor',
         'Reúne 5 colmillos de araña de zancudo, 5 cuernos de lobo sombrío y 5 garras de oso de las cavernas, y llévaselos a Sven.',
-        'La primera parte está lista, y ahora me hace falta reunir el resto de ingredientes para el elixir. Si me consigues 5 colmillos de araña de zancudo, 5 cuernos de lobo sombrío y 5 garras de oso de las cavernas, podré terminarlo.$b$bLos zancudos merodean por gran parte del bosque. Los lobos sombríos y los osos de las cavernas también se ven por todo el Bosque del Ocaso, pero la mayoría andan por el norte y el oeste.',
+        'La oscuridad parece verse atraída inexorablemente hacia el Bosque del Ocaso. La misión del maestro Carevin es expulsar el mal y la herejía. Gracias a nuestros esfuerzos, la gente de Villa Oscura se mantiene a salvo.$b$b¿Crees que eres digno de unirte a nosotros?$b$bYo también lo pensé en su día. Desilusionado por la complacencia de la Guardia, me uní al maestro Carevin. Si deseas demostrar tu valía, no será con palabras.$b$bPon a prueba tus habilidades contra los huargen tejedores de sombras Velanoche en la Arboleda de Clarobo--¡claro, ja!--y en el Huerto Podrido.',
         0
     ) AS new_vals ON DUPLICATE KEY
 UPDATE `Title` = new_vals.`Title`,
@@ -2585,7 +2587,7 @@ VALUES
     (
         173,
         'esES',
-        '¡Estupendo! Has conseguido todos los ingredientes que necesitaba. Ahora me pondré a preparar el elixir.',
+        'Impresionante, $N. Parece que eres lo bastante capaz como para valerte por ti mismo. Quizá pueda encontrarse un reto más adecuado para alguien de tus habilidades.$b$bAunque resulta curioso... Los huargen parecían surgir de la nada. Pero bueno, con todas las demás criaturas extrañas que han cruzado nuestras fronteras, supongo que es solo una preocupación más.',
         0
     ) AS new_vals ON DUPLICATE KEY
 UPDATE `RewardText` = new_vals.`RewardText`,
@@ -2607,7 +2609,7 @@ VALUES
         'esES',
         'El elixir del dolor',
         'Lleva el elixir del dolor a Calvo.',
-        'Ya está listo. Pero no pienso tomármelo yo solo. Quiero que se lo lleves a Calvo. Es un tipo curioso que anda por una choza en el norte del Bosque del Ocaso, cerca del Cementerio de la Cuerva. Dile que se lo manda Sven.',
+        'Mi amigo gnómico, Cog, me ha prometido ayudarme a construir un dispositivo que me permita mirar hacia las estrellas. Existe una verdad, más allá de la magia, que puede explicar la extraña transformación del bosque.$b$bTráeme un tubo de bronce fabricado por un ingeniero hábil. Ese es el primer paso, según el plano de Cog.',
         0
     ) AS new_vals ON DUPLICATE KEY
 UPDATE `Title` = new_vals.`Title`,
@@ -2621,7 +2623,7 @@ VALUES
     (
         174,
         'esES',
-        '¿Sven? ¡Ja! ¡Qué chiste más bueno! ¿Qué pretende, curarme con este mejunje? ¡Qué tonto más grande!',
+        'Esto es perfecto, $N. ¡El primer paso está completado!',
         0
     ) AS new_vals ON DUPLICATE KEY
 UPDATE `RewardText` = new_vals.`RewardText`,
@@ -2677,9 +2679,9 @@ VALUES
     (
         176,
         'esES',
-        'El capitán de la Guardia Nocturna',
-        'Informa al comandante Althea Ebonlocke en Villa Oscura sobre el descubrimiento de Sven.',
-        'Parece que hay una trama más oscura detrás de todo esto. Deberías informar a Althea Ebonlocke en Villa Oscura de lo que has averiguado.',
+        'Se busca: Hogger',
+        'Lleva la prueba de la muerte de Hogger al alguacil Dughan en Villadorada.',
+        'Se busca: Hogger$B$BUn gnoll enorme, Hogger, anda merodeando por los bosques del suroeste de Elwynn. Ha superado todos los intentos de capturarlo.$B$BEl Ejército de Ventormenta ha puesto una generosa recompensa por el gnoll. Para cobrarla, los cazarrecompensas deben llevar una prueba de la muerte de Hogger al alguacil Dughan en Villadorada.',
         0
     ) AS new_vals ON DUPLICATE KEY
 UPDATE `Title` = new_vals.`Title`,
@@ -2693,7 +2695,7 @@ VALUES
     (
         176,
         'esES',
-        'Mmm... Así que eso es lo que está pasando. Gracias por traerme esta información. Mantendremos los ojos bien abiertos.',
+        '¡Ja! ¡Bien hecho! Estaba empezando a pensar que nadie acabaría con ese monstruo!$B$BAquí tienes, $N. ¡Y gracias, ese gnoll me estaba dando un dolor de cabeza del tamaño de Cumbre de Roca Negra!',
         0
     ) AS new_vals ON DUPLICATE KEY
 UPDATE `RewardText` = new_vals.`RewardText`,
@@ -2729,7 +2731,7 @@ VALUES
     (
         177,
         'esES',
-        '¿Qué te trae por aquí, $c? Cuéntame lo que ocurre en el Bosque del Ocaso.',
+        '¡Soberbio! Esto funcionará a la perfección. ¡Muchas gracias!',
         0
     ) AS new_vals ON DUPLICATE KEY
 UPDATE `RewardText` = new_vals.`RewardText`,
@@ -2751,7 +2753,7 @@ VALUES
         'esES',
         'El capitán de la Guardia Nocturna',
         'Vuelve junto a Althea Ebonlocke en Villa Oscura.',
-        'Bien, ahora que sabes un poco más sobre el asunto, vuelve junto a Althea Ebonlocke en Villa Oscura.',
+        '<You hear a disembodied voice...>$B$BNo te alarmes. Soy Teócrito, alto mago de la Torre de Azora en el Bosque de Elwynn. El colgante que sostienes es un método de comunicación entre los gnolls Pelosombrío y su amo, Morganth.$B$BTras meses de investigación, creo que yo también puedo comunicarme a través de estos colgantes. Si puedes oír este mensaje, entonces mi hechizo ha sido un éxito.$B$BTráeme este colgante y te recompensaré por el servicio.',
         0
     ) AS new_vals ON DUPLICATE KEY
 UPDATE `Title` = new_vals.`Title`,
@@ -2765,7 +2767,7 @@ VALUES
     (
         178,
         'esES',
-        'Gracias por volver, $N. Seguiremos investigando.',
+        'Tienes mi gratitud, $N. Envié ese mensaje a los Colgantes Pelosombrío hace semanas y había creído que era un fracaso. Pero parece que el hechizo sí llegó al menos a algunos colgantes, tras un retraso considerable.$B$BCon el tiempo espero aprender a enviar un ataque a través de los colgantes para inmovilizar a cualquier gnoll Pelosombrío que los lleve.$B$BAntes de que eso sea posible, me temo que se requiere mucha más investigación.',
         0
     ) AS new_vals ON DUPLICATE KEY
 UPDATE `RewardText` = new_vals.`RewardText`,
@@ -2787,7 +2789,7 @@ VALUES
         'esES',
         'El capitán de la Guardia Nocturna',
         'Entrega el pergamino a Jorah en Ventormenta.',
-        'Lleva este pergamino a Jorah en Ventormenta. Él sabrá qué hacer con él.',
+        '¿Qué tenemos por aquí? Pareces necesitar algo para mantener las manos calientes, ¿eh?$b$bTe diré qué ayudaría: un par de buenos guantes cálidos. Y, siendo el alma bondadosa que soy, me encantaría proporcionarte un par adecuado. Sin embargo, tengo una condición.$b$bNecesito que vayas a conseguirme algo de carne de lobo. Buen trato, ¿eh? Me traes algo de carne de lobo y yo me aseguraré de que no pierdas ningún dedo por congelación. Bueno, ¿qué me dices?',
         0
     ) AS new_vals ON DUPLICATE KEY
 UPDATE `Title` = new_vals.`Title`,
@@ -2801,7 +2803,7 @@ VALUES
     (
         179,
         'esES',
-        'Mmm... esto es muy interesante. Gracias por traérmelo.',
+        '¡Ah! Maravilloso. La carne de lobo servirá de maravilla. Oh, no te preocupes, $N, no olvidaría mi parte del trato. Toma, uno de estos debería quedarte bien.',
         0
     ) AS new_vals ON DUPLICATE KEY
 UPDATE `RewardText` = new_vals.`RewardText`,
@@ -2837,7 +2839,7 @@ VALUES
     (
         180,
         'esES',
-        '¡Magnífico trabajo, $N! Con Fangore fuera de escena, nuestros caminos serán un poco más seguros.',
+        '¿Conque el malvado teniente Fangore está muerto? Buena falta hacía librarse de esa criatura inmunda. Eres muy valiente, $c. El municipio de Villa del Lago te agradece tu ayuda.',
         0
     ) AS new_vals ON DUPLICATE KEY
 UPDATE `RewardText` = new_vals.`RewardText`,
@@ -2909,7 +2911,7 @@ VALUES
     (
         182,
         'esES',
-        '¡Argh! ¡Esos trolls malditos!$B$B<Respira hondo y parece calmarse un poco... algo.>$B$BUn grupo de ellos se coló de noche y me robó el diario. Tendría que haber sabido que no podía fiarme de ese inútil...',
+        '¡Argh! ¡Esos trolls malditos de la Luz!$B$B<He takes a few breaths and seems to settle down... a bit.>$B$BUn grupo de ellos vino de noche y me robó el diario. Debería haber sabido que no podía fiarme de ese inútil aprendiz...',
         0
     ) AS new_vals ON DUPLICATE KEY
 UPDATE `RewardText` = new_vals.`RewardText`,
@@ -3161,7 +3163,7 @@ VALUES
     (
         189,
         'esES',
-        'Oh, excelente, excelente. Esto servirá por ahora...$b$b<Se queda callado, refunfuñando sobre márgenes de beneficio y costes.>$b$b¿Qué? ¿Sigues aquí? ¡La recompensa! Oh, sí... claro, aquí tienes, toma esto... debería sobrarte.',
+        'Oh, excelente, excelente. Eso ayudará un poco, por el momento...$b$b<He trails off, grumbling about profit margins and costs...>$b$b¿Qué? ¿Sigues aquí? ¿Recompensa? Oh, claro... por supuesto, toma, agarra esto... debería ser más que suficiente.',
         0
     ) AS new_vals ON DUPLICATE KEY
 UPDATE `RewardText` = new_vals.`RewardText`,
@@ -3326,7 +3328,7 @@ VALUES
     (
         194,
         'esES',
-        'Bien hecho, $g viejo amigo : señorita;.',
+        'Bien hecho, $g old chap : m''lady;!',
         0
     ) AS new_vals ON DUPLICATE KEY
 UPDATE `RewardText` = new_vals.`RewardText`,
@@ -3398,7 +3400,7 @@ VALUES
     (
         196,
         'esES',
-        '¡Jo, jo! ¡Tenemos ante nosotros a un verdadero cazador de raptores! Bien hecho, $g viejo amigo : bella dama;.',
+        '¡Jo, jo! ¡Tenemos ante nosotros a un auténtico cazador de raptores! Bien hecho, $g old chap : fair lady;!',
         0
     ) AS new_vals ON DUPLICATE KEY
 UPDATE `RewardText` = new_vals.`RewardText`,
@@ -3434,7 +3436,7 @@ VALUES
     (
         197,
         'esES',
-        '$G Amo : Ama; $N, ¡el cazador de raptores!$b$bSuena bien, ¿eh?',
+        '$g master : mistress; $N, ¡el cazador de raptores!$b$bSuena bien, ¿eh?',
         0
     ) AS new_vals ON DUPLICATE KEY
 UPDATE `RewardText` = new_vals.`RewardText`,

@@ -1,0 +1,8 @@
+2026-12-15 00:26:32 | INFO | sync_dbc_cache_done | synced=23020
+2026-12-15 00:27:01 | INFO | ollama_ok | items=35 | returned=35 | attempt=1/3 | latency_ms=29185
+2026-12-15 00:27:01 | INFO | dbc_batch_committed | processed_so_far=20
+2026-12-15 00:35:58 | INFO | sync_dbc_cache_done | synced=0
+2026-12-15 00:36:19 | INFO | ollama_ok | items=49 | returned=49 | attempt=1/3 | latency_ms=21904
+2026-12-15 00:36:19 | WARNING | dbc_validation_error | spell_id=3267 | reasons=Marcadores ausentes: [[TOK_1]] ($d)
+2026-12-15 00:36:19 | WARNING | dbc_validation_error | spell_id=3268 | reasons=Marcadores ausentes: [[TOK_1]] ($d)
+2026-12-15 00:36:19 | INFO | dbc_batch_committed | processed_so_far=20

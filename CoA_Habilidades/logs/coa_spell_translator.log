@@ -1,0 +1,681 @@
+2026-12-14 20:06:58 | INFO | sync_cache_done | synced=5278
+2026-12-14 20:07:00 | WARNING | ollama_retry | items=22 | attempt=1/3 | latency_ms=2021 | error=<urlopen error [WinError 10061] No se puede establecer una conexión ya que el equipo de destino denegó expresamente dicha conexión>
+2026-12-14 20:07:03 | WARNING | ollama_retry | items=22 | attempt=2/3 | latency_ms=2023 | error=<urlopen error [WinError 10061] No se puede establecer una conexión ya que el equipo de destino denegó expresamente dicha conexión>
+2026-12-14 20:07:07 | WARNING | ollama_retry | items=22 | attempt=3/3 | latency_ms=2018 | error=<urlopen error [WinError 10061] No se puede establecer una conexión ya que el equipo de destino denegó expresamente dicha conexión>
+2026-12-14 20:07:07 | ERROR | batch_failed | ids=[458, 459, 468, 470, 471, 472, 578, 579, 580, 581, 3363, 5784, 6648, 6653, 6654, 6777, 6896, 6897, 6898, 6899] | err=Fallo tras 3 intentos: <urlopen error [WinError 10061] No se puede establecer una conexión ya que el equipo de destino denegó expresamente dicha conexión>
+2026-12-14 20:07:57 | INFO | sync_cache_done | synced=0
+2026-12-14 20:08:14 | WARNING | ollama_retry | items=15 | attempt=1/3 | latency_ms=16602 | error=JSON objeto sin lista esperada: ['key', 'es']
+2026-12-14 20:08:16 | WARNING | ollama_retry | items=15 | attempt=2/3 | latency_ms=1038 | error=JSON objeto sin lista esperada: ['key', 'es']
+2026-12-14 20:08:19 | WARNING | ollama_retry | items=15 | attempt=3/3 | latency_ms=1202 | error=JSON objeto sin lista esperada: ['key', 'es']
+2026-12-14 20:08:19 | ERROR | batch_failed | ids=[8394, 8395, 8396, 8980, 10787, 10788, 10789, 10790, 10792, 10793, 10795, 10796, 10798, 10799, 10800, 10801, 10802, 10803, 10804, 10873] | err=Fallo tras 3 intentos: JSON objeto sin lista esperada: ['key', 'es']
+2026-12-14 20:10:44 | INFO | sync_cache_done | synced=0
+2026-12-14 20:11:02 | INFO | ollama_ok | items=22 | returned=22 | attempt=1/3 | latency_ms=18029
+2026-12-14 20:11:02 | INFO | batch_committed | processed_so_far=20
+2026-12-14 20:20:45 | INFO | sync_cache_done | synced=0
+2026-12-14 20:21:02 | INFO | ollama_ok | items=22 | returned=22 | attempt=1/3 | latency_ms=16055
+2026-12-14 20:21:02 | INFO | batch_committed | processed_so_far=20
+2026-12-14 20:21:13 | INFO | ollama_ok | items=15 | returned=15 | attempt=1/3 | latency_ms=10987
+2026-12-14 20:21:13 | INFO | batch_committed | processed_so_far=40
+2026-12-14 20:21:28 | INFO | ollama_ok | items=20 | returned=20 | attempt=1/3 | latency_ms=15922
+2026-12-14 20:21:28 | INFO | batch_committed | processed_so_far=60
+2026-12-14 20:21:45 | INFO | ollama_ok | items=22 | returned=22 | attempt=1/3 | latency_ms=16312
+2026-12-14 20:21:45 | INFO | batch_committed | processed_so_far=80
+2026-12-14 20:22:01 | INFO | ollama_ok | items=21 | returned=21 | attempt=1/3 | latency_ms=16612
+2026-12-14 20:22:01 | INFO | batch_committed | processed_so_far=100
+2026-12-14 20:22:17 | INFO | ollama_ok | items=20 | returned=20 | attempt=1/3 | latency_ms=15685
+2026-12-14 20:22:17 | INFO | batch_committed | processed_so_far=120
+2026-12-14 20:22:32 | INFO | ollama_ok | items=19 | returned=19 | attempt=1/3 | latency_ms=14706
+2026-12-14 20:22:32 | INFO | batch_committed | processed_so_far=140
+2026-12-14 20:22:50 | INFO | ollama_ok | items=22 | returned=22 | attempt=1/3 | latency_ms=18123
+2026-12-14 20:22:50 | INFO | batch_committed | processed_so_far=160
+2026-12-14 20:23:07 | INFO | ollama_ok | items=21 | returned=21 | attempt=1/3 | latency_ms=16753
+2026-12-14 20:23:07 | INFO | batch_committed | processed_so_far=180
+2026-12-14 20:23:25 | INFO | ollama_ok | items=21 | returned=21 | attempt=1/3 | latency_ms=17903
+2026-12-14 20:23:25 | INFO | batch_committed | processed_so_far=200
+2026-12-14 20:23:41 | INFO | ollama_ok | items=22 | returned=22 | attempt=1/3 | latency_ms=16159
+2026-12-14 20:23:41 | INFO | batch_committed | processed_so_far=220
+2026-12-14 20:23:57 | INFO | ollama_ok | items=21 | returned=21 | attempt=1/3 | latency_ms=16098
+2026-12-14 20:23:57 | INFO | batch_committed | processed_so_far=240
+2026-12-14 20:24:13 | INFO | ollama_ok | items=20 | returned=20 | attempt=1/3 | latency_ms=16263
+2026-12-14 20:24:13 | INFO | batch_committed | processed_so_far=260
+2026-12-14 20:24:28 | INFO | ollama_ok | items=18 | returned=18 | attempt=1/3 | latency_ms=14533
+2026-12-14 20:24:28 | INFO | batch_committed | processed_so_far=280
+2026-12-14 20:24:41 | INFO | ollama_ok | items=18 | returned=18 | attempt=1/3 | latency_ms=13533
+2026-12-14 20:24:41 | INFO | batch_committed | processed_so_far=300
+2026-12-14 20:24:57 | INFO | ollama_ok | items=20 | returned=20 | attempt=1/3 | latency_ms=15750
+2026-12-14 20:24:57 | INFO | batch_committed | processed_so_far=320
+2026-12-14 20:25:14 | INFO | ollama_ok | items=22 | returned=22 | attempt=1/3 | latency_ms=17330
+2026-12-14 20:25:14 | INFO | batch_committed | processed_so_far=340
+2026-12-14 20:25:32 | INFO | ollama_ok | items=20 | returned=20 | attempt=1/3 | latency_ms=17321
+2026-12-14 20:25:32 | INFO | batch_committed | processed_so_far=360
+2026-12-14 20:25:45 | INFO | ollama_ok | items=17 | returned=17 | attempt=1/3 | latency_ms=13121
+2026-12-14 20:25:45 | INFO | batch_committed | processed_so_far=380
+2026-12-14 20:25:54 | INFO | ollama_ok | items=13 | returned=13 | attempt=1/3 | latency_ms=9623
+2026-12-14 20:25:54 | INFO | batch_committed | processed_so_far=400
+2026-12-14 20:26:01 | INFO | ollama_ok | items=10 | returned=10 | attempt=1/3 | latency_ms=7078
+2026-12-14 20:26:01 | INFO | batch_committed | processed_so_far=420
+2026-12-14 20:26:09 | INFO | ollama_ok | items=11 | returned=11 | attempt=1/3 | latency_ms=7723
+2026-12-14 20:26:09 | INFO | batch_committed | processed_so_far=440
+2026-12-14 20:26:24 | INFO | ollama_ok | items=18 | returned=18 | attempt=1/3 | latency_ms=14891
+2026-12-14 20:26:24 | INFO | batch_committed | processed_so_far=460
+2026-12-14 20:26:40 | INFO | ollama_ok | items=21 | returned=21 | attempt=1/3 | latency_ms=15620
+2026-12-14 20:26:40 | INFO | batch_committed | processed_so_far=480
+2026-12-14 20:26:57 | INFO | ollama_ok | items=22 | returned=22 | attempt=1/3 | latency_ms=17398
+2026-12-14 20:26:57 | INFO | batch_committed | processed_so_far=500
+2026-12-14 20:27:12 | INFO | ollama_ok | items=21 | returned=21 | attempt=1/3 | latency_ms=15360
+2026-12-14 20:27:12 | INFO | batch_committed | processed_so_far=520
+2026-12-14 20:27:29 | INFO | ollama_ok | items=22 | returned=22 | attempt=1/3 | latency_ms=17001
+2026-12-14 20:27:29 | INFO | batch_committed | processed_so_far=540
+2026-12-14 20:27:43 | INFO | ollama_ok | items=18 | returned=18 | attempt=1/3 | latency_ms=13305
+2026-12-14 20:27:43 | INFO | batch_committed | processed_so_far=560
+2026-12-14 20:27:55 | INFO | ollama_ok | items=17 | returned=17 | attempt=1/3 | latency_ms=12433
+2026-12-14 20:27:55 | INFO | batch_committed | processed_so_far=580
+2026-12-14 20:28:09 | INFO | ollama_ok | items=19 | returned=19 | attempt=1/3 | latency_ms=14007
+2026-12-14 20:28:09 | INFO | batch_committed | processed_so_far=600
+2026-12-14 20:28:21 | INFO | ollama_ok | items=17 | returned=17 | attempt=1/3 | latency_ms=12164
+2026-12-14 20:28:21 | INFO | batch_committed | processed_so_far=620
+2026-12-14 20:28:36 | INFO | ollama_ok | items=21 | returned=21 | attempt=1/3 | latency_ms=14605
+2026-12-14 20:28:36 | INFO | batch_committed | processed_so_far=640
+2026-12-14 20:28:47 | INFO | ollama_ok | items=14 | returned=14 | attempt=1/3 | latency_ms=10934
+2026-12-14 20:28:47 | INFO | batch_committed | processed_so_far=660
+2026-12-14 20:29:07 | INFO | ollama_ok | items=29 | returned=29 | attempt=1/3 | latency_ms=19587
+2026-12-14 20:29:07 | INFO | batch_committed | processed_so_far=680
+2026-12-14 20:29:17 | INFO | ollama_ok | items=16 | returned=16 | attempt=1/3 | latency_ms=10173
+2026-12-14 20:29:17 | INFO | batch_committed | processed_so_far=700
+2026-12-14 20:29:27 | INFO | ollama_ok | items=18 | returned=18 | attempt=1/3 | latency_ms=10371
+2026-12-14 20:29:27 | INFO | batch_committed | processed_so_far=720
+2026-12-14 20:29:38 | INFO | ollama_ok | items=21 | returned=21 | attempt=1/3 | latency_ms=11241
+2026-12-14 20:29:38 | INFO | batch_committed | processed_so_far=740
+2026-12-14 20:29:50 | INFO | ollama_ok | items=19 | returned=19 | attempt=1/3 | latency_ms=11152
+2026-12-14 20:29:50 | INFO | batch_committed | processed_so_far=760
+2026-12-14 20:30:00 | INFO | ollama_ok | items=22 | returned=22 | attempt=1/3 | latency_ms=10810
+2026-12-14 20:30:00 | INFO | batch_committed | processed_so_far=780
+2026-12-14 20:30:10 | INFO | ollama_ok | items=17 | returned=17 | attempt=1/3 | latency_ms=10149
+2026-12-14 20:30:10 | INFO | batch_committed | processed_so_far=800
+2026-12-14 20:30:23 | INFO | ollama_ok | items=25 | returned=25 | attempt=1/3 | latency_ms=12470
+2026-12-14 20:30:23 | INFO | batch_committed | processed_so_far=820
+2026-12-14 20:30:34 | INFO | ollama_ok | items=23 | returned=23 | attempt=1/3 | latency_ms=10575
+2026-12-14 20:30:34 | INFO | batch_committed | processed_so_far=840
+2026-12-14 20:30:44 | INFO | ollama_ok | items=21 | returned=21 | attempt=1/3 | latency_ms=10889
+2026-12-14 20:30:44 | INFO | batch_committed | processed_so_far=860
+2026-12-14 20:31:02 | INFO | ollama_ok | items=24 | returned=24 | attempt=1/3 | latency_ms=17558
+2026-12-14 20:31:02 | INFO | batch_committed | processed_so_far=880
+2026-12-14 20:31:16 | INFO | ollama_ok | items=23 | returned=23 | attempt=1/3 | latency_ms=14041
+2026-12-14 20:31:16 | INFO | batch_committed | processed_so_far=900
+2026-12-14 20:31:26 | INFO | ollama_ok | items=14 | returned=14 | attempt=1/3 | latency_ms=10111
+2026-12-14 20:31:26 | INFO | batch_committed | processed_so_far=920
+2026-12-14 20:31:43 | INFO | ollama_ok | items=20 | returned=20 | attempt=1/3 | latency_ms=16683
+2026-12-14 20:31:43 | INFO | batch_committed | processed_so_far=940
+2026-12-14 20:32:00 | INFO | ollama_ok | items=21 | returned=21 | attempt=1/3 | latency_ms=17439
+2026-12-14 20:32:00 | INFO | batch_committed | processed_so_far=960
+2026-12-14 20:32:18 | INFO | ollama_ok | items=21 | returned=21 | attempt=1/3 | latency_ms=17589
+2026-12-14 20:32:18 | INFO | batch_committed | processed_so_far=980
+2026-12-14 20:32:35 | INFO | ollama_ok | items=21 | returned=21 | attempt=1/3 | latency_ms=17591
+2026-12-14 20:32:35 | INFO | batch_committed | processed_so_far=1000
+2026-12-14 20:32:54 | INFO | ollama_ok | items=21 | returned=21 | attempt=1/3 | latency_ms=18916
+2026-12-14 20:32:54 | INFO | batch_committed | processed_so_far=1020
+2026-12-14 20:33:13 | INFO | ollama_ok | items=21 | returned=21 | attempt=1/3 | latency_ms=18215
+2026-12-14 20:33:13 | INFO | batch_committed | processed_so_far=1040
+2026-12-14 20:33:36 | INFO | ollama_ok | items=22 | returned=22 | attempt=1/3 | latency_ms=23203
+2026-12-14 20:33:36 | INFO | batch_committed | processed_so_far=1060
+2026-12-14 20:33:58 | INFO | ollama_ok | items=22 | returned=22 | attempt=1/3 | latency_ms=22032
+2026-12-14 20:33:58 | INFO | batch_committed | processed_so_far=1080
+2026-12-14 20:34:16 | INFO | ollama_ok | items=22 | returned=22 | attempt=1/3 | latency_ms=17656
+2026-12-14 20:34:16 | INFO | batch_committed | processed_so_far=1100
+2026-12-14 20:34:32 | INFO | ollama_ok | items=20 | returned=20 | attempt=1/3 | latency_ms=16862
+2026-12-14 20:34:32 | INFO | batch_committed | processed_so_far=1120
+2026-12-14 20:34:51 | INFO | ollama_ok | items=21 | returned=21 | attempt=1/3 | latency_ms=18455
+2026-12-14 20:34:51 | INFO | batch_committed | processed_so_far=1140
+2026-12-14 20:35:09 | INFO | ollama_ok | items=21 | returned=21 | attempt=1/3 | latency_ms=17723
+2026-12-14 20:35:09 | INFO | batch_committed | processed_so_far=1160
+2026-12-14 20:35:26 | INFO | ollama_ok | items=21 | returned=21 | attempt=1/3 | latency_ms=17387
+2026-12-14 20:35:26 | INFO | batch_committed | processed_so_far=1180
+2026-12-14 20:35:43 | INFO | ollama_ok | items=21 | returned=21 | attempt=1/3 | latency_ms=17379
+2026-12-14 20:35:43 | INFO | batch_committed | processed_so_far=1200
+2026-12-14 20:36:01 | INFO | ollama_ok | items=21 | returned=21 | attempt=1/3 | latency_ms=17902
+2026-12-14 20:36:01 | INFO | batch_committed | processed_so_far=1220
+2026-12-14 20:36:18 | INFO | ollama_ok | items=21 | returned=21 | attempt=1/3 | latency_ms=17016
+2026-12-14 20:36:18 | INFO | batch_committed | processed_so_far=1240
+2026-12-14 20:36:35 | INFO | ollama_ok | items=21 | returned=21 | attempt=1/3 | latency_ms=16671
+2026-12-14 20:36:35 | INFO | batch_committed | processed_so_far=1260
+2026-12-14 20:36:53 | INFO | ollama_ok | items=21 | returned=21 | attempt=1/3 | latency_ms=18184
+2026-12-14 20:36:53 | INFO | batch_committed | processed_so_far=1280
+2026-12-14 20:37:11 | INFO | ollama_ok | items=21 | returned=21 | attempt=1/3 | latency_ms=17426
+2026-12-14 20:37:11 | INFO | batch_committed | processed_so_far=1300
+2026-12-14 20:37:28 | INFO | ollama_ok | items=21 | returned=21 | attempt=1/3 | latency_ms=17353
+2026-12-14 20:37:28 | INFO | batch_committed | processed_so_far=1320
+2026-12-14 20:37:45 | INFO | ollama_ok | items=21 | returned=21 | attempt=1/3 | latency_ms=17046
+2026-12-14 20:37:45 | INFO | batch_committed | processed_so_far=1340
+2026-12-14 20:38:02 | INFO | ollama_ok | items=21 | returned=21 | attempt=1/3 | latency_ms=16754
+2026-12-14 20:38:02 | INFO | batch_committed | processed_so_far=1360
+2026-12-14 20:38:18 | INFO | ollama_ok | items=22 | returned=22 | attempt=1/3 | latency_ms=16249
+2026-12-14 20:38:18 | INFO | batch_committed | processed_so_far=1380
+2026-12-14 20:38:34 | INFO | ollama_ok | items=21 | returned=21 | attempt=1/3 | latency_ms=16338
+2026-12-14 20:38:34 | INFO | batch_committed | processed_so_far=1400
+2026-12-14 20:38:50 | INFO | ollama_ok | items=21 | returned=21 | attempt=1/3 | latency_ms=15972
+2026-12-14 20:38:50 | INFO | batch_committed | processed_so_far=1420
+2026-12-14 20:39:06 | INFO | ollama_ok | items=21 | returned=21 | attempt=1/3 | latency_ms=15910
+2026-12-14 20:39:06 | INFO | batch_committed | processed_so_far=1440
+2026-12-14 20:39:22 | INFO | ollama_ok | items=21 | returned=21 | attempt=1/3 | latency_ms=15648
+2026-12-14 20:39:22 | INFO | batch_committed | processed_so_far=1460
+2026-12-14 20:39:40 | INFO | ollama_ok | items=21 | returned=21 | attempt=1/3 | latency_ms=17574
+2026-12-14 20:39:40 | INFO | batch_committed | processed_so_far=1480
+2026-12-14 20:39:57 | INFO | ollama_ok | items=21 | returned=21 | attempt=1/3 | latency_ms=17652
+2026-12-14 20:39:57 | INFO | batch_committed | processed_so_far=1500
+2026-12-14 20:40:14 | INFO | ollama_ok | items=21 | returned=21 | attempt=1/3 | latency_ms=16478
+2026-12-14 20:40:14 | INFO | batch_committed | processed_so_far=1520
+2026-12-14 20:40:31 | INFO | ollama_ok | items=21 | returned=21 | attempt=1/3 | latency_ms=17482
+2026-12-14 20:40:31 | INFO | batch_committed | processed_so_far=1540
+2026-12-14 20:40:46 | INFO | ollama_ok | items=19 | returned=19 | attempt=1/3 | latency_ms=14795
+2026-12-14 20:40:46 | INFO | batch_committed | processed_so_far=1560
+2026-12-14 20:41:03 | INFO | ollama_ok | items=21 | returned=21 | attempt=1/3 | latency_ms=16637
+2026-12-14 20:41:03 | INFO | batch_committed | processed_so_far=1580
+2026-12-14 20:41:21 | INFO | ollama_ok | items=22 | returned=22 | attempt=1/3 | latency_ms=18572
+2026-12-14 20:41:21 | INFO | batch_committed | processed_so_far=1600
+2026-12-14 20:41:39 | INFO | ollama_ok | items=21 | returned=21 | attempt=1/3 | latency_ms=17553
+2026-12-14 20:41:39 | INFO | batch_committed | processed_so_far=1620
+2026-12-14 20:41:54 | INFO | ollama_ok | items=21 | returned=21 | attempt=1/3 | latency_ms=15547
+2026-12-14 20:41:54 | INFO | batch_committed | processed_so_far=1640
+2026-12-14 20:42:11 | INFO | ollama_ok | items=22 | returned=22 | attempt=1/3 | latency_ms=17035
+2026-12-14 20:42:11 | INFO | batch_committed | processed_so_far=1660
+2026-12-14 20:42:23 | INFO | ollama_ok | items=15 | returned=15 | attempt=1/3 | latency_ms=11287
+2026-12-14 20:42:23 | INFO | batch_committed | processed_so_far=1680
+2026-12-14 20:42:36 | INFO | ollama_ok | items=18 | returned=18 | attempt=1/3 | latency_ms=12916
+2026-12-14 20:42:36 | INFO | batch_committed | processed_so_far=1700
+2026-12-14 20:42:45 | INFO | ollama_ok | items=12 | returned=12 | attempt=1/3 | latency_ms=8986
+2026-12-14 20:42:45 | INFO | batch_committed | processed_so_far=1720
+2026-12-14 20:42:53 | INFO | ollama_ok | items=12 | returned=12 | attempt=1/3 | latency_ms=8420
+2026-12-14 20:42:53 | INFO | batch_committed | processed_so_far=1740
+2026-12-14 20:43:02 | INFO | ollama_ok | items=12 | returned=12 | attempt=1/3 | latency_ms=8743
+2026-12-14 20:43:02 | INFO | batch_committed | processed_so_far=1760
+2026-12-14 20:43:10 | INFO | ollama_ok | items=11 | returned=11 | attempt=1/3 | latency_ms=8057
+2026-12-14 20:43:10 | INFO | batch_committed | processed_so_far=1780
+2026-12-14 20:43:19 | INFO | ollama_ok | items=12 | returned=12 | attempt=1/3 | latency_ms=9063
+2026-12-14 20:43:19 | INFO | batch_committed | processed_so_far=1800
+2026-12-14 20:43:29 | INFO | ollama_ok | items=13 | returned=13 | attempt=1/3 | latency_ms=9713
+2026-12-14 20:43:29 | INFO | batch_committed | processed_so_far=1820
+2026-12-14 20:43:39 | INFO | ollama_ok | items=14 | returned=14 | attempt=1/3 | latency_ms=10536
+2026-12-14 20:43:39 | INFO | batch_committed | processed_so_far=1840
+2026-12-14 20:43:48 | INFO | ollama_ok | items=11 | returned=11 | attempt=1/3 | latency_ms=8444
+2026-12-14 20:43:48 | INFO | batch_committed | processed_so_far=1860
+2026-12-14 20:44:03 | INFO | ollama_ok | items=21 | returned=21 | attempt=1/3 | latency_ms=15755
+2026-12-14 20:44:03 | INFO | batch_committed | processed_so_far=1880
+2026-12-14 20:44:13 | INFO | ollama_ok | items=12 | returned=12 | attempt=1/3 | latency_ms=9536
+2026-12-14 20:44:13 | INFO | batch_committed | processed_so_far=1900
+2026-12-14 20:44:21 | INFO | ollama_ok | items=11 | returned=11 | attempt=1/3 | latency_ms=8243
+2026-12-14 20:44:21 | INFO | batch_committed | processed_so_far=1920
+2026-12-14 20:44:37 | INFO | ollama_ok | items=21 | returned=21 | attempt=1/3 | latency_ms=15985
+2026-12-14 20:44:37 | INFO | batch_committed | processed_so_far=1940
+2026-12-14 20:44:47 | INFO | ollama_ok | items=13 | returned=13 | attempt=1/3 | latency_ms=9711
+2026-12-14 20:44:47 | INFO | batch_committed | processed_so_far=1960
+2026-12-14 20:44:55 | INFO | ollama_ok | items=10 | returned=10 | attempt=1/3 | latency_ms=8360
+2026-12-14 20:44:55 | INFO | batch_committed | processed_so_far=1980
+2026-12-14 20:45:03 | INFO | ollama_ok | items=10 | returned=10 | attempt=1/3 | latency_ms=7321
+2026-12-14 20:45:03 | INFO | batch_committed | processed_so_far=2000
+2026-12-14 20:45:10 | INFO | ollama_ok | items=10 | returned=10 | attempt=1/3 | latency_ms=7504
+2026-12-14 20:45:10 | INFO | batch_committed | processed_so_far=2020
+2026-12-14 20:45:18 | INFO | ollama_ok | items=10 | returned=10 | attempt=1/3 | latency_ms=7873
+2026-12-14 20:45:18 | INFO | batch_committed | processed_so_far=2040
+2026-12-14 20:45:25 | INFO | ollama_ok | items=10 | returned=10 | attempt=1/3 | latency_ms=7438
+2026-12-14 20:45:25 | INFO | batch_committed | processed_so_far=2060
+2026-12-14 20:45:33 | INFO | ollama_ok | items=10 | returned=10 | attempt=1/3 | latency_ms=7404
+2026-12-14 20:45:33 | INFO | batch_committed | processed_so_far=2080
+2026-12-14 20:45:43 | INFO | ollama_ok | items=13 | returned=13 | attempt=1/3 | latency_ms=10229
+2026-12-14 20:45:43 | INFO | batch_committed | processed_so_far=2100
+2026-12-14 20:45:51 | INFO | ollama_ok | items=10 | returned=10 | attempt=1/3 | latency_ms=7659
+2026-12-14 20:45:51 | INFO | batch_committed | processed_so_far=2120
+2026-12-14 20:46:05 | INFO | ollama_ok | items=19 | returned=19 | attempt=1/3 | latency_ms=14231
+2026-12-14 20:46:05 | INFO | batch_committed | processed_so_far=2140
+2026-12-14 20:46:14 | INFO | ollama_ok | items=12 | returned=12 | attempt=1/3 | latency_ms=8754
+2026-12-14 20:46:14 | INFO | batch_committed | processed_so_far=2160
+2026-12-14 20:46:23 | INFO | ollama_ok | items=12 | returned=12 | attempt=1/3 | latency_ms=9251
+2026-12-14 20:46:23 | INFO | batch_committed | processed_so_far=2180
+2026-12-14 20:46:32 | INFO | ollama_ok | items=13 | returned=13 | attempt=1/3 | latency_ms=9436
+2026-12-14 20:46:32 | INFO | batch_committed | processed_so_far=2200
+2026-12-14 20:46:34 | INFO | ollama_ok | items=2 | returned=2 | attempt=1/3 | latency_ms=1186
+2026-12-14 20:46:34 | INFO | batch_committed | processed_so_far=2220
+2026-12-14 20:46:35 | INFO | ollama_ok | items=2 | returned=2 | attempt=1/3 | latency_ms=1167
+2026-12-14 20:46:35 | INFO | batch_committed | processed_so_far=2240
+2026-12-14 20:46:41 | INFO | ollama_ok | items=8 | returned=8 | attempt=1/3 | latency_ms=5880
+2026-12-14 20:46:41 | INFO | batch_committed | processed_so_far=2260
+2026-12-14 20:46:56 | INFO | ollama_ok | items=20 | returned=20 | attempt=1/3 | latency_ms=14843
+2026-12-14 20:46:56 | INFO | batch_committed | processed_so_far=2280
+2026-12-14 20:47:11 | INFO | ollama_ok | items=20 | returned=20 | attempt=1/3 | latency_ms=15095
+2026-12-14 20:47:11 | INFO | batch_committed | processed_so_far=2300
+2026-12-14 20:47:23 | INFO | ollama_ok | items=16 | returned=16 | attempt=1/3 | latency_ms=12088
+2026-12-14 20:47:23 | INFO | batch_committed | processed_so_far=2320
+2026-12-14 20:47:34 | INFO | ollama_ok | items=15 | returned=15 | attempt=1/3 | latency_ms=10924
+2026-12-14 20:47:34 | INFO | batch_committed | processed_so_far=2340
+2026-12-14 20:47:44 | INFO | ollama_ok | items=14 | returned=14 | attempt=1/3 | latency_ms=10229
+2026-12-14 20:47:44 | INFO | batch_committed | processed_so_far=2360
+2026-12-14 20:47:49 | INFO | ollama_ok | items=7 | returned=7 | attempt=1/3 | latency_ms=5083
+2026-12-14 20:47:49 | INFO | batch_committed | processed_so_far=2380
+2026-12-14 20:48:02 | INFO | ollama_ok | items=17 | returned=17 | attempt=1/3 | latency_ms=12584
+2026-12-14 20:48:02 | INFO | batch_committed | processed_so_far=2400
+2026-12-14 20:48:07 | INFO | ollama_ok | items=8 | returned=8 | attempt=1/3 | latency_ms=5139
+2026-12-14 20:48:07 | INFO | batch_committed | processed_so_far=2420
+2026-12-14 20:48:18 | INFO | ollama_ok | items=16 | returned=16 | attempt=1/3 | latency_ms=11166
+2026-12-14 20:48:18 | INFO | batch_committed | processed_so_far=2440
+2026-12-14 20:48:30 | INFO | ollama_ok | items=13 | returned=13 | attempt=1/3 | latency_ms=11940
+2026-12-14 20:48:30 | INFO | batch_committed | processed_so_far=2460
+2026-12-14 20:48:43 | INFO | ollama_ok | items=15 | returned=15 | attempt=1/3 | latency_ms=13615
+2026-12-14 20:48:43 | INFO | batch_committed | processed_so_far=2480
+2026-12-14 20:48:54 | INFO | ollama_ok | items=13 | returned=13 | attempt=1/3 | latency_ms=11040
+2026-12-14 20:48:54 | INFO | batch_committed | processed_so_far=2500
+2026-12-14 20:49:06 | INFO | ollama_ok | items=13 | returned=13 | attempt=1/3 | latency_ms=11541
+2026-12-14 20:49:06 | INFO | batch_committed | processed_so_far=2520
+2026-12-14 20:49:17 | INFO | ollama_ok | items=13 | returned=13 | attempt=1/3 | latency_ms=11273
+2026-12-14 20:49:17 | INFO | batch_committed | processed_so_far=2540
+2026-12-14 20:49:27 | INFO | ollama_ok | items=12 | returned=12 | attempt=1/3 | latency_ms=9839
+2026-12-14 20:49:27 | INFO | batch_committed | processed_so_far=2560
+2026-12-14 20:49:35 | INFO | ollama_ok | items=10 | returned=10 | attempt=1/3 | latency_ms=7608
+2026-12-14 20:49:35 | INFO | batch_committed | processed_so_far=2580
+2026-12-14 20:49:42 | INFO | ollama_ok | items=10 | returned=10 | attempt=1/3 | latency_ms=7516
+2026-12-14 20:49:42 | INFO | batch_committed | processed_so_far=2600
+2026-12-14 20:49:51 | INFO | ollama_ok | items=12 | returned=12 | attempt=1/3 | latency_ms=9005
+2026-12-14 20:49:51 | INFO | batch_committed | processed_so_far=2620
+2026-12-14 20:50:00 | INFO | ollama_ok | items=11 | returned=11 | attempt=1/3 | latency_ms=8775
+2026-12-14 20:50:00 | INFO | batch_committed | processed_so_far=2640
+2026-12-14 20:50:08 | INFO | ollama_ok | items=10 | returned=10 | attempt=1/3 | latency_ms=7662
+2026-12-14 20:50:08 | INFO | batch_committed | processed_so_far=2660
+2026-12-14 20:50:15 | INFO | ollama_ok | items=10 | returned=10 | attempt=1/3 | latency_ms=7369
+2026-12-14 20:50:15 | INFO | batch_committed | processed_so_far=2680
+2026-12-14 20:50:22 | INFO | ollama_ok | items=9 | returned=9 | attempt=1/3 | latency_ms=6695
+2026-12-14 20:50:22 | INFO | batch_committed | processed_so_far=2700
+2026-12-14 20:50:29 | INFO | ollama_ok | items=9 | returned=9 | attempt=1/3 | latency_ms=6922
+2026-12-14 20:50:29 | INFO | batch_committed | processed_so_far=2720
+2026-12-14 20:50:36 | INFO | ollama_ok | items=9 | returned=9 | attempt=1/3 | latency_ms=6750
+2026-12-14 20:50:36 | INFO | batch_committed | processed_so_far=2740
+2026-12-14 20:50:43 | INFO | ollama_ok | items=10 | returned=10 | attempt=1/3 | latency_ms=7389
+2026-12-14 20:50:43 | INFO | batch_committed | processed_so_far=2760
+2026-12-14 20:50:50 | INFO | ollama_ok | items=10 | returned=10 | attempt=1/3 | latency_ms=7078
+2026-12-14 20:50:50 | INFO | batch_committed | processed_so_far=2780
+2026-12-14 20:51:00 | INFO | ollama_ok | items=12 | returned=12 | attempt=1/3 | latency_ms=9763
+2026-12-14 20:51:00 | INFO | batch_committed | processed_so_far=2800
+2026-12-14 20:51:08 | INFO | ollama_ok | items=11 | returned=11 | attempt=1/3 | latency_ms=7996
+2026-12-14 20:51:08 | INFO | batch_committed | processed_so_far=2820
+2026-12-14 20:51:13 | INFO | ollama_ok | items=8 | returned=8 | attempt=1/3 | latency_ms=5470
+2026-12-14 20:51:13 | INFO | batch_committed | processed_so_far=2840
+2026-12-14 20:51:19 | INFO | ollama_ok | items=8 | returned=8 | attempt=1/3 | latency_ms=5674
+2026-12-14 20:51:19 | INFO | batch_committed | processed_so_far=2860
+2026-12-14 20:51:26 | INFO | ollama_ok | items=9 | returned=9 | attempt=1/3 | latency_ms=6570
+2026-12-14 20:51:26 | INFO | batch_committed | processed_so_far=2880
+2026-12-14 20:51:34 | INFO | ollama_ok | items=11 | returned=11 | attempt=1/3 | latency_ms=8083
+2026-12-14 20:51:34 | INFO | batch_committed | processed_so_far=2900
+2026-12-14 20:51:40 | INFO | ollama_ok | items=10 | returned=10 | attempt=1/3 | latency_ms=6856
+2026-12-14 20:51:40 | INFO | batch_committed | processed_so_far=2920
+2026-12-14 20:51:49 | INFO | ollama_ok | items=10 | returned=10 | attempt=1/3 | latency_ms=8283
+2026-12-14 20:51:49 | INFO | batch_committed | processed_so_far=2940
+2026-12-14 20:52:12 | INFO | ollama_ok | items=17 | returned=17 | attempt=1/3 | latency_ms=23086
+2026-12-14 20:52:12 | WARNING | validation_error | spell_id=500125 | reasons=Marcadores ausentes: [[TOK_0]] (|cffff3232), [[TOK_1]] (|cffffffff), [[TOK_2]] (|r), [[TOK_6]] ($?s92113[
+
+Usable while moving.][])
+2026-12-14 20:52:12 | WARNING | validation_error | spell_id=500126 | reasons=Marcadores ausentes: [[TOK_0]] (|cffffffff), [[TOK_1]] (|cffff3232), [[TOK_2]] (|r)
+2026-12-14 20:52:12 | WARNING | validation_error | spell_id=500135 | reasons=Marcadores ausentes: [[TOK_0]] (|cffff7f7f)
+2026-12-14 20:52:12 | WARNING | validation_error | spell_id=500168 | reasons=Marcadores ausentes: [[TOK_0]] (|cffffffff), [[TOK_1]] (|cffff3232), [[TOK_2]] (|r)
+2026-12-14 20:52:12 | WARNING | validation_error | spell_id=500169 | reasons=Marcadores ausentes: [[TOK_0]] (|cffffffff), [[TOK_1]] (|cffff3232), [[TOK_2]] (|r)
+2026-12-14 20:52:12 | WARNING | validation_error | spell_id=500170 | reasons=Marcadores ausentes: [[TOK_0]] (|cffffffff), [[TOK_1]] (|cffff3232), [[TOK_2]] (|r)
+2026-12-14 20:52:12 | WARNING | validation_error | spell_id=500213 | reasons=Marcadores ausentes: [[TOK_0]] (|cffffffff), [[TOK_1]] (|cffff3232), [[TOK_2]] (|r)
+2026-12-14 20:52:12 | WARNING | validation_error | spell_id=500257 | reasons=Marcadores ausentes: [[TOK_0]] (|cffffffff), [[TOK_1]] (|cffff3232), [[TOK_2]] (|r)
+2026-12-14 20:52:12 | INFO | batch_committed | processed_so_far=2960
+2026-12-14 20:52:23 | INFO | ollama_ok | items=12 | returned=12 | attempt=1/3 | latency_ms=10704
+2026-12-14 20:52:23 | INFO | batch_committed | processed_so_far=2980
+2026-12-14 20:52:31 | INFO | ollama_ok | items=11 | returned=11 | attempt=1/3 | latency_ms=8887
+2026-12-14 20:52:31 | INFO | batch_committed | processed_so_far=3000
+2026-12-14 20:53:00 | INFO | ollama_ok | items=17 | returned=17 | attempt=1/3 | latency_ms=28556
+2026-12-14 20:53:00 | WARNING | validation_error | spell_id=500484 | reasons=Marcadores ausentes: [[TOK_15]] (|r)
+2026-12-14 20:53:00 | WARNING | validation_error | spell_id=500576 | reasons=Marcadores ausentes: [[TOK_15]] (|r)
+2026-12-14 20:53:00 | INFO | batch_committed | processed_so_far=3020
+2026-12-14 20:53:06 | INFO | ollama_ok | items=4 | returned=4 | attempt=1/3 | latency_ms=6411
+2026-12-14 20:53:06 | INFO | batch_committed | processed_so_far=3040
+2026-12-14 20:53:14 | INFO | ollama_ok | items=5 | returned=5 | attempt=1/3 | latency_ms=7224
+2026-12-14 20:53:14 | INFO | batch_committed | processed_so_far=3060
+2026-12-14 20:53:19 | INFO | ollama_ok | items=4 | returned=4 | attempt=1/3 | latency_ms=5735
+2026-12-14 20:53:19 | INFO | batch_committed | processed_so_far=3080
+2026-12-14 20:53:27 | INFO | ollama_ok | items=4 | returned=4 | attempt=1/3 | latency_ms=7645
+2026-12-14 20:53:27 | INFO | batch_committed | processed_so_far=3100
+2026-12-14 20:53:36 | INFO | ollama_ok | items=4 | returned=4 | attempt=1/3 | latency_ms=8538
+2026-12-14 20:53:36 | WARNING | validation_error | spell_id=503127 | reasons=Marcadores ausentes: [[TOK_8]] (|cffffffff), [[TOK_9]] (|r)
+2026-12-14 20:53:36 | WARNING | validation_error | spell_id=503128 | reasons=Marcadores ausentes: [[TOK_8]] (|cffffffff), [[TOK_9]] (|r)
+2026-12-14 20:53:36 | WARNING | validation_error | spell_id=503129 | reasons=Marcadores ausentes: [[TOK_8]] (|cffffffff), [[TOK_9]] (|r)
+2026-12-14 20:53:36 | WARNING | validation_error | spell_id=503130 | reasons=Marcadores ausentes: [[TOK_8]] (|cffffffff), [[TOK_9]] (|r)
+2026-12-14 20:53:36 | WARNING | validation_error | spell_id=503131 | reasons=Marcadores ausentes: [[TOK_8]] (|cffffffff), [[TOK_9]] (|r)
+2026-12-14 20:53:36 | WARNING | validation_error | spell_id=503132 | reasons=Marcadores ausentes: [[TOK_8]] (|cffffffff), [[TOK_9]] (|r)
+2026-12-14 20:53:36 | WARNING | validation_error | spell_id=503133 | reasons=Marcadores ausentes: [[TOK_8]] (|cffffffff), [[TOK_9]] (|r)
+2026-12-14 20:53:36 | WARNING | validation_error | spell_id=503134 | reasons=Marcadores ausentes: [[TOK_8]] (|cffffffff), [[TOK_9]] (|r)
+2026-12-14 20:53:36 | INFO | batch_committed | processed_so_far=3120
+2026-12-14 20:53:42 | INFO | ollama_ok | items=3 | returned=4 | attempt=1/3 | latency_ms=6239
+2026-12-14 20:53:42 | INFO | batch_committed | processed_so_far=3140
+2026-12-14 20:53:57 | INFO | ollama_ok | items=12 | returned=12 | attempt=1/3 | latency_ms=15289
+2026-12-14 20:53:57 | WARNING | validation_error | spell_id=503775 | reasons=Traducción vacía o no válida
+2026-12-14 20:53:57 | INFO | batch_committed | processed_so_far=3160
+2026-12-14 20:54:20 | INFO | ollama_ok | items=19 | returned=19 | attempt=1/3 | latency_ms=23051
+2026-12-14 20:54:20 | WARNING | validation_error | spell_id=504383 | reasons=Marcadores ausentes: [[TOK_0]] (|cFFFFFFFF), [[TOK_1]] (|r)
+2026-12-14 20:54:20 | INFO | batch_committed | processed_so_far=3180
+2026-12-14 20:54:42 | INFO | ollama_ok | items=21 | returned=21 | attempt=1/3 | latency_ms=21692
+2026-12-14 20:54:42 | WARNING | validation_error | spell_id=524907 | reasons=Marcadores ausentes: [[TOK_3]] ($524907d)
+2026-12-14 20:54:42 | WARNING | validation_error | spell_id=525050 | reasons=Traducción vacía o no válida
+2026-12-14 20:54:42 | INFO | batch_committed | processed_so_far=3200
+2026-12-14 20:54:51 | INFO | ollama_ok | items=12 | returned=12 | attempt=1/3 | latency_ms=9100
+2026-12-14 20:54:51 | INFO | batch_committed | processed_so_far=3220
+2026-12-14 20:55:00 | INFO | ollama_ok | items=11 | returned=11 | attempt=1/3 | latency_ms=9111
+2026-12-14 20:55:00 | INFO | batch_committed | processed_so_far=3240
+2026-12-14 20:55:10 | INFO | ollama_ok | items=12 | returned=12 | attempt=1/3 | latency_ms=10213
+2026-12-14 20:55:10 | INFO | batch_committed | processed_so_far=3260
+2026-12-14 20:55:25 | INFO | ollama_ok | items=12 | returned=12 | attempt=1/3 | latency_ms=14299
+2026-12-14 20:55:25 | INFO | batch_committed | processed_so_far=3280
+2026-12-14 20:55:33 | INFO | ollama_ok | items=12 | returned=11 | attempt=1/3 | latency_ms=8426
+2026-12-14 20:55:33 | WARNING | validation_error | spell_id=530521 | reasons=Traducción vacía o no válida
+2026-12-14 20:55:33 | WARNING | validation_error | spell_id=530522 | reasons=Traducción vacía o no válida
+2026-12-14 20:55:33 | INFO | batch_committed | processed_so_far=3300
+2026-12-14 20:55:43 | INFO | ollama_ok | items=12 | returned=12 | attempt=1/3 | latency_ms=9647
+2026-12-14 20:55:43 | INFO | batch_committed | processed_so_far=3320
+2026-12-14 20:55:56 | INFO | ollama_ok | items=12 | returned=12 | attempt=1/3 | latency_ms=13317
+2026-12-14 20:55:56 | WARNING | validation_error | spell_id=532623 | reasons=Traducción vacía o no válida
+2026-12-14 20:55:56 | WARNING | validation_error | spell_id=560134 | reasons=Traducción vacía o no válida
+2026-12-14 20:55:56 | INFO | batch_committed | processed_so_far=3340
+2026-12-14 20:56:17 | INFO | ollama_ok | items=17 | returned=17 | attempt=1/3 | latency_ms=21412
+2026-12-14 20:56:17 | WARNING | validation_error | spell_id=560420 | reasons=Traducción vacía o no válida
+2026-12-14 20:56:17 | INFO | batch_committed | processed_so_far=3360
+2026-12-14 20:56:34 | INFO | ollama_ok | items=12 | returned=12 | attempt=1/3 | latency_ms=16472
+2026-12-14 20:56:34 | WARNING | validation_error | spell_id=570159 | reasons=Traducción vacía o no válida
+2026-12-14 20:56:34 | WARNING | validation_error | spell_id=572116 | reasons=Marcadores ausentes: [[TOK_1]] (${$m1+0+$sps*0.035})
+2026-12-14 20:56:34 | INFO | batch_committed | processed_so_far=3380
+2026-12-14 20:56:50 | INFO | ollama_ok | items=11 | returned=11 | attempt=1/3 | latency_ms=16101
+2026-12-14 20:56:50 | WARNING | validation_error | spell_id=572625 | reasons=Traducción vacía o no válida
+2026-12-14 20:56:50 | INFO | batch_committed | processed_so_far=3400
+2026-12-14 20:57:04 | INFO | ollama_ok | items=8 | returned=8 | attempt=1/3 | latency_ms=13556
+2026-12-14 20:57:04 | WARNING | validation_error | spell_id=572821 | reasons=Marcadores ausentes: [[TOK_3]] (${$m2+0+$AP*.42}), [[TOK_4]] ($a1), [[TOK_5]] ($s1), [[TOK_6]] ($d), [[TOK_8]] (|r), [[TOK_9]] ($572820d), [[TOK_10]] ($572820s2)
+2026-12-14 20:57:04 | WARNING | validation_error | spell_id=572848 | reasons=Marcadores ausentes: [[TOK_0]] ($524857s1), [[TOK_1]] ($i), [[TOK_2]] ($a1), [[TOK_3]] (${$572850m2+$spfi*0.2}), [[TOK_4]] (${$572045m2+$spfi*0.2})
+2026-12-14 20:57:04 | WARNING | validation_error | spell_id=572861 | reasons=Marcadores ausentes: [[TOK_2]] (${($d*1000/$T1)*($m1+0+$SP*.2)}), [[TOK_3]] ($d)
+2026-12-14 20:57:04 | WARNING | validation_error | spell_id=572862 | reasons=Marcadores ausentes: [[TOK_2]] (${($d*1000/$T1)*($m1+0+$SP*.2)}), [[TOK_3]] ($d)
+2026-12-14 20:57:04 | WARNING | validation_error | spell_id=572863 | reasons=Marcadores ausentes: [[TOK_2]] (${($d*1000/$T1)*($m1+0+$SP*.2)}), [[TOK_3]] ($d)
+2026-12-14 20:57:04 | WARNING | validation_error | spell_id=572864 | reasons=Marcadores ausentes: [[TOK_2]] (${($d*1000/$T1)*($m1+0+$SP*.2)}), [[TOK_3]] ($d)
+2026-12-14 20:57:04 | WARNING | validation_error | spell_id=572865 | reasons=Marcadores ausentes: [[TOK_2]] (${($d*1000/$T1)*($m1+0+$SP*.2)}), [[TOK_3]] ($d)
+2026-12-14 20:57:04 | WARNING | validation_error | spell_id=572866 | reasons=Marcadores ausentes: [[TOK_2]] (${($d*1000/$T1)*($m1+0+$SP*.2)}), [[TOK_3]] ($d)
+2026-12-14 20:57:04 | WARNING | validation_error | spell_id=572867 | reasons=Marcadores ausentes: [[TOK_2]] (${($d*1000/$T1)*($m1+0+$SP*.2)}), [[TOK_3]] ($d)
+2026-12-14 20:57:04 | WARNING | validation_error | spell_id=572907 | reasons=Marcadores ausentes: [[TOK_3]] (${$m1+0+$sps*0.35})
+2026-12-14 20:57:04 | WARNING | validation_error | spell_id=573050 | reasons=Marcadores ausentes: [[TOK_0]] (${$m1+$ppl1+$AP*0.05+$sps*0.1})
+2026-12-14 20:57:04 | WARNING | validation_error | spell_id=573052 | reasons=Marcadores ausentes: [[TOK_5]] (${$m1+0+$AP*.08}), [[TOK_6]] ($t1), [[TOK_7]] ($d)
+2026-12-14 20:57:04 | WARNING | validation_error | spell_id=573053 | reasons=Marcadores ausentes: [[TOK_5]] (${$m1+0+$AP*.08}), [[TOK_6]] ($t1), [[TOK_7]] ($d)
+2026-12-14 20:57:04 | WARNING | validation_error | spell_id=573071 | reasons=Marcadores ausentes: [[TOK_5]] ($s1), [[TOK_6]] ($573076s1), [[TOK_7]] ($d)
+2026-12-14 20:57:04 | WARNING | validation_error | spell_id=573204 | reasons=Marcadores ausentes: [[TOK_0]] (${$m1+0+$AP*0.42}), [[TOK_1]] (${$807184m1}), [[TOK_2]] ($807184d), [[TOK_3]] ($807184u)
+2026-12-14 20:57:04 | WARNING | validation_error | spell_id=573205 | reasons=Marcadores ausentes: [[TOK_0]] (${$m1+0+$AP*0.42}), [[TOK_1]] (${$807184m1}), [[TOK_2]] ($807184d), [[TOK_3]] ($807184u)
+2026-12-14 20:57:04 | WARNING | validation_error | spell_id=573206 | reasons=Marcadores ausentes: [[TOK_0]] (${$m1+0+$AP*0.42}), [[TOK_1]] (${$807184m1}), [[TOK_2]] ($807184d), [[TOK_3]] ($807184u)
+2026-12-14 20:57:04 | WARNING | validation_error | spell_id=573207 | reasons=Marcadores ausentes: [[TOK_0]] (${$m1+0+$AP*0.42}), [[TOK_1]] (${$807184m1}), [[TOK_2]] ($807184d), [[TOK_3]] ($807184u)
+2026-12-14 20:57:04 | WARNING | validation_error | spell_id=573208 | reasons=Marcadores ausentes: [[TOK_0]] (${$m1+0+$AP*0.42}), [[TOK_1]] (${$807184m1}), [[TOK_2]] ($807184d), [[TOK_3]] ($807184u)
+2026-12-14 20:57:04 | WARNING | validation_error | spell_id=573209 | reasons=Marcadores ausentes: [[TOK_0]] (${$m1+0+$AP*0.42}), [[TOK_1]] (${$807184m1}), [[TOK_2]] ($807184d), [[TOK_3]] ($807184u)
+2026-12-14 20:57:04 | INFO | batch_committed | processed_so_far=3420
+2026-12-14 20:57:18 | INFO | ollama_ok | items=10 | returned=10 | attempt=1/3 | latency_ms=14756
+2026-12-14 20:57:18 | INFO | batch_committed | processed_so_far=3440
+2026-12-14 20:57:33 | INFO | ollama_ok | items=13 | returned=13 | attempt=1/3 | latency_ms=14585
+2026-12-14 20:57:33 | INFO | batch_committed | processed_so_far=3460
+2026-12-14 20:57:55 | INFO | ollama_ok | items=20 | returned=20 | attempt=1/3 | latency_ms=21906
+2026-12-14 20:57:55 | WARNING | validation_error | spell_id=638403 | reasons=Marcadores ausentes: [[TOK_1]] ($h)
+2026-12-14 20:57:55 | WARNING | validation_error | spell_id=680197 | reasons=Traducción vacía o no válida
+2026-12-14 20:57:55 | INFO | batch_committed | processed_so_far=3480
+2026-12-14 20:58:06 | INFO | ollama_ok | items=10 | returned=10 | attempt=1/3 | latency_ms=11207
+2026-12-14 20:58:06 | INFO | batch_committed | processed_so_far=3500
+2026-12-14 20:58:36 | INFO | ollama_ok | items=25 | returned=25 | attempt=1/3 | latency_ms=29440
+2026-12-14 20:58:36 | WARNING | validation_error | spell_id=704278 | reasons=Marcadores ausentes: [[TOK_3]] (|cffffffff)
+2026-12-14 20:58:36 | WARNING | validation_error | spell_id=704772 | reasons=Marcadores ausentes: [[TOK_1]] (|cFFFFFFFF)
+2026-12-14 20:58:36 | WARNING | validation_error | spell_id=705299 | reasons=Traducción vacía o no válida
+2026-12-14 20:58:36 | WARNING | validation_error | spell_id=706805 | reasons=Marcadores ausentes: [[TOK_0]] (|cffffffff)
+2026-12-14 20:58:36 | WARNING | validation_error | spell_id=706854 | reasons=Marcadores ausentes: [[TOK_3]] (|cffffffff)
+2026-12-14 20:58:36 | INFO | batch_committed | processed_so_far=3520
+2026-12-14 20:58:52 | INFO | ollama_ok | items=12 | returned=12 | attempt=1/3 | latency_ms=16203
+2026-12-14 20:58:52 | WARNING | validation_error | spell_id=707625 | reasons=Traducción vacía o no válida
+2026-12-14 20:58:52 | INFO | batch_committed | processed_so_far=3540
+2026-12-14 20:59:23 | INFO | ollama_ok | items=23 | returned=23 | attempt=1/3 | latency_ms=31493
+2026-12-14 20:59:23 | INFO | batch_committed | processed_so_far=3560
+2026-12-14 20:59:38 | INFO | ollama_ok | items=17 | returned=17 | attempt=1/3 | latency_ms=15107
+2026-12-14 20:59:38 | WARNING | validation_error | spell_id=800510 | reasons=Marcadores ausentes: [[TOK_4]] (|cff66ccff), [[TOK_5]] (|r)
+2026-12-14 20:59:38 | INFO | batch_committed | processed_so_far=3580
+2026-12-14 21:00:05 | INFO | ollama_ok | items=20 | returned=20 | attempt=1/3 | latency_ms=26593
+2026-12-14 21:00:05 | INFO | batch_committed | processed_so_far=3600
+2026-12-14 21:00:28 | INFO | ollama_ok | items=19 | returned=19 | attempt=1/3 | latency_ms=23117
+2026-12-14 21:00:28 | INFO | batch_committed | processed_so_far=3620
+2026-12-14 21:00:38 | INFO | ollama_ok | items=13 | returned=13 | attempt=1/3 | latency_ms=9416
+2026-12-14 21:00:38 | INFO | batch_committed | processed_so_far=3640
+2026-12-14 21:00:43 | INFO | ollama_ok | items=4 | returned=4 | attempt=1/3 | latency_ms=5461
+2026-12-14 21:00:43 | INFO | batch_committed | processed_so_far=3660
+2026-12-14 21:01:12 | INFO | ollama_ok | items=19 | returned=18 | attempt=1/3 | latency_ms=29326
+2026-12-14 21:01:12 | WARNING | validation_error | spell_id=802597 | reasons=Marcadores ausentes: [[TOK_3]] ($?s92120[ 
+
+Damage increased by $804455s1% for each |cffffffffEcho Fragment|r consumed.][])
+2026-12-14 21:01:12 | WARNING | validation_error | spell_id=803768 | reasons=Traducción vacía o no válida
+2026-12-14 21:01:12 | WARNING | validation_error | spell_id=803769 | reasons=Traducción vacía o no válida
+2026-12-14 21:01:12 | INFO | batch_committed | processed_so_far=3680
+2026-12-14 21:01:28 | INFO | ollama_ok | items=9 | returned=9 | attempt=1/3 | latency_ms=15474
+2026-12-14 21:01:28 | WARNING | validation_error | spell_id=803799 | reasons=Marcadores ausentes: [[TOK_3]] ($706829a)
+2026-12-14 21:01:28 | WARNING | validation_error | spell_id=803800 | reasons=Marcadores ausentes: [[TOK_3]] ($706829a)
+2026-12-14 21:01:28 | WARNING | validation_error | spell_id=803801 | reasons=Marcadores ausentes: [[TOK_3]] ($706829a)
+2026-12-14 21:01:28 | WARNING | validation_error | spell_id=803802 | reasons=Marcadores ausentes: [[TOK_3]] ($706829a)
+2026-12-14 21:01:28 | WARNING | validation_error | spell_id=803803 | reasons=Marcadores ausentes: [[TOK_3]] ($706829a)
+2026-12-14 21:01:28 | INFO | batch_committed | processed_so_far=3700
+2026-12-14 21:01:49 | INFO | ollama_ok | items=13 | returned=13 | attempt=1/3 | latency_ms=21694
+2026-12-14 21:01:50 | INFO | batch_committed | processed_so_far=3720
+2026-12-14 21:02:20 | INFO | ollama_ok | items=22 | returned=22 | attempt=1/3 | latency_ms=30983
+2026-12-14 21:02:20 | WARNING | validation_error | spell_id=805644 | reasons=Traducción vacía o no válida
+2026-12-14 21:02:20 | INFO | batch_committed | processed_so_far=3740
+2026-12-14 21:02:52 | INFO | ollama_ok | items=19 | returned=19 | attempt=1/3 | latency_ms=31226
+2026-12-14 21:02:52 | WARNING | validation_error | spell_id=805786 | reasons=Traducción vacía o no válida
+2026-12-14 21:02:52 | WARNING | validation_error | spell_id=806086 | reasons=Marcadores ausentes: [[TOK_2]] (|cffffffff)
+2026-12-14 21:02:52 | WARNING | validation_error | spell_id=806312 | reasons=Marcadores ausentes: [[TOK_8]] ($806313a1)
+2026-12-14 21:02:52 | INFO | batch_committed | processed_so_far=3760
+2026-12-14 21:03:04 | INFO | ollama_ok | items=9 | returned=9 | attempt=1/3 | latency_ms=12467
+2026-12-14 21:03:04 | INFO | batch_committed | processed_so_far=3780
+2026-12-14 21:03:21 | INFO | ollama_ok | items=12 | returned=12 | attempt=1/3 | latency_ms=17228
+2026-12-14 21:03:21 | WARNING | validation_error | spell_id=807273 | reasons=Marcadores ausentes: [[TOK_3]] (${$570204m1+$SP*0.3})
+2026-12-14 21:03:21 | WARNING | validation_error | spell_id=807274 | reasons=Marcadores ausentes: [[TOK_3]] (${$570205m1+$SP*0.3})
+2026-12-14 21:03:21 | WARNING | validation_error | spell_id=807280 | reasons=Marcadores ausentes: [[TOK_0]] (${$m1+69+0+$RAP*0.5+$sps*0.3})
+2026-12-14 21:03:21 | WARNING | validation_error | spell_id=807281 | reasons=Marcadores ausentes: [[TOK_0]] (${$m1+91+0+$RAP*0.5+$sps*0.3})
+2026-12-14 21:03:21 | WARNING | validation_error | spell_id=807282 | reasons=Marcadores ausentes: [[TOK_0]] (${$m1+123+0+$RAP*0.5+$sps*0.3})
+2026-12-14 21:03:21 | WARNING | validation_error | spell_id=807283 | reasons=Marcadores ausentes: [[TOK_0]] (${$m1+167+0+$RAP*0.5+$sps*0.3})
+2026-12-14 21:03:21 | WARNING | validation_error | spell_id=807284 | reasons=Marcadores ausentes: [[TOK_0]] (${$m1+244+0+$RAP*0.5+$sps*0.3})
+2026-12-14 21:03:21 | INFO | batch_committed | processed_so_far=3800
+2026-12-14 21:03:41 | INFO | ollama_ok | items=22 | returned=22 | attempt=1/3 | latency_ms=19996
+2026-12-14 21:03:41 | INFO | batch_committed | processed_so_far=3820
+2026-12-14 21:03:59 | INFO | ollama_ok | items=22 | returned=22 | attempt=1/3 | latency_ms=17341
+2026-12-14 21:03:59 | INFO | batch_committed | processed_so_far=3840
+2026-12-14 21:04:18 | INFO | ollama_ok | items=22 | returned=22 | attempt=1/3 | latency_ms=18973
+2026-12-14 21:04:18 | INFO | batch_committed | processed_so_far=3860
+2026-12-14 21:04:36 | INFO | ollama_ok | items=22 | returned=22 | attempt=1/3 | latency_ms=17948
+2026-12-14 21:04:36 | INFO | batch_committed | processed_so_far=3880
+2026-12-14 21:04:51 | INFO | ollama_ok | items=19 | returned=19 | attempt=1/3 | latency_ms=15390
+2026-12-14 21:04:51 | INFO | batch_committed | processed_so_far=3900
+2026-12-14 21:05:06 | INFO | ollama_ok | items=19 | returned=19 | attempt=1/3 | latency_ms=14578
+2026-12-14 21:05:06 | INFO | batch_committed | processed_so_far=3920
+2026-12-14 21:05:17 | INFO | ollama_ok | items=15 | returned=15 | attempt=1/3 | latency_ms=11604
+2026-12-14 21:05:17 | INFO | batch_committed | processed_so_far=3940
+2026-12-14 21:05:26 | INFO | ollama_ok | items=11 | returned=11 | attempt=1/3 | latency_ms=8408
+2026-12-14 21:05:26 | INFO | batch_committed | processed_so_far=3960
+2026-12-14 21:05:34 | INFO | ollama_ok | items=11 | returned=11 | attempt=1/3 | latency_ms=8588
+2026-12-14 21:05:34 | INFO | batch_committed | processed_so_far=3980
+2026-12-14 21:05:44 | INFO | ollama_ok | items=13 | returned=13 | attempt=1/3 | latency_ms=9705
+2026-12-14 21:05:44 | INFO | batch_committed | processed_so_far=4000
+2026-12-14 21:05:55 | INFO | ollama_ok | items=14 | returned=14 | attempt=1/3 | latency_ms=11009
+2026-12-14 21:05:55 | INFO | batch_committed | processed_so_far=4020
+2026-12-14 21:06:03 | INFO | ollama_ok | items=10 | returned=10 | attempt=1/3 | latency_ms=7594
+2026-12-14 21:06:03 | INFO | batch_committed | processed_so_far=4040
+2026-12-14 21:06:11 | INFO | ollama_ok | items=11 | returned=11 | attempt=1/3 | latency_ms=8112
+2026-12-14 21:06:11 | INFO | batch_committed | processed_so_far=4060
+2026-12-14 21:06:25 | INFO | ollama_ok | items=17 | returned=17 | attempt=1/3 | latency_ms=14082
+2026-12-14 21:06:25 | INFO | batch_committed | processed_so_far=4080
+2026-12-14 21:06:40 | INFO | ollama_ok | items=19 | returned=19 | attempt=1/3 | latency_ms=15566
+2026-12-14 21:06:40 | INFO | batch_committed | processed_so_far=4100
+2026-12-14 21:06:50 | INFO | ollama_ok | items=12 | returned=12 | attempt=1/3 | latency_ms=9696
+2026-12-14 21:06:50 | INFO | batch_committed | processed_so_far=4120
+2026-12-14 21:07:02 | INFO | ollama_ok | items=15 | returned=15 | attempt=1/3 | latency_ms=11856
+2026-12-14 21:07:02 | INFO | batch_committed | processed_so_far=4140
+2026-12-14 21:07:12 | INFO | ollama_ok | items=13 | returned=13 | attempt=1/3 | latency_ms=10382
+2026-12-14 21:07:12 | INFO | batch_committed | processed_so_far=4160
+2026-12-14 21:07:24 | INFO | ollama_ok | items=15 | returned=15 | attempt=1/3 | latency_ms=11318
+2026-12-14 21:07:24 | INFO | batch_committed | processed_so_far=4180
+2026-12-14 21:07:36 | INFO | ollama_ok | items=16 | returned=17 | attempt=1/3 | latency_ms=12661
+2026-12-14 21:07:36 | WARNING | validation_error | spell_id=955219 | reasons=Marcadores ausentes: [[TOK_1]] ($?s34090|s34091|s91774[ Increases flying speed by ${$w3}%.][])
+2026-12-14 21:07:36 | INFO | batch_committed | processed_so_far=4200
+2026-12-14 21:07:49 | INFO | ollama_ok | items=16 | returned=16 | attempt=1/3 | latency_ms=12983
+2026-12-14 21:07:49 | INFO | batch_committed | processed_so_far=4220
+2026-12-14 21:08:02 | INFO | ollama_ok | items=16 | returned=16 | attempt=1/3 | latency_ms=12147
+2026-12-14 21:08:02 | INFO | batch_committed | processed_so_far=4240
+2026-12-14 21:08:14 | INFO | ollama_ok | items=17 | returned=17 | attempt=1/3 | latency_ms=12630
+2026-12-14 21:08:14 | INFO | batch_committed | processed_so_far=4260
+2026-12-14 21:08:24 | INFO | ollama_ok | items=13 | returned=13 | attempt=1/3 | latency_ms=9433
+2026-12-14 21:08:24 | INFO | batch_committed | processed_so_far=4280
+2026-12-14 21:08:34 | INFO | ollama_ok | items=14 | returned=14 | attempt=1/3 | latency_ms=10403
+2026-12-14 21:08:34 | INFO | batch_committed | processed_so_far=4300
+2026-12-14 21:08:48 | INFO | ollama_ok | items=19 | returned=19 | attempt=1/3 | latency_ms=13821
+2026-12-14 21:08:48 | INFO | batch_committed | processed_so_far=4320
+2026-12-14 21:08:59 | INFO | ollama_ok | items=15 | returned=15 | attempt=1/3 | latency_ms=11521
+2026-12-14 21:08:59 | INFO | batch_committed | processed_so_far=4340
+2026-12-14 21:09:14 | INFO | ollama_ok | items=17 | returned=17 | attempt=1/3 | latency_ms=14750
+2026-12-14 21:09:14 | INFO | batch_committed | processed_so_far=4360
+2026-12-14 21:09:29 | INFO | ollama_ok | items=17 | returned=17 | attempt=1/3 | latency_ms=15148
+2026-12-14 21:09:29 | INFO | batch_committed | processed_so_far=4380
+2026-12-14 21:09:37 | INFO | ollama_ok | items=10 | returned=10 | attempt=1/3 | latency_ms=8206
+2026-12-14 21:09:37 | INFO | batch_committed | processed_so_far=4400
+2026-12-14 21:09:46 | INFO | ollama_ok | items=11 | returned=11 | attempt=1/3 | latency_ms=8788
+2026-12-14 21:09:46 | INFO | batch_committed | processed_so_far=4420
+2026-12-14 21:09:55 | INFO | ollama_ok | items=11 | returned=11 | attempt=1/3 | latency_ms=9041
+2026-12-14 21:09:55 | INFO | batch_committed | processed_so_far=4440
+2026-12-14 21:10:11 | INFO | ollama_ok | items=20 | returned=20 | attempt=1/3 | latency_ms=16028
+2026-12-14 21:10:11 | INFO | batch_committed | processed_so_far=4460
+2026-12-14 21:10:22 | INFO | ollama_ok | items=13 | returned=13 | attempt=1/3 | latency_ms=10378
+2026-12-14 21:10:22 | INFO | batch_committed | processed_so_far=4480
+2026-12-14 21:10:30 | INFO | ollama_ok | items=11 | returned=11 | attempt=1/3 | latency_ms=8373
+2026-12-14 21:10:30 | INFO | batch_committed | processed_so_far=4500
+2026-12-14 21:10:41 | INFO | ollama_ok | items=14 | returned=14 | attempt=1/3 | latency_ms=11212
+2026-12-14 21:10:41 | INFO | batch_committed | processed_so_far=4520
+2026-12-14 21:10:51 | INFO | ollama_ok | items=13 | returned=13 | attempt=1/3 | latency_ms=10099
+2026-12-14 21:10:51 | INFO | batch_committed | processed_so_far=4540
+2026-12-14 21:11:10 | INFO | ollama_ok | items=22 | returned=22 | attempt=1/3 | latency_ms=18547
+2026-12-14 21:11:10 | INFO | batch_committed | processed_so_far=4560
+2026-12-14 21:11:20 | INFO | ollama_ok | items=17 | returned=13 | attempt=1/3 | latency_ms=10289
+2026-12-14 21:11:20 | WARNING | validation_error | spell_id=1529960 | reasons=Traducción vacía o no válida
+2026-12-14 21:11:20 | WARNING | validation_error | spell_id=1554789 | reasons=Traducción vacía o no válida
+2026-12-14 21:11:20 | WARNING | validation_error | spell_id=1555555 | reasons=Traducción vacía o no válida
+2026-12-14 21:11:20 | WARNING | validation_error | spell_id=1555999 | reasons=Traducción vacía o no válida
+2026-12-14 21:11:20 | INFO | batch_committed | processed_so_far=4580
+2026-12-14 21:11:33 | INFO | ollama_ok | items=16 | returned=16 | attempt=1/3 | latency_ms=12241
+2026-12-14 21:11:33 | INFO | batch_committed | processed_so_far=4600
+2026-12-14 21:11:41 | INFO | ollama_ok | items=12 | returned=10 | attempt=1/3 | latency_ms=8099
+2026-12-14 21:11:41 | WARNING | validation_error | spell_id=1701554 | reasons=Traducción vacía o no válida
+2026-12-14 21:11:41 | WARNING | validation_error | spell_id=1701555 | reasons=Traducción vacía o no válida
+2026-12-14 21:11:41 | INFO | batch_committed | processed_so_far=4620
+2026-12-14 21:11:49 | INFO | ollama_ok | items=11 | returned=11 | attempt=1/3 | latency_ms=8713
+2026-12-14 21:11:49 | INFO | batch_committed | processed_so_far=4640
+2026-12-14 21:12:04 | INFO | ollama_ok | items=27 | returned=27 | attempt=1/3 | latency_ms=15116
+2026-12-14 21:12:04 | WARNING | validation_error | spell_id=9726362 | reasons=Traducción vacía o no válida
+2026-12-14 21:12:04 | INFO | batch_committed | processed_so_far=4660
+2026-12-14 21:12:18 | INFO | ollama_ok | items=17 | returned=17 | attempt=1/3 | latency_ms=13163
+2026-12-14 21:12:18 | INFO | batch_committed | processed_so_far=4680
+2026-12-14 21:12:34 | INFO | ollama_ok | items=21 | returned=21 | attempt=1/3 | latency_ms=15922
+2026-12-14 21:12:34 | INFO | batch_committed | processed_so_far=4700
+2026-12-14 21:12:50 | INFO | ollama_ok | items=22 | returned=22 | attempt=1/3 | latency_ms=16543
+2026-12-14 21:12:50 | INFO | batch_committed | processed_so_far=4720
+2026-12-14 21:13:04 | INFO | ollama_ok | items=19 | returned=19 | attempt=1/3 | latency_ms=14229
+2026-12-14 21:13:04 | INFO | batch_committed | processed_so_far=4740
+2026-12-14 21:13:13 | INFO | ollama_ok | items=12 | returned=12 | attempt=1/3 | latency_ms=8888
+2026-12-14 21:13:13 | INFO | batch_committed | processed_so_far=4760
+2026-12-14 21:13:23 | INFO | ollama_ok | items=13 | returned=13 | attempt=1/3 | latency_ms=9606
+2026-12-14 21:13:23 | INFO | batch_committed | processed_so_far=4780
+2026-12-14 21:13:37 | INFO | ollama_ok | items=19 | returned=19 | attempt=1/3 | latency_ms=14466
+2026-12-14 21:13:37 | INFO | batch_committed | processed_so_far=4800
+2026-12-14 21:13:44 | INFO | ollama_ok | items=9 | returned=9 | attempt=1/3 | latency_ms=6481
+2026-12-14 21:13:44 | INFO | batch_committed | processed_so_far=4820
+2026-12-14 21:13:52 | INFO | ollama_ok | items=11 | returned=11 | attempt=1/3 | latency_ms=8024
+2026-12-14 21:13:52 | INFO | batch_committed | processed_so_far=4840
+2026-12-14 21:13:58 | INFO | ollama_ok | items=8 | returned=8 | attempt=1/3 | latency_ms=5734
+2026-12-14 21:13:58 | INFO | batch_committed | processed_so_far=4860
+2026-12-14 21:14:04 | INFO | ollama_ok | items=8 | returned=8 | attempt=1/3 | latency_ms=6055
+2026-12-14 21:14:04 | INFO | batch_committed | processed_so_far=4880
+2026-12-14 21:14:13 | INFO | ollama_ok | items=12 | returned=12 | attempt=1/3 | latency_ms=9065
+2026-12-14 21:14:13 | INFO | batch_committed | processed_so_far=4900
+2026-12-14 21:14:22 | INFO | ollama_ok | items=12 | returned=12 | attempt=1/3 | latency_ms=9147
+2026-12-14 21:14:22 | INFO | batch_committed | processed_so_far=4920
+2026-12-14 21:14:34 | INFO | ollama_ok | items=16 | returned=16 | attempt=1/3 | latency_ms=12167
+2026-12-14 21:14:34 | INFO | batch_committed | processed_so_far=4940
+2026-12-14 21:14:44 | INFO | ollama_ok | items=13 | returned=13 | attempt=1/3 | latency_ms=9842
+2026-12-14 21:14:44 | INFO | batch_committed | processed_so_far=4960
+2026-12-14 21:14:53 | INFO | ollama_ok | items=11 | returned=11 | attempt=1/3 | latency_ms=8616
+2026-12-14 21:14:53 | INFO | batch_committed | processed_so_far=4980
+2026-12-14 21:15:07 | INFO | ollama_ok | items=18 | returned=18 | attempt=1/3 | latency_ms=14160
+2026-12-14 21:15:07 | INFO | batch_committed | processed_so_far=5000
+2026-12-14 21:15:16 | INFO | ollama_ok | items=13 | returned=13 | attempt=1/3 | latency_ms=9527
+2026-12-14 21:15:16 | INFO | batch_committed | processed_so_far=5020
+2026-12-14 21:15:28 | INFO | ollama_ok | items=15 | returned=15 | attempt=1/3 | latency_ms=11549
+2026-12-14 21:15:28 | INFO | batch_committed | processed_so_far=5040
+2026-12-14 21:15:44 | INFO | ollama_ok | items=21 | returned=21 | attempt=1/3 | latency_ms=15946
+2026-12-14 21:15:44 | INFO | batch_committed | processed_so_far=5060
+2026-12-14 21:16:05 | INFO | ollama_ok | items=26 | returned=26 | attempt=1/3 | latency_ms=21415
+2026-12-14 21:16:05 | INFO | batch_committed | processed_so_far=5080
+2026-12-14 21:16:27 | INFO | ollama_ok | items=22 | returned=22 | attempt=1/3 | latency_ms=21567
+2026-12-14 21:16:27 | INFO | batch_committed | processed_so_far=5100
+2026-12-14 21:16:44 | INFO | ollama_ok | items=20 | returned=20 | attempt=1/3 | latency_ms=16988
+2026-12-14 21:16:44 | INFO | batch_committed | processed_so_far=5120
+2026-12-14 21:17:05 | INFO | ollama_ok | items=25 | returned=25 | attempt=1/3 | latency_ms=21422
+2026-12-14 21:17:05 | INFO | batch_committed | processed_so_far=5140
+2026-12-14 21:17:26 | INFO | ollama_ok | items=24 | returned=24 | attempt=1/3 | latency_ms=20375
+2026-12-14 21:17:26 | INFO | batch_committed | processed_so_far=5160
+2026-12-14 21:17:39 | INFO | ollama_ok | items=20 | returned=20 | attempt=1/3 | latency_ms=13805
+2026-12-14 21:17:39 | INFO | batch_committed | processed_so_far=5180
+2026-12-14 21:17:52 | INFO | ollama_ok | items=20 | returned=20 | attempt=1/3 | latency_ms=13062
+2026-12-14 21:17:52 | INFO | batch_committed | processed_so_far=5200
+2026-12-14 21:18:07 | INFO | ollama_ok | items=20 | returned=20 | attempt=1/3 | latency_ms=14945
+2026-12-14 21:18:07 | INFO | batch_committed | processed_so_far=5220
+2026-12-14 21:18:21 | INFO | ollama_ok | items=19 | returned=19 | attempt=1/3 | latency_ms=13329
+2026-12-14 21:18:21 | INFO | batch_committed | processed_so_far=5240
+2026-12-14 21:18:35 | INFO | ollama_ok | items=20 | returned=20 | attempt=1/3 | latency_ms=14686
+2026-12-14 21:18:35 | INFO | batch_committed | processed_so_far=5260
+2026-12-14 21:18:48 | INFO | ollama_ok | items=18 | returned=18 | attempt=1/3 | latency_ms=12867
+2026-12-14 21:18:48 | INFO | batch_committed | processed_so_far=5278
+2026-12-14 22:48:48 | INFO | sync_cache_done | synced=0
+2026-12-14 22:54:03 | INFO | sync_cache_done | synced=0
+2026-12-14 22:55:51 | INFO | sync_cache_done | synced=0
+2026-12-14 22:56:23 | INFO | ollama_ok | items=13 | returned=13 | attempt=1/3 | latency_ms=32074
+2026-12-14 22:56:23 | WARNING | validation_error | spell_id=500125 | reasons=Marcadores ausentes: [[TOK_15]] (])
+2026-12-14 22:56:23 | WARNING | validation_error | spell_id=500168 | reasons=Marcadores ausentes: [[TOK_14]] (]), [[TOK_15]] ($d), [[TOK_16]] ($500493s1)
+2026-12-14 22:56:23 | WARNING | validation_error | spell_id=500576 | reasons=Marcadores ausentes: [[TOK_0]] ($?a803031[), [[TOK_1]] (|cffffffff), [[TOK_2]] (][), [[TOK_3]] (|cffff3232), [[TOK_4]] (]), [[TOK_5]] (|r)
+2026-12-14 22:56:23 | INFO | batch_committed | processed_so_far=20
+2026-12-14 22:56:40 | INFO | ollama_ok | items=15 | returned=14 | attempt=1/3 | latency_ms=17100
+2026-12-14 22:56:40 | WARNING | validation_error | spell_id=524907 | reasons=Marcadores ausentes: [[TOK_3]] ($524907d)
+2026-12-14 22:56:40 | WARNING | validation_error | spell_id=530521 | reasons=Traducción vacía o no válida
+2026-12-14 22:56:40 | WARNING | validation_error | spell_id=530522 | reasons=Traducción vacía o no válida
+2026-12-14 22:56:40 | WARNING | validation_error | spell_id=572821 | reasons=Marcadores ausentes: [[TOK_8]] ($s1)
+2026-12-14 22:56:40 | INFO | batch_committed | processed_so_far=40
+2026-12-14 22:57:08 | INFO | ollama_ok | items=17 | returned=17 | attempt=1/3 | latency_ms=27663
+2026-12-14 22:57:08 | INFO | batch_committed | processed_so_far=60
+2026-12-14 22:57:26 | INFO | ollama_ok | items=13 | returned=13 | attempt=1/3 | latency_ms=17929
+2026-12-14 22:57:26 | WARNING | validation_error | spell_id=803799 | reasons=Marcadores ausentes: [[TOK_3]] ($706829a), [[TOK_12]] (@ext:)
+2026-12-14 22:57:26 | WARNING | validation_error | spell_id=803800 | reasons=Marcadores ausentes: [[TOK_3]] ($706829a), [[TOK_12]] (@ext:)
+2026-12-14 22:57:26 | WARNING | validation_error | spell_id=803801 | reasons=Marcadores ausentes: [[TOK_3]] ($706829a), [[TOK_12]] (@ext:)
+2026-12-14 22:57:26 | WARNING | validation_error | spell_id=803802 | reasons=Marcadores ausentes: [[TOK_3]] ($706829a), [[TOK_12]] (@ext:)
+2026-12-14 22:57:26 | WARNING | validation_error | spell_id=803803 | reasons=Marcadores ausentes: [[TOK_3]] ($706829a), [[TOK_12]] (@ext:)
+2026-12-14 22:57:26 | WARNING | validation_error | spell_id=807273 | reasons=Marcadores ausentes: [[TOK_8]] (])
+2026-12-14 22:57:26 | WARNING | validation_error | spell_id=807274 | reasons=Marcadores ausentes: [[TOK_8]] (])
+2026-12-14 22:57:26 | INFO | batch_committed | processed_so_far=80
+2026-12-14 22:57:32 | INFO | ollama_ok | items=8 | returned=8 | attempt=1/3 | latency_ms=6133
+2026-12-14 22:57:32 | INFO | batch_committed | processed_so_far=86
+2026-12-14 23:00:58 | INFO | sync_cache_done | synced=0
+2026-12-14 23:01:11 | INFO | ollama_ok | items=5 | returned=5 | attempt=1/3 | latency_ms=12621
+2026-12-14 23:01:11 | WARNING | validation_error | spell_id=500168 | reasons=Marcadores ausentes: [[TOK_15]] ($d), [[TOK_16]] ($500493s1)
+2026-12-14 23:01:11 | WARNING | validation_error | spell_id=500576 | reasons=Marcadores ausentes: [[TOK_18]] (|r), [[TOK_19]] (|cFFFFFFFF), [[TOK_20]] (|r), [[TOK_21]] (|cff5ee2ff), [[TOK_22]] (|r), [[TOK_23]] (|cff5ee2ff), [[TOK_24]] (|r)
+2026-12-14 23:01:11 | WARNING | validation_error | spell_id=524907 | reasons=Marcadores ausentes: [[TOK_6]] ($/10;s3); Marcadores ausentes: [[TOK_2]] ($/10;s3)
+2026-12-14 23:01:11 | INFO | batch_committed | processed_so_far=4
+2026-12-14 23:01:18 | INFO | ollama_ok | items=4 | returned=4 | attempt=1/3 | latency_ms=7003
+2026-12-14 23:01:18 | WARNING | validation_error | spell_id=572821 | reasons=Marcadores ausentes: [[TOK_9]] ($d), [[TOK_13]] ($572820s2)
+2026-12-14 23:01:18 | WARNING | validation_error | spell_id=803799 | reasons=Marcadores ausentes: [[TOK_3]] ($706829a)
+2026-12-14 23:01:18 | INFO | batch_committed | processed_so_far=8
+2026-12-14 23:01:21 | INFO | ollama_ok | items=1 | returned=1 | attempt=1/3 | latency_ms=3539
+2026-12-14 23:01:21 | INFO | batch_committed | processed_so_far=12
+2026-12-14 23:01:25 | INFO | ollama_ok | items=2 | returned=2 | attempt=1/3 | latency_ms=3732
+2026-12-14 23:01:25 | INFO | batch_committed | processed_so_far=14
+2026-12-14 23:15:52 | INFO | sync_cache_done | synced=0
+2026-12-14 23:48:08 | INFO | sync_cache_done | synced=0
+2026-12-14 23:48:22 | INFO | ollama_ok | items=5 | returned=5 | attempt=1/3 | latency_ms=14297
+2026-12-14 23:48:22 | WARNING | validation_error | spell_id=500168 | reasons=Marcadores ausentes: [[TOK_12]] ($500493s1)
+2026-12-14 23:48:22 | WARNING | validation_error | spell_id=500576 | reasons=Marcadores ausentes: [[TOK_7]] ($?s301986[)
+2026-12-14 23:48:22 | INFO | batch_committed | processed_so_far=4
+2026-12-14 23:48:26 | INFO | ollama_ok | items=1 | returned=1 | attempt=1/3 | latency_ms=3646
+2026-12-14 23:48:26 | INFO | batch_committed | processed_so_far=5

@@ -1,0 +1,167 @@
+{
+  "Strength": {
+    "count": 2,
+    "sample_en": "Strength",
+    "sample_es": "Fuerza"
+  },
+  "Battle Elixir": {
+    "count": 2,
+    "sample_en": "Increases Strength by [[TOK_0]] for [[TOK_1]].  Battle Elixir.",
+    "sample_es": "Aumenta la Fuerza en [[TOK_0]] durante [[TOK_1]]. Elixir de Batalla."
+  },
+  "Lesser Intellect": {
+    "count": 1,
+    "sample_en": "Lesser Intellect",
+    "sample_es": "Inteligencia Menor"
+  },
+  "Guardian Elixir": {
+    "count": 6,
+    "sample_en": "Increases Intellect by [[TOK_0]] for [[TOK_1]].  Guardian Elixir.",
+    "sample_es": "Aumenta la Inteligencia en [[TOK_0]] durante [[TOK_1]]. Elixir de Guardianes."
+  },
+  "Intellect": {
+    "count": 1,
+    "sample_en": "Intellect increased by [[TOK_0]].  Guardian Elixir.",
+    "sample_es": "Inteligencia aumentada en [[TOK_0]]. Elixir de Guardianes."
+  },
+  "Armor": {
+    "count": 2,
+    "sample_en": "Armor",
+    "sample_es": "Escudo"
+  },
+  "First Aid": {
+    "count": 1,
+    "sample_en": "First Aid",
+    "sample_es": "Primeros Auxilios"
+  },
+  "Heals": {
+    "count": 1,
+    "sample_en": "Heals [[TOK_0]] damage over [[TOK_1]].",
+    "sample_es": "Sanar [[TOK_0]] daño a lo largo del tiempo."
+  },
+  "Healing": {
+    "count": 1,
+    "sample_en": "Healing [[TOK_0]] damage every [[TOK_1]] seconds.",
+    "sample_es": "Sanación de [[TOK_0]] daño cada [[TOK_1]] segundos."
+  },
+  "Elixir": {
+    "count": 1,
+    "sample_en": "Elixir of Fortitude",
+    "sample_es": "Elixir de Fortaleza"
+  },
+  "Fortitude": {
+    "count": 1,
+    "sample_en": "Elixir of Fortitude",
+    "sample_es": "Elixir de Fortaleza"
+  },
+  "Health": {
+    "count": 1,
+    "sample_en": "Health increased by [[TOK_0]].  Guardian Elixir.",
+    "sample_es": "Salud aumentada en [[TOK_0]]. Elixir de Guardianes."
+  },
+  "Healing Potion": {
+    "count": 1,
+    "sample_en": "Healing Potion",
+    "sample_es": "Poción de Sanación"
+  },
+  "Fire Resistance": {
+    "count": 1,
+    "sample_en": "Fire Resistance",
+    "sample_es": "Resistencia a Fuego"
+  },
+  "Absorbs": {
+    "count": 4,
+    "sample_en": "Absorbs [[TOK_0]] fire damage.  Lasts [[TOK_1]].",
+    "sample_es": "Absorbe [[TOK_0]] de daño de Fuego. Durante [[TOK_1]]."
+  },
+  "Lasts": {
+    "count": 2,
+    "sample_en": "Absorbs [[TOK_0]] fire damage.  Lasts [[TOK_1]].",
+    "sample_es": "Absorbe [[TOK_0]] de daño de Fuego. Durante [[TOK_1]]."
+  },
+  "Heavy Dynamite": {
+    "count": 1,
+    "sample_en": "Heavy Dynamite",
+    "sample_es": "Dinamita Pesada"
+  },
+  "Inflicts": {
+    "count": 5,
+    "sample_en": "Inflicts [[TOK_0]] Fire damage in a 5 yard radius.",
+    "sample_es": "Infunde [[TOK_0]] de daño de Fuego en un radio de 5 yardas."
+  },
+  "Big Bronze Bomb": {
+    "count": 1,
+    "sample_en": "Big Bronze Bomb",
+    "sample_es": "Gran Bomba de Bronce"
+  },
+  "Unreliable": {
+    "count": 3,
+    "sample_en": "Inflicts [[TOK_0]] Fire damage and incapacitates targets in a 5 yard radius for [[TOK_1]].  Any damage will break the effect.  Unreliable against targets higher",
+    "sample_es": "Infunde [[TOK_0]] de daño de Fuego y incapacita a los objetivos en un radio de 5 yardas durante [[TOK_1]]. Cualquier daño romperá el efecto. Infiel contra objet"
+  },
+  "Incapacitated": {
+    "count": 1,
+    "sample_en": "Incapacitated.  Any damage will break the effect.",
+    "sample_es": "Incapacitado. Cualquier daño romperá el efecto."
+  },
+  "Iron Grenade": {
+    "count": 1,
+    "sample_en": "Iron Grenade",
+    "sample_es": "Granada de Hierro"
+  },
+  "Big Iron Bomb": {
+    "count": 1,
+    "sample_en": "Big Iron Bomb",
+    "sample_es": "Granada de Hierro Grande"
+  },
+  "Frost Resistance": {
+    "count": 1,
+    "sample_en": "Frost Resistance",
+    "sample_es": "Resistencia a Escarcha"
+  },
+  "Stoneshield": {
+    "count": 1,
+    "sample_en": "Stoneshield",
+    "sample_es": "Escudo de Piedra"
+  },
+  "Increased": {
+    "count": 2,
+    "sample_en": "Increased armor.",
+    "sample_es": "Escudo aumentado."
+  },
+  "Flee": {
+    "count": 1,
+    "sample_en": "Flee",
+    "sample_es": "Evasión"
+  },
+  "Increase": {
+    "count": 1,
+    "sample_en": "Increase your run speed by [[TOK_0]]% for [[TOK_1]], but deals damage equal to 60% of your maximum health and drains 60% of your maximum mana over 10 seconds.",
+    "sample_es": "Aumenta tu velocidad de carrera en [[TOK_0]]% durante [[TOK_1]], pero causa daño equivalente al 60% de tu salud máxima y resta 60% de tu mana máximo durante 10 "
+  },
+  "Spore Burst": {
+    "count": 1,
+    "sample_en": "Spore Burst",
+    "sample_es": "Brotado de Esporas"
+  },
+  "Replenish Mana": {
+    "count": 2,
+    "sample_en": "Replenish Mana",
+    "sample_es": "Recuperar Mana"
+  },
+  "Healthstone": {
+    "count": 1,
+    "sample_en": "Healthstone",
+    "sample_es": "Piedra de Salud"
+  },
+  "Instantly": {
+    "count": 1,
+    "sample_en": "Instantly restores [[TOK_0]] life.",
+    "sample_es": "Restaura [[TOK_0]] de vida de manera instantánea."
+  },
+  "Greater Healthstone": {
+    "count": 1,
+    "sample_en": "Greater Healthstone",
+    "sample_es": "Piedra de Salud Mayor"
+  }
+}
