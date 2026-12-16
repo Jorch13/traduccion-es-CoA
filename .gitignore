@@ -1,0 +1,15 @@
+﻿# Exportaciones temporales o de prueba
+PRUEBA*.csv
+
+# Temporales de Windows / editores
+Thumbs.db
+desktop.ini
+*.tmp
+*.bak
+*.swp
+CoA_Habilidades/MPQ/DBFilesClient/Spell.dbc
+
+# Python bytecode
+__pycache__/
+
+CoA_Habilidades/MPQ/DBFilesClient/*.dbc
