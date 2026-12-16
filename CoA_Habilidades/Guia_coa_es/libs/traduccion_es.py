@@ -27,13 +27,13 @@ CLASS_ICONS: dict[int, str] = {
 CLASS_NAMES_ES: dict[int, str] = {
     12: "Bárbaro",
     13: "Médico brujo",
-    14: "Jurafiel (Cazador de demonios)",
+    14: "Cazador de demonios",
     15: "Cazador de brujas",
     16: "Clamatormentas",
-    17: "Caballero de Xoroth (Guardia de carne)",
+    17: "Caballero de Xoroth",
     18: "Guardián",
-    19: "Templario (Monje)",
-    20: "Magosangre (Hijo de Arugal)",
+    19: "Templario",
+    20: "Mago de sangre",
     21: "Explorador",
     22: "Cronomante",
     23: "Nigromante",
@@ -45,7 +45,7 @@ CLASS_NAMES_ES: dict[int, str] = {
     29: "Profeta",
     30: "Segador",
     31: "Caminante salvaje",
-    32: "Mago espiritual",
+    32: "Maestro de la runa",
 }
 
 # Traducciones manuales de nombres de habilidades (clave: spell_id int o nombre EN str)
@@ -60,6 +60,19 @@ SPELL_NAMES_ES: dict[int | str, str] = {
     804136: "Lanzamiento de hacha",
     804280: "Índice de golpe (Alfa)",
     804765: "Un festín macabro",
+    804136: "Lanzar arma",  # icon=1000078 | rank="Rank 1"
+
+
+    15590: "Armas de puño",  # icon=0 | rank=""
+    500915: "Golpe aplastante",  # icon=832852 | rank="Rank 1"
+    500919: "Avance arremolinado",  # icon=20043 | rank="Rank 1"
+    800193: "Ritmo de batalla",  # icon=0 | rank="Passive"
+    800943: "Salvajismo",  # icon=0 | rank="Passive"
+    801576: "Golpe ancestral",  # icon=1000293 | rank="Rank 1"
+    804280: "Índice de golpe (Alfa)",  # icon=0 | rank=""
+    804765: "Banquete macabro",  # icon=51 | rank="Rank 1"
+
+
 
     # Clase 13 - Médico brujo
     5009: "Varitas",
@@ -288,6 +301,88 @@ SPELL_NAMES_ES: dict[int | str, str] = {
     800732: "Descarga primordial",
     500288: "Sudario rúnico",
     802202: "Estallido elemental",
+    
+    
+    # Runeblade / Hoja rúnica
+    355361: "Hoja rúnica",  # icon=1771 | rank=""
+    707141: "Hoja rúnica",  # icon=1771 | rank="Rank 1"
+    707145: "Hoja rúnica",  # icon=1771 | rank="Rank 4"
+    573444: "Hoja rúnica",  # icon=1771 | rank="Rank 8"
+
+    # Runic Tattoos / Tatuajes rúnicos
+    803748: "Tatuajes rúnicos: Arcano",  # icon=322834 | rank="Rank 1"
+    801094: "Tatuajes rúnicos: Tierra",  # icon=1775 | rank="Rank 1"
+    807834: "Tatuajes rúnicos: Escarcha",  # icon=322835 | rank="Rank 1"
+    801107: "Tatuajes rúnicos: Agua",  # icon=1776 | rank="Rank 1"
+
+    # Weapon Engraving / Grabado de arma
+    653218: "Grabado de arma: Tierra",  # icon=1755 | rank=""
+    653022: "Grabado de arma: Fuego",  # icon=1756 | rank=""
+    653264: "Grabado de arma: Hielo",  # icon=2628 | rank=""
+
+    # Zenith / Cénit
+    712325: "Cénit",  # icon=1872 | rank=""
+
+    # Cryobrand / Marca criogénica
+    807822: "Marca criogénica",  # icon=1754 | rank=""
+
+    # Elemental Burst / Ráfaga elemental
+    802202: "Ráfaga elemental",  # icon=1835 | rank="Rank 1"
+    502829: "Ráfaga elemental",  # icon=1835 | rank="Rank 3"
+    413051: "Ráfaga elemental",  # icon=107 | rank=""
+
+    # Etching of the Dextrous / Grabado de los diestros
+    561237: "Grabado de los diestros",  # icon=19524 | rank="Rank 1"
+
+    # Etching of the Leylines / Grabado de las líneas ley
+    561236: "Grabado de las líneas ley",  # icon=19522 | rank=""
+
+    # Glacial Rune / Runa glacial
+    280835: "Runa glacial",  # icon=2749 | rank=""
+    280836: "Runa glacial",  # icon=591 | rank="Root"
+
+    # Inscription: Leyline / Inscripción: Línea ley
+    561260: "Inscripción: Línea ley",  # icon=19600 | rank="Rank 1"
+
+    # Ley Lock / Bloqueo ley
+    800995: "Bloqueo ley",  # icon=949 | rank=""
+
+    # Leyfeed / Alimentación ley
+    520269: "Alimentación ley",  # icon=86141 | rank=""
+
+    # Primordial Blast / Explosión primordial
+    800732: "Explosión primordial",  # icon=832716 | rank="Rank 1"
+    502824: "Explosión primordial",  # icon=832716 | rank="Rank 3"
+
+    # Scrying Orb / Orbe de adivinación
+    804674: "Orbe de adivinación",  # icon=2812 | rank="Rank 1"
+
+    # Whisperwind / Susurroviento
+    807823: "Susurroviento",  # icon=1819 | rank=""
+
+    # Hurricane / Huracán
+    16914: "Huracán",  # icon=9489 | rank="Rank 1"
+    27012: "Huracán",  # icon=9489 | rank="Rank 4"
+    48467: "Huracán",  # icon=9489 | rank="Rank 5"
+    645435: "Huracán",  # icon=1816 | rank=""
+
+    # Ice Rune / Runa de hielo
+    524930: "Runa de hielo",  # icon=1240 | rank=""
+
+    # Palm Sigil / Sello de palma
+    805380: "Sello de palma: Arcano",  # icon=2688 | rank="Rank 1"
+    560233: "Sello de palma: Tierra",  # icon=686868 | rank=""
+    534803: "Sello de palma: Fuego",  # icon=1988 | rank="Rank 1"
+
+    # Runeshroud / Manto rúnico
+    500288: "Manto rúnico",  # icon=2341 | rank=""
+
+    # Smolder / Brasas
+    801087: "Brasas",  # icon=1000022 | rank="Rank 1"
+    502623: "Brasas",  # icon=1000022 | rank="Rank 2"
+
+    # Warpdagger / Daga de distorsión
+    280130: "Daga de distorsión",  # icon=669 | rank=""
 }
 
 SPELL_ICONS: dict[int, str] = {
@@ -526,7 +621,7 @@ SPELL_ICONS: dict[int, str] = {
     804743: "Interface\\Icons\\Spell_Nature_NaturesWrath",          # Dreamway: Dream Bough
     804744: "Interface\\Icons\\Spell_Shadow_Shadesofdarkness",      # Dreamway: Bough Shadow
 
-    # Clase 32 - Mago espiritual
+    # Clase 32 - Maestro de la runa
     500288: "Interface\\Icons\\Spell_Arcane_ArcaneResilience",      # Runeshroud
     800723: "Interface\\Icons\\Spell_Arcane_Arcane01",              # Inscribe Rune
     800732: "Interface\\Icons\\Spell_Nature_Lightning",             # Primordial Blast
