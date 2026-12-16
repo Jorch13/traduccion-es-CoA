@@ -21,7 +21,7 @@ CoAGuide_Data = {
             { id = 500017, entryId = 31399, level = 1, type = "Habilidad", name = "Rayo de serpiente vudú", icon = "Interface\\Icons\\Spell_Nature_GuardianWard", desc = "Canaliza un haz de magia vudú de serpiente sobre el objetivo, causando daño de Naturaleza o Sombras." },
             { id = 801684, entryId = 33271, level = 2, type = "Habilidad", name = "Devoción de Sseratus", icon = "Interface\\Icons\\Ability_Hunter_AspectOfTheViper", desc = "Invoca la devoción de Sseratus, potenciando tus facultades ofensivas o de veneno ligadas al loa." },
             { id = 500960, entryId = 31582, level = 3, type = "Habilidad", name = "Tótem de serpiente", icon = "Interface\\Icons\\Ability_Hunter_SnakeTrap", desc = "Coloca un tótem guarda de serpiente que ataca a los enemigos cercanos con descargas de veneno o fuego." },
-            { id = 801693, entryId = 32030, level = 5, type = "Habilidad", name = "Maleficio de muerte", icon = "Interface\\Icons\\Spell_Shadow_HexOfWeakness", desc = "Aplica una maldición vudú letal que inflige daño de Sombras progresivo y debilita al objetivo." },
+            { id = 801693, entryId = 32030, level = 5, type = "Habilidad", name = "Maleficio de muerte", icon = "Interface\\Icons\\Spell_Shadow_CurseOfTounges", desc = "Aplica una maldición vudú letal que inflige daño de Sombras progresivo y debilita al objetivo." },
             { id = 801682, entryId = 33270, level = 6, type = "Habilidad", name = "Devoción de Hir'eek", icon = "Interface\\Icons\\Spell_Shadow_SoulLeech_3", desc = "Invoca la devoción de Hir'eek, reforzando la sanación, el vínculo espiritual o el control de sombras." },
             { id = 500957, entryId = 31581, level = 8, type = "Habilidad", name = "Tótem de sanación", icon = "Interface\\Icons\\Spell_Holy_LayOnHands", desc = "Coloca un tótem guarda de sanación que restaura salud periódicamente a los aliados cercanos." },
             { id = 801796, entryId = 29810, level = 10, type = "Habilidad", name = "Reclamar alma", icon = "Interface\\Icons\\Spell_Shadow_SoulLeech_1", desc = "Reclama esencia espiritual para recuperar recursos, salud o potenciar tus efectos vudú." },
@@ -353,10 +353,10 @@ CoAGuide_Data = {
         name = "Mago espiritual",
         icon = "Interface\\Icons\\Spell_Arcane_Arcane01",
         spells = {
-            { id = 800723, entryId = 800723, level = 1, type = "Habilidad", name = "Inscribir runa", icon = "Interface\\Icons\\INV_Misc_QuestionMark", desc = "Inscribe una runa espiritual que potencia tus hechizos o defensas místicas en combate." },
-            { id = 800732, entryId = 800732, level = 2, type = "Habilidad", name = "Descarga primordial", icon = "Interface\\Icons\\INV_Misc_QuestionMark", desc = "Libera una descarga primordial que golpea al objetivo con energía elemental o espiritual." },
-            { id = 500288, entryId = 500288, level = 4, type = "Habilidad", name = "Sudario rúnico", icon = "Interface\\Icons\\INV_Misc_QuestionMark", desc = "Te envuelve en un sudario rúnico que protege y canaliza magia espiritual." },
-            { id = 802202, entryId = 802202, level = 6, type = "Habilidad", name = "Estallido elemental", icon = "Interface\\Icons\\INV_Misc_QuestionMark", desc = "Detona un estallido elemental que inflige daño en área y altera la energía del entorno." },
+            { id = 800723, entryId = 800723, level = 1, type = "Habilidad", name = "Inscribir runa", icon = "Interface\\Icons\\Spell_Arcane_Rune", desc = "Inscribe una runa espiritual que potencia tus hechizos o defensas místicas en combate." },
+            { id = 800732, entryId = 800732, level = 2, type = "Habilidad", name = "Descarga primordial", icon = "Interface\\Icons\\Spell_Nature_Lightning", desc = "Libera una descarga primordial que golpea al objetivo con energía elemental o espiritual." },
+            { id = 500288, entryId = 500288, level = 4, type = "Habilidad", name = "Sudario rúnico", icon = "Interface\\Icons\\Spell_Arcane_ArcaneResilience", desc = "Te envuelve en un sudario rúnico que protege y canaliza magia espiritual." },
+            { id = 802202, entryId = 802202, level = 6, type = "Habilidad", name = "Estallido elemental", icon = "Interface\\Icons\\Spell_Fire_Volcano", desc = "Detona un estallido elemental que inflige daño en área y altera la energía del entorno." },
         },
         talents = {
         }

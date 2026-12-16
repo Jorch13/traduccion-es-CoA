@@ -312,7 +312,7 @@ SPELL_ICONS: dict[int, str] = {
     500960: "Interface\\Icons\\Ability_Hunter_SnakeTrap",           # Serpent Ward
     801682: "Interface\\Icons\\Spell_Shadow_SoulLeech_3",           # Devotion of Hir'eek
     801684: "Interface\\Icons\\Ability_Hunter_AspectOfTheViper",    # Devotion of Sseratus
-    801693: "Interface\\Icons\\Spell_Shadow_HexOfWeakness",         # Hex of Death
+    801693: "Interface\\Icons\\Spell_Shadow_CurseOfTounges",        # Hex of Death / Maleficio de muerte
     801796: "Interface\\Icons\\Spell_Shadow_SoulLeech_1",           # Reclaim Soul
 
     # Clase 14 - Jurafiel (Cazador de demonios)
@@ -381,9 +381,155 @@ SPELL_ICONS: dict[int, str] = {
 
     # Clase 20 - Magosangre (Hijo de Arugal)
     500122: "Interface\\Icons\\Ability_Druid_Rake",                 # Curse of the Worgen
+    500123: "Interface\\Icons\\Ability_Druid_FerociousBite",        # Ravenous Bite
+    500125: "Interface\\Icons\\Spell_Shadow_BloodBoil",             # Bloodmoon Blast
     800175: "Interface\\Icons\\Ability_Druid_Dash",                 # Running Wild
+    800774: "Interface\\Icons\\Spell_Shadow_SoulLeech_2",           # Consume
     801563: "Interface\\Icons\\Spell_Shadow_VampiricAura",          # Vampyr Bite
     802310: "Interface\\Icons\\Spell_Shadow_LifeDrain",             # Transfusion
     804663: "Interface\\Icons\\Spell_Arcane_TeleportOrgrimmar",     # Teleport: Shadowfang Keep
     804867: "Interface\\Icons\\Spell_Shadow_UnholyFrenzy",          # Shadowfang Bond
+
+    # Clase 21 - Explorador
+    500074: "Interface\\Icons\\Ability_Hunter_Quickshot",             # Quick Shot
+    800083: "Interface\\Icons\\Ability_Hunter_WildStrike",           # Wild Strike (fallback: Ability_Druid_PrimalTenacity)
+    800266: "Interface\\Icons\\Ability_Hunter_AspectOfTheHawk",     # Falcon's Focus
+    801345: "Interface\\Icons\\Ability_Rogue_Feint",                # Elude
+    802036: "Interface\\Icons\\Ability_Hunter_AimedShot",           # Skullpiercer Shot
+    804331: "Interface\\Icons\\INV_Misc_Map_01",                    # Adventurer
+    804669: "Interface\\Icons\\INV_Misc_Bag_08",                    # Sticky Fingers
+    804682: "Interface\\Icons\\INV_Misc_CampFire_01",               # Make Camp
+    804759: "Interface\\Icons\\Spell_Shadow_MindSteal",             # Disarm Trap
+    804940: "Interface\\Icons\\Ability_BackStab",                   # Flank
+    805278: "Interface\\Icons\\Ability_Hunter_MultiShot",           # Spread Shot Passive
+
+    # Clase 22 - Cronomante
+    800669: "Interface\\Icons\\Spell_Arcane_PortalDalaran",         # Do Over
+    800852: "Interface\\Icons\\Spell_Holy_BorrowedTime",            # Accelerated Learning
+    800856: "Interface\\Icons\\Spell_Shadow_PlagueCloud",           # Decomposition
+    800857: "Interface\\Icons\\Spell_Nature_TimeStop",              # Accelerated Recovery
+    801294: "Interface\\Icons\\Spell_Arcane_Blink",                 # Rewind
+    801303: "Interface\\Icons\\Spell_Holy_GreaterHeal",             # Reverse Wound
+    804464: "Interface\\Icons\\Spell_Nature_Earthquake",            # Sandblast
+    804465: "Interface\\Icons\\INV_Misc_Shovel_01",                 # Unearth
+    804513: "Interface\\Icons\\Spell_Arcane_Arcane04",              # Order and Chaos
+    804753: "Interface\\Icons\\Spell_Arcane_TeleportDalaran",       # Teleport: Caverns of Time
+
+    # Clase 23 - Nigromante
+    500332: "Interface\\Icons\\Ability_Creature_Cursed_04",         # Raise: Skeletal Archer
+    500338: "Interface\\Icons\\Spell_Shadow_CarrionSwarm",          # Flesh to Worms
+    500970: "Interface\\Icons\\Spell_Shadow_RaiseDead",             # Raise: Brittle Skeleton
+    500982: "Interface\\Icons\\Ability_Rogue_MurderSpree",          # Foul Bidding: Slaughter
+    500983: "Interface\\Icons\\Spell_Shadow_AntiShadow",            # Foul Bidding: Protect
+    500985: "Interface\\Icons\\Ability_Warrior_Charge",             # Foul Bidding: Assault
+    500991: "Interface\\Icons\\Spell_Shadow_UnholyStrength",        # Grave March
+    800199: "Interface\\Icons\\Spell_Shadow_TwilightArmor",         # Lich Armor
+    802123: "Interface\\Icons\\Spell_Shadow_DemonicTactics",        # Unholy Command
+    804360: "Interface\\Icons\\Spell_Shadow_DeathPact",             # Necromancy
+    804558: "Interface\\Icons\\Spell_Shadow_AbominationExplosion",  # Putrefy
+    804681: "Interface\\Icons\\INV_Misc_Bone_Humanskull_01",        # Raise: Skeletal Smith
+    805027: "Interface\\Icons\\Spell_Shadow_SoulLeech",             # Sacrifice Undead
+
+    # Clase 24 - Piromante
+    800196: "Interface\\Icons\\Spell_Fire_PhoenixFlames",           # Phoenix Blessing
+    800408: "Interface\\Icons\\Spell_Fire_Incinerate",              # Overheat
+    800790: "Interface\\Icons\\Spell_Fire_FireBolt02",              # Scorching Ray
+    800791: "Interface\\Icons\\Spell_Fire_Ignite",                  # Ignite
+    803950: "Interface\\Icons\\INV_Stone_14",                       # Slagstone
+    804662: "Interface\\Icons\\Spell_Fire_FlameShock",              # Melt Lock
+    804868: "Interface\\Icons\\INV_Misc_Head_Dragon_01",            # Dragontongue
+    805650: "Interface\\Icons\\Spell_Fire_SoulBurn",                # Flamecaster's Wrath Hidden
+
+    # Clase 25 - Cultista
+    500110: "Interface\\Icons\\Spell_Shadow_MindGaze",              # Gaze of C'Thun
+    500720: "Interface\\Icons\\INV_Sword_39",                       # Blade of the Empire
+    800416: "Interface\\Icons\\Spell_Shadow_ShadowBolt",            # Horrorbolt
+    800429: "Interface\\Icons\\Spell_Shadow_CurseOfAchimonde",      # Abyssal Reconstruction
+    801791: "Interface\\Icons\\Spell_Shadow_RitualOfSacrifice",     # Ritual of Awakening
+    801964: "Interface\\Icons\\Spell_Shadow_UnholyFrenzy",          # Eldritch Strike
+    804275: "Interface\\Icons\\Spell_Shadow_Teleport",              # Satiate
+    804777: "Interface\\Icons\\Spell_Shadow_SummonVoidWalker",      # Eldritch Ritual
+    805119: "Interface\\Icons\\Spell_Shadow_CreepingPlague",        # Herald of C'thun
+    805120: "Interface\\Icons\\Spell_Shadow_MindTwister",           # Herald of Yogg-Saron
+    805121: "Interface\\Icons\\Spell_Shadow_Possession",            # Herald of N'zoth
+
+    # Clase 26 - Llamador de estrellas
+    800496: "Interface\\Icons\\Spell_Arcane_StarFire",              # Celestial Strike
+    800505: "Interface\\Icons\\Ability_Mage_MissileBarrage",        # Shooting Star
+    800510: "Interface\\Icons\\Spell_Nature_StarFall",              # Aspect of the Stars
+    801123: "Interface\\Icons\\Spell_Arcane_AstralForm",            # Aspect of the Cosmos
+    801127: "Interface\\Icons\\Spell_Arcane_Blast",                 # Starsunder
+    801795: "Interface\\Icons\\Spell_Holy_SealOfWisdom",            # Celestial Awakening
+    801972: "Interface\\Icons\\Spell_Frost_FrostWard",              # Moon Arrow
+    801976: "Interface\\Icons\\Spell_Nature_MoonGlow",              # Way of the Goddess
+
+    # Clase 27 - Clérigo solar
+    500143: "Interface\\Icons\\Spell_Holy_SurgeOfLight",            # Illumination
+    500154: "Interface\\Icons\\Spell_Holy_SearingLight",            # Horusath Blast
+    704395: "Interface\\Icons\\Spell_Holy_RighteousnessAura",       # Consecrated Weapons
+    800231: "Interface\\Icons\\Spell_Holy_HolyNova",                # Sunflare
+    800611: "Interface\\Icons\\INV_Hammer_04",                      # Gavel of Atonement
+    800764: "Interface\\Icons\\Spell_Holy_AvengingWrath",           # Solar Conquest
+    801790: "Interface\\Icons\\Spell_Holy_Resurrection",            # Revivify
+    804584: "Interface\\Icons\\Spell_Fire_TwilightImmolation",      # Sunset
+
+    # Clase 28 - Manitas
+    500232: "Interface\\Icons\\INV_Misc_Bomb_05",                   # Sticky Bomb
+    500234: "Interface\\Icons\\INV_Ammo_FirePot_01",                # Blackpowder Shot
+    500237: "Interface\\Icons\\INV_Misc_Gear_01",                   # Reload
+    800346: "Interface\\Icons\\INV_Musket_03",                      # Gunsling
+    801517: "Interface\\Icons\\Trade_Engineering",                  # Tinkering Tools
+    801647: "Interface\\Icons\\INV_Weapon_Rifle_01",                # Shotgun
+    801648: "Interface\\Icons\\INV_Weapon_Rifle_09",                # Rifle
+    801707: "Interface\\Icons\\INV_Misc_Wrench_01",                 # Repair Shot
+    801711: "Interface\\Icons\\INV_Gizmo_02",                       # Control Mechanical
+    802175: "Interface\\Icons\\Spell_Nature_Lightning",             # DEFIBRILATE!
+    804154: "Interface\\Icons\\INV_Misc_Key_03",                    # 'Pick Lock'
+    804350: "Interface\\Icons\\INV_Misc_Bomb_04",                   # Bomb Specialist
+    804690: "Interface\\Icons\\INV_Misc_Cape_01",                   # Parachute Pack
+
+    # Clase 29 - Profeta
+    800841: "Interface\\Icons\\Ability_Druid_CatForm",              # Stalker Form
+    800869: "Interface\\Icons\\Spell_Nature_CorrosiveBreath",      # Venom Bolt
+    800870: "Interface\\Icons\\Spell_Nature_SpiritArmor",           # Shadra's Vigil
+    800880: "Interface\\Icons\\Ability_Hunter_PoisonSting",         # Venom Fang
+    803177: "Interface\\Icons\\Ability_Rogue_Envenom",              # Envenom Weapons
+    803183: "Interface\\Icons\\Ability_Creature_Poison_02",         # Scorpid Form
+    803198: "Interface\\Icons\\INV_Misc_MonsterClaw_03",            # Scorpid Claw
+    804342: "Interface\\Icons\\Ability_Druid_PredatoryInstincts",   # Fang's Guidance
+    805568: "Interface\\Icons\\Ability_Hunter_BeastCall",           # Spawn
+    805731: "Interface\\Icons\\Spell_Nature_Acid_01",               # Fang Venom: Creeping Poison
+    805900: "Interface\\Icons\\Spell_Nature_NullifyPoison",         # Venomancer Passive - Venom Bolt
+
+    # Clase 30 - Segador
+    500357: "Interface\\Icons\\Ability_Rogue_ShadowDance",          # Reap
+    500376: "Interface\\Icons\\Ability_Rogue_Ambush",               # Murder
+    800198: "Interface\\Icons\\Spell_Shadow_BloodBoil",             # Crimson Pact
+    800797: "Interface\\Icons\\Spell_Shadow_Shadowmeld",            # Underwalk
+    801321: "Interface\\Icons\\INV_Weapon_Halberd_11",              # Shudder Scythe
+    801568: "Interface\\Icons\\Spell_Shadow_UnholyFrenzy",          # Dark Conquest
+    801624: "Interface\\Icons\\Ability_Rogue_Sprint",               # Spectre Stride
+    804311: "Interface\\Icons\\Spell_Shadow_SoulLeech_3",           # Soul Harvester
+    804672: "Interface\\Icons\\Spell_Shadow_SpectralSight",         # Spectral Eye
+    805684: "Interface\\Icons\\Ability_Rogue_Eviscerate",           # Reaper Passive
+
+    # Clase 31 - Caminante salvaje
+    500696: "Interface\\Icons\\Ability_Druid_ChallangingRoar",      # Primal Charge
+    500939: "Interface\\Icons\\Ability_Druid_Maul",                 # Boon of the Bear
+    800093: "Interface\\Icons\\Spell_Nature_EarthShock",            # Stoneslam
+    800135: "Interface\\Icons\\Spell_Nature_HealingTouch",          # Hand of the Earthmother
+    800136: "Interface\\Icons\\Spell_Fire_Volcano",                 # Fist of Ragnaros (reemplazo seguro: Spell_Fire_Immolation)
+    800140: "Interface\\Icons\\Ability_Druid_Rake",                 # Wildclaw
+    804664: "Interface\\Icons\\Spell_Nature_FaerieFire",            # Fae Dust
+    804741: "Interface\\Icons\\Spell_Arcane_PortalStormwind",       # Dreamway: Seradane
+    804742: "Interface\\Icons\\Spell_Arcane_PortalDarnassus",       # Dreamway: The Twilight Grove
+    804743: "Interface\\Icons\\Spell_Nature_NaturesWrath",          # Dreamway: Dream Bough
+    804744: "Interface\\Icons\\Spell_Shadow_Shadesofdarkness",      # Dreamway: Bough Shadow
+
+    # Clase 32 - Mago espiritual
+    500288: "Interface\\Icons\\Spell_Arcane_ArcaneResilience",      # Runeshroud
+    800723: "Interface\\Icons\\Spell_Arcane_Arcane01",              # Inscribe Rune
+    800732: "Interface\\Icons\\Spell_Nature_Lightning",             # Primordial Blast
+    802202: "Interface\\Icons\\Spell_Fire_Immolation",  # Elemental Burst
+
 }
