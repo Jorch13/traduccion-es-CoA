@@ -251,23 +251,6 @@ def resolve_spell_description(
     return "Descripción pendiente de traducir o cargar en la base de datos.", False
 
 
-def format_spell_lua_line(
-    spell_id: int,
-    entry_id: int,
-    level: int,
-    flags: int,
-    name: str,
-    desc: str,
-) -> str:
-    """Formatea una línea de tabla Lua para una habilidad."""
-    entry_type = "Pasiva" if flags == 32768 else "Habilidad"
-    return (
-        f'            {{ id = {spell_id}, entryId = {entry_id}, level = {level}, '
-        f'type = "{escape_lua_string(entry_type)}", '
-        f'name = "{escape_lua_string(name)}", '
-        f'desc = "{escape_lua_string(desc)}" }},'
-    )
-
 
 def build_lua(
     classes: dict[int, dict[str, Any]],

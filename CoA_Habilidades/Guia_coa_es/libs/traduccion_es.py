@@ -291,13 +291,99 @@ SPELL_NAMES_ES: dict[int | str, str] = {
 }
 
 SPELL_ICONS: dict[int, str] = {
-    500017: "Interface\\Icons\\Spell_Nature_GuardianWard",       # Rayo de serpiente vudú (Médico brujo)
-    801682: "Interface\\Icons\\Spell_Shadow_SoulLeech_3",        # Devoción de Hir'eek (Médico brujo)
-    801684: "Interface\\Icons\\Ability_Hunter_AspectOfTheViper", # Devoción de Sseratus (Médico brujo)
-    802010: "Interface\\Icons\\INV_Sword_04",                    # Cuchillada de sable (Cazador de brujas)
-    805903: "Interface\\Icons\\INV_Weapon_Crossbow_01",          # Repetidora (Cazador de brujas)
-    500922: "Interface\\Icons\\Spell_Nature_Lightning",          # Oleada crepitante (Clamatormentas)
-    704572: "Interface\\Icons\\Ability_Kick",                    # Puya (Templario / Monje)
-    802992: "Interface\\Icons\\INV_Gauntlets_04",                # Grabar puños (Templario / Monje)
-    500122: "Interface\\Icons\\Ability_Druid_Rake",                # Maldición del huargo (Magosangre)
+    # Armas / básicos / pasivas comunes
+    3124: "Interface\\Icons\\Ability_Parry",                        # Parry (Guardián)
+    5009: "Interface\\Icons\\INV_Wand_01",                          # Wands (Médico brujo, Clamatormentas)
+    15590: "Interface\\Icons\\INV_Gauntlets_04",                    # Fist Weapons (Bárbaro, Médico brujo, Templario)
+    804280: "Interface\\Icons\\Ability_Marksmanship",               # Hit Rating (Alpha) (Clases 12-17, 19-20)
+
+    # Clase 12 - Bárbaro
+    500915: "Interface\\Icons\\Ability_Warrior_WarCry",             # Crushing Slam
+    500919: "Interface\\Icons\\Ability_Whirlwind",                  # Whirling Advance
+    800193: "Interface\\Icons\\Ability_Racial_BloodRage",           # Savage Rage
+    800943: "Interface\\Icons\\Ability_Druid_PrimalTenacity",       # Savagery
+    801576: "Interface\\Icons\\Spell_Nature_AncestralGuardian",     # Ancestral Strike
+    804136: "Interface\\Icons\\INV_Axe_09",                         # Axe Throwing
+    804765: "Interface\\Icons\\INV_Misc_Food_14",                   # A Grisly Meal
+
+    # Clase 13 - Médico brujo
+    500017: "Interface\\Icons\\Spell_Nature_GuardianWard",          # Voodoo Serpent Beam
+    500957: "Interface\\Icons\\Spell_Holy_LayOnHands",              # Healing Ward
+    500960: "Interface\\Icons\\Ability_Hunter_SnakeTrap",           # Serpent Ward
+    801682: "Interface\\Icons\\Spell_Shadow_SoulLeech_3",           # Devotion of Hir'eek
+    801684: "Interface\\Icons\\Ability_Hunter_AspectOfTheViper",    # Devotion of Sseratus
+    801693: "Interface\\Icons\\Spell_Shadow_HexOfWeakness",         # Hex of Death
+    801796: "Interface\\Icons\\Spell_Shadow_SoulLeech_1",           # Reclaim Soul
+
+    # Clase 14 - Jurafiel (Cazador de demonios)
+    500028: "Interface\\Icons\\Ability_Gouge",                      # Glaive Rush
+    800031: "Interface\\Icons\\Spell_Shadow_FelSpark",              # Demonfire Pact
+    800205: "Interface\\Icons\\Spell_Fire_Incinerate",              # Pit Lord's Breath
+    800210: "Interface\\Icons\\Spell_Shadow_DeathAndDecay",         # Felrend
+    800212: "Interface\\Icons\\Spell_Holy_GreaterBlessingOfKings",  # Illidari Blessing
+    800222: "Interface\\Icons\\Spell_Shadow_Metamorphosis",         # The Demon Within
+    801901: "Interface\\Icons\\INV_Weapon_ShortBlade_05",           # Twin Slice
+    804334: "Interface\\Icons\\Spell_Shadow_ShadeTrueSight",        # Inner Demon
+
+    # Clase 15 - Cazador de brujas
+    500082: "Interface\\Icons\\Ability_Hunter_AimedShot",           # Coiling Shot
+    500085: "Interface\\Icons\\Ability_Rogue_Sprint",               # Vault
+    800165: "Interface\\Icons\\Spell_Holy_SearingLight",            # Witchbane
+    800665: "Interface\\Icons\\INV_Weapon_Crossbow_09",             # Dual Crossbows
+    802002: "Interface\\Icons\\Spell_Fire_FlameBlade",              # Blazing Blade
+    802010: "Interface\\Icons\\INV_Sword_04",                       # Saber Slash
+    802281: "Interface\\Icons\\Ability_Stealth",                    # Infiltrate
+    804404: "Interface\\Icons\\Ability_Hunter_MasterMarksman",      # Expert Killer
+    804657: "Interface\\Icons\\INV_Weapon_Crossbow_01",             # Repeater Passive
+    804667: "Interface\\Icons\\Spell_Shadow_Charm",                 # Charming Conversation
+    805903: "Interface\\Icons\\INV_Weapon_Crossbow_01",             # Repeater
+
+    # Clase 16 - Clamatormentas
+    500038: "Interface\\Icons\\Spell_Nature_StormReach",            # Invigorating Surge
+    500922: "Interface\\Icons\\Spell_Nature_Lightning",             # Crackling Surge
+    500923: "Interface\\Icons\\Spell_Nature_CallStorm",             # Tempest
+    804018: "Interface\\Icons\\Spell_Nature_WindWalkOn",            # Windshield
+    804020: "Interface\\Icons\\Spell_Nature_ChainLightning",        # Voltaic Burst
+    804763: "Interface\\Icons\\INV_Drink_05",                       # Conjure Thunderale
+    805288: "Interface\\Icons\\Spell_Nature_LightningShield",       # Discharge
+
+    # Clase 17 - Caballero de Xoroth (Guardia de carne)
+    500904: "Interface\\Icons\\Spell_Shadow_DemonicEmpathy",        # Demonstrike
+    801016: "Interface\\Icons\\Spell_Fire_Fireball02",              # Infernal Strike
+    801042: "Interface\\Icons\\Spell_Shadow_Haunting",              # Flay Corpse
+    801059: "Interface\\Icons\\Spell_Fire_SoulBurn",                # Flames of Xoroth
+    804284: "Interface\\Icons\\Ability_Warrior_OffensiveStance",    # Oath of War
+    804345: "Interface\\Icons\\Spell_Shadow_BloodBoil",             # Demon's Blood
+    804774: "Interface\\Icons\\Spell_Shadow_Portal",                # Dreadsteed Portal
+
+    # Clase 18 - Guardián
+    500168: "Interface\\Icons\\Ability_Warrior_ShieldGuard",        # Alzar escudo
+    800311: "Interface\\Icons\\INV_Shield_04",                      # Pulverizar
+    800316: "Interface\\Icons\\Ability_Warrior_ShieldReflection",   # Reprisal
+    800317: "Interface\\Icons\\INV_Shield_04",                      # Tower Formation
+    802284: "Interface\\Icons\\Ability_Warrior_ShieldBash",         # Embestida
+    803130: "Interface\\Icons\\Ability_Warrior_DefensiveStance",    # Line Formation
+    805150: "Interface\\Icons\\Ability_Whirlwind",                  # Broad Sweep
+
+    # Clase 19 - Templario (Monje)
+    500678: "Interface\\Icons\\Spell_Nature_Sleep",                 # Meditate
+    704572: "Interface\\Icons\\Ability_Kick",                       # Jab
+    704573: "Interface\\Icons\\Ability_Rogue_KidneyShot",           # Hook
+    800518: "Interface\\Icons\\INV_Gauntlets_04",                   # Iron Fists
+    801024: "Interface\\Icons\\Ability_Rogue_Shadowstep",           # Double Jump
+    801445: "Interface\\Icons\\Ability_Druid_Swipe",                # Sweeping Kick
+    801478: "Interface\\Icons\\Spell_Holy_PrayerOfHealing",         # Pray
+    802992: "Interface\\Icons\\INV_Gauntlets_04",                   # Engrave Fists
+    804781: "Interface\\Icons\\INV_Misc_Coin_01",                   # Tithe
+    805401: "Interface\\Icons\\Ability_BackStab",                   # Flanking Passive
+    805402: "Interface\\Icons\\Ability_BackStab",                   # Flanking Passive
+    806014: "Interface\\Icons\\Spell_Holy_WeaponMastery",           # Monk Passive - Weapon Auras
+
+    # Clase 20 - Magosangre (Hijo de Arugal)
+    500122: "Interface\\Icons\\Ability_Druid_Rake",                 # Curse of the Worgen
+    800175: "Interface\\Icons\\Ability_Druid_Dash",                 # Running Wild
+    801563: "Interface\\Icons\\Spell_Shadow_VampiricAura",          # Vampyr Bite
+    802310: "Interface\\Icons\\Spell_Shadow_LifeDrain",             # Transfusion
+    804663: "Interface\\Icons\\Spell_Arcane_TeleportOrgrimmar",     # Teleport: Shadowfang Keep
+    804867: "Interface\\Icons\\Spell_Shadow_UnholyFrenzy",          # Shadowfang Bond
 }
